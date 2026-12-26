@@ -22,11 +22,14 @@ const year = new Date().getFullYear();
       <h2 class="font-serif text-sm uppercase tracking-wide text-gold-500">
         {t.ui.footerPages}
       </h2>
-      <ul class="mt-2 space-y-1 text-sm">
+      <ul class="mt-2 text-sm">
         {
           NAV.map((item) => (
             <li>
-              <a class="hover:text-gold-500" href={localePath(item.href, lang)}>
+              <a
+                class="inline-block py-1 hover:text-gold-500"
+                href={localePath(item.href, lang)}
+              >
                 {t.nav[item.key]}
               </a>
             </li>
@@ -40,7 +43,7 @@ const year = new Date().getFullYear();
         {t.ui.footerContacts}
       </h2>
       <p class="mt-2 text-sm">
-        <a class="hover:text-gold-500" href={`mailto:${SITE.email}`}>
+        <a class="inline-block py-1 hover:text-gold-500" href={`mailto:${SITE.email}`}>
           {SITE.email}
         </a>
       </p>
@@ -52,7 +55,7 @@ const year = new Date().getFullYear();
       class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 px-4 py-4 text-xs text-parchment-200"
     >
       <span>© 2023–{year} Compagnia di Sant'Eligio. {t.ui.rightsReserved}</span>
-      <a class="hover:text-gold-500" href={localePath('/privacy', lang)}>
+      <a class="inline-block py-1 hover:text-gold-500" href={localePath('/privacy', lang)}>
         {t.ui.privacy}
       </a>
     </p>

@@ -53,7 +53,8 @@ export const en: typeof it = {
       '"We want to carry on a tradition that has been repeating for two hundred years."',
     sociTitle: 'The members of the Compagnia',
     sociAlt: 'Group photograph of the members of the Compagnia, July 2024',
-    sociCta: 'Details',
+    sociCta: 'See the list of members',
+    bajaCta: 'Discover the Baja',
     eventsTitle: 'Upcoming events',
     eventsBody:
       "Come to Vernante town hall to see the Compagnia's historic banner after its restoration!",
@@ -142,12 +143,14 @@ export const en: typeof it = {
       'santeligio_1900.jpg':
         'Historic photograph of the Compagnia, around 1900',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
-      'santeligio_2023.jpg': 'Register of the Compagnia, 2023 edition',
+      'santeligio_2023.jpg':
+        'Group photograph of the members of the Compagnia, 2023',
       '20231125-142120.jpg':
-        'A moment in the life of the Compagnia, November 2023',
+        'The wine box in which the historic banner was kept, November 2023',
       '20231125-142205.jpg':
-        'A moment in the life of the Compagnia, November 2023',
-      'wa-2024-06-10-133426-1.jpeg': 'Photograph of the Compagnia, June 2024',
+        'The historic banner folded inside its box, November 2023',
+      'wa-2024-06-10-133426-1.jpeg':
+        "The historic banner with the image of Sant'Eligio, before its restoration",
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Group photograph of the members of the Compagnia, July 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -200,7 +203,7 @@ export const en: typeof it = {
     metaDescription: "News and updates from the Compagnia di Sant'Eligio.",
     heroTitle: 'News',
     heroSubtitle: 'News from the Compagnia',
-    heroAlt: 'Register of the Compagnia',
+    heroAlt: 'Group photograph of the members of the Compagnia, 2023',
     empty: 'No news has been published yet.',
     italianOnly:
       "The entries below are snapshots of the Compagnia's register and are published in Italian only: they consist almost entirely of members' names.",

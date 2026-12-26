@@ -2,24 +2,18 @@
 import Base from '../../layouts/Base.astro';
 import Hero from '../Hero.astro';
 import { Image, getImage } from 'astro:assets';
+import { PHOTOS } from '../../photos';
 import { localeFromUrl, localePath, useTranslations, fill } from '../../i18n';
 
-// The grid thumbnails and the enlarged view are generated at build time by
-// astro:assets. The originals stay under public/ because other pages reference
-// them by URL (Base.astro's default OG image, the Hero backgrounds, the news
-// covers), so importing them here derives every size from a single source of
-// truth rather than keeping a second copy of ~7 MB of photos under src/.
+// The grid thumbnails and the enlarged view are generated at build time from the
+// originals under public/ (see src/photos.ts).
 //
 // Every image in public/santeligio/ is discovered automatically, so a photo
 // added there can never silently go missing from the gallery. Its description
 // comes from the current locale's dictionary; one without an entry falls back
 // to a generic description rather than being dropped.
-const files = import.meta.glob<{ default: ImageMetadata }>(
-  '../../../public/santeligio/*.{jpg,jpeg,png,webp,avif}',
-  { eager: true },
-);
 const byName = new Map(
-  Object.entries(files).map(([path, mod]) => [path.split('/').pop()!, mod.default]),
+  [...PHOTOS].map(([path, meta]) => [path.replace('/santeligio/', ''), meta]),
 );
 
 const lang = localeFromUrl(Astro.url);
@@ -75,7 +69,7 @@ const gallery = await Promise.all(
 
   <section class="mx-auto max-w-5xl px-4 py-12">
     <p class="mb-8 text-ink-700">{t.galleria.intro}</p>
-    <div class="grid grid-cols-2 gap-4 sm:grid-cols-3">
+    <div class="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3">
       {
         gallery.map((img, i) => (
           <a
@@ -84,20 +78,23 @@ const gallery = await Promise.all(
             data-index={i}
             data-alt={img.alt}
             data-original={img.original}
-            class="block rounded-lg"
+            class="group block rounded-lg"
           >
             <Image
               src={img.src}
-              alt={img.alt}
+              alt=""
               widths={[320, 640]}
               width={640}
               sizes="(min-width: 640px) 320px, 50vw"
               format="webp"
               quality="mid"
-              class="aspect-square w-full rounded-lg object-cover transition hover:opacity-90"
+              class="aspect-square w-full rounded-lg object-cover transition group-hover:opacity-90"
               loading="lazy"
               decoding="async"
             />
+            <span class="mt-2 block text-sm text-ink-700 group-hover:text-wine-700">
+              {img.alt}
+            </span>
           </a>
         ))
       }
@@ -150,8 +147,9 @@ const gallery = await Promise.all(
         </button>
       </div>
 
-      <p class="px-4 py-3 text-sm">
-        <a id="lightbox-original" class="text-parchment-100 underline" href="">
+      <p class="flex flex-wrap gap-x-4 gap-y-1 px-4 py-3 text-sm text-parchment-100">
+        <span id="lightbox-caption" aria-hidden="true"></span>
+        <a id="lightbox-original" class="underline" href="">
           {t.galleria.openOriginal}
         </a>
       </p>
@@ -166,6 +164,7 @@ const gallery = await Promise.all(
 
       var img = document.getElementById('lightbox-img');
       var original = document.getElementById('lightbox-original');
+      var caption = document.getElementById('lightbox-caption');
       var counter = document.getElementById('lightbox-counter');
       var close = document.getElementById('lightbox-close');
       var prev = document.getElementById('lightbox-prev');
@@ -190,6 +189,7 @@ const gallery = await Promise.all(
         );
         img.src = link.getAttribute('href');
         img.alt = link.getAttribute('data-alt') || '';
+        caption.textContent = img.alt;
         original.href = link.getAttribute('data-original');
         counter.textContent = counterTemplate
           .replace('{n}', current + 1)
