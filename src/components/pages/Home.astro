@@ -52,6 +52,33 @@ const t = useTranslations(lang);
     </div>
   </section>
 
+  <section
+    class="mx-auto grid max-w-5xl items-center gap-8 px-4 py-16 md:grid-cols-2"
+  >
+    <Image
+      src={photo('/santeligio/20190818-convenzione-1858-pag1.jpg')}
+      alt={t.convenzione.photoAlt}
+      widths={[480, 960]}
+      sizes="(min-width: 1024px) 480px, (min-width: 768px) 50vw, 100vw"
+      format="webp"
+      quality="mid"
+      class="w-full rounded-lg md:order-last"
+      loading="lazy"
+    />
+    <div>
+      <h2 class="font-serif text-3xl text-ink-900">
+        {t.convenzione.heroTitle}
+      </h2>
+      <p class="mt-4 leading-relaxed text-ink-700">{t.convenzione.intro[0]}</p>
+      <a
+        href={localePath('/convenzione', lang)}
+        class="mt-6 inline-block rounded bg-wine-700 px-6 py-3 font-medium text-parchment-50 transition hover:bg-wine-800"
+      >
+        {t.home.convenzioneCta}
+      </a>
+    </div>
+  </section>
+
   <section class="relative isolate overflow-hidden">
     <Image
       src={photo('/santeligio/2024-07-07-foto-gruppo-compagnia.jpg')}

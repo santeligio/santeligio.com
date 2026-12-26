@@ -54,6 +54,7 @@ export const it = {
     sociAlt: 'Foto di gruppo dei Soci della Compagnia, luglio 2024',
     sociCta: "Vedi l'elenco dei soci",
     bajaCta: 'Scopri la Baja',
+    convenzioneCta: 'Leggi la Convenzione',
   },
 
   storia: {
