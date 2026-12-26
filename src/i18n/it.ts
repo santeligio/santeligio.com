@@ -32,6 +32,7 @@ export const it = {
     footerContacts: 'Contatti',
     rightsReserved: 'Tutti i diritti riservati.',
     privacy: 'Privacy',
+    credits: 'Crediti',
   },
 
   hint: {
@@ -223,6 +224,28 @@ export const it = {
     privacyBody:
       "Il materiale storico e archivistico pubblicato su questo sito è di natura documentaria. I nominativi dei Soci viventi sono pubblicati solo con il loro consenso. Per richieste relative ai propri dati, scrivete all'indirizzo sopra indicato. Leggi l'",
     privacyLink: 'informativa completa sulla privacy',
+  },
+
+  crediti: {
+    metaTitle: 'Crediti',
+    metaDescription:
+      "Chi ha contribuito ai testi e al sito della Compagnia di Sant'Eligio di Vernante.",
+    heroTitle: 'Crediti',
+    intro:
+      "Questo sito esiste grazie a chi custodisce e racconta la storia della Compagnia di Sant'Eligio. Ringraziamo in particolare:",
+    textsTitle: 'Testi',
+    bajaCredit: 'testo del passaggio delle consegne della Baja',
+    convenzioneCredit:
+      'trascrizione della Convenzione del 1858 dal libro dei Soci (2014)',
+    and: 'e',
+    siteTitle: 'Sito web',
+    siteAuthor: 'Realizzazione:',
+    siteBuilt:
+      'Il sito è realizzato con Astro e pubblicato su Netlify. Il codice sorgente è disponibile su',
+    siteLicence: 'con licenza MIT.',
+    reuseTitle: 'Uso dei testi e delle fotografie',
+    reuseBody:
+      'I diritti sui testi e sulle fotografie sono riservati. Per chiedere il permesso di utilizzarli, o per segnalare un credito mancante, scrivi a',
   },
 
   privacy: {
