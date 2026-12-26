@@ -55,6 +55,7 @@ export const en: typeof it = {
     sociAlt: 'Group photograph of the members of the Compagnia, July 2024',
     sociCta: 'See the list of members',
     bajaCta: 'Discover the Baja',
+    convenzioneCta: 'Read the Convention',
   },
 
   storia: {
