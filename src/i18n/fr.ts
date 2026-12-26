@@ -225,6 +225,11 @@ export const fr: typeof it = {
     heroTitle: 'Contact',
     intro:
       'Pour toute information, demande ou signalement, vous pouvez nous écrire à :',
+    qrTitle: 'Code QR',
+    qrBody:
+      "Scannez le code avec l'appareil photo de votre téléphone pour ouvrir le site, ou téléchargez-le pour l'imprimer sur des dépliants et des affiches.",
+    qrAlt: 'Code QR qui ouvre www.santeligio.com',
+    qrDownload: 'Télécharger au format',
     privacyTitle: 'Confidentialité',
     privacyBody:
       "Le matériel historique et archivistique publié sur ce site a un caractère documentaire. Les noms des membres vivants ne sont publiés qu'avec leur consentement. Pour toute demande concernant vos propres données, écrivez à l'adresse ci-dessus. Lisez la ",

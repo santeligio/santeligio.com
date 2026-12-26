@@ -28,6 +28,24 @@ const t = useTranslations(lang);
     </p>
 
     <h2 class="mt-10 font-serif text-xl text-ink-900">
+      {t.contatti.qrTitle}
+    </h2>
+    <p class="mt-2 text-ink-700">{t.contatti.qrBody}</p>
+    <img
+      class="mt-4 h-48 w-48 border border-parchment-200"
+      src="/qr-santeligio.svg"
+      alt={t.contatti.qrAlt}
+      width="192"
+      height="192"
+    />
+    <p class="mt-2 text-sm text-ink-700">
+      {t.contatti.qrDownload}{' '}
+      <a class="text-wine-700 underline" href="/qr-santeligio.svg" download>SVG</a>
+      {' · '}
+      <a class="text-wine-700 underline" href="/qr-santeligio.png" download>PNG</a>
+    </p>
+
+    <h2 class="mt-10 font-serif text-xl text-ink-900">
       {t.contatti.privacyTitle}
     </h2>
     <p class="mt-2 text-ink-700">

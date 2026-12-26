@@ -220,6 +220,11 @@ export const en: typeof it = {
     heroTitle: 'Contact',
     intro:
       'For information, enquiries or to get in touch, please write to us at:',
+    qrTitle: 'QR code',
+    qrBody:
+      "Point your phone's camera at the code to open the site, or download it to print on leaflets and posters.",
+    qrAlt: 'QR code that opens www.santeligio.com',
+    qrDownload: 'Download as',
     privacyTitle: 'Privacy',
     privacyBody:
       'The historical and archival material published on this site is documentary in nature. The names of living members are published only with their consent. For requests concerning your own data, please write to the address above. Read the ',
