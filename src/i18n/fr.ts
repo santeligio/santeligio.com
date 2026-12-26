@@ -93,7 +93,7 @@ export const fr: typeof it = {
     photoAlt: 'Les premières lignes manuscrites de la Convention de 1858',
     photoCaption: 'Le début de la Convention dans le manuscrit original.',
     sourceNote:
-      "Le texte provient d'une transcription du livre des membres réalisée en 2014.",
+      'Le texte provient de la transcription du livre des membres réalisée en 2014 par Maurizia Bertaina et Loretta Macario.',
     translationNote: 'Ceci est une traduction française du texte italien.',
     documents: [
       {

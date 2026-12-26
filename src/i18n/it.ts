@@ -89,7 +89,7 @@ export const it = {
     photoAlt: 'Le prime righe manoscritte della Convenzione del 1858',
     photoCaption: "L'inizio della Convenzione nel manoscritto originale.",
     sourceNote:
-      "Testo tratto da una trascrizione del libro dei Soci eseguita nel 2014. La lingua dell'epoca è stata conservata; sono state corrette solo alcune sviste evidenti di battitura e le prime righe seguono il manoscritto.",
+      "Testo tratto dalla trascrizione del libro dei Soci eseguita nel 2014 da Maurizia Bertaina e Loretta Macario. La lingua dell'epoca è stata conservata; sono state corrette solo alcune sviste evidenti di battitura e le prime righe seguono il manoscritto.",
     // Only rendered in the translated versions.
     translationNote: '',
     documents: [
