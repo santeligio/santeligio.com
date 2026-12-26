@@ -1,5 +1,5 @@
 {
-    "image": "mcr.microsoft.com/devcontainers/universal:2",
+    "image": "mcr.microsoft.com/devcontainers/universal:6",
     // Astro 7 needs Node >= 22.23.4; keep in step with netlify.toml and package.json.
     "features": {
         "ghcr.io/devcontainers/features/node:2": {
@@ -10,6 +10,8 @@
         "vscode": {
             "extensions": [
                 "Anthropic.claude-code",                // Claude Code for VS Code by Anthropic
+                "astro-build.astro-vscode",
+                "bradlc.vscode-tailwindcss",
                 "george-alisson.html-preview-vscode",
                 "GitHub.vscode-pull-request-github",
                 "juggernautjp.less-toml",
