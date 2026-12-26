@@ -58,9 +58,6 @@ export const fr: typeof it = {
     sociAlt: 'Photo de groupe des membres de la Compagnia, juillet 2024',
     sociCta: 'Voir la liste des membres',
     bajaCta: 'Découvrir la Baja',
-    eventsTitle: 'Prochains rendez-vous',
-    eventsBody:
-      "Venez à la mairie de Vernante voir l'ancienne bannière de la Compagnia après sa restauration !",
   },
 
   storia: {
@@ -73,8 +70,8 @@ export const fr: typeof it = {
     linkStoria: 'Histoire',
     linkSoci: 'Liste des membres',
     body: [
-      "Le plus ancien témoignage de la Compagnia di Sant'Eligio de Vernante remonte au 5 avril 1858, date de la Convention signée par une vingtaine de membres qui exerçaient le métier de charretier — « Cartouné » dans le dialecte de Vernante.",
-      "Le métier de « Cartouné » — que l'on pourrait comparer à celui de routier aujourd'hui — était un métier très lucratif dans la vallée de la Vermenagna, qui a toujours été une voie de liaison entre la province de Cuneo et la mer.",
+      "Le plus ancien témoignage de la Compagnia di Sant'Eligio de Vernante remonte au 5 avril 1858, date de la Convention signée par une vingtaine de membres qui exerçaient le métier de charretier — « Cartunè » dans le dialecte de Vernante.",
+      "Le métier de « Cartunè » — que l'on pourrait comparer à celui de routier aujourd'hui — était un métier très lucratif dans la vallée de la Vermenagna, qui a toujours été une voie de liaison entre la province de Cuneo et la mer.",
       "La Compagnia di Sant'Eligio est constituée des descendants de ses membres fondateurs, et se transmet rigoureusement par ordre d'ancienneté au plus jeune descendant mâle.",
     ],
     photoAlt: 'Membres en 2026',

@@ -55,9 +55,6 @@ export const en: typeof it = {
     sociAlt: 'Group photograph of the members of the Compagnia, July 2024',
     sociCta: 'See the list of members',
     bajaCta: 'Discover the Baja',
-    eventsTitle: 'Upcoming events',
-    eventsBody:
-      "Come to Vernante town hall to see the Compagnia's historic banner after its restoration!",
   },
 
   storia: {
@@ -70,8 +67,8 @@ export const en: typeof it = {
     linkStoria: 'History',
     linkSoci: 'List of members',
     body: [
-      'The earliest record of the Compagnia di Sant\'Eligio of Vernante dates from 5 April 1858, when some twenty members who worked as carters signed the Convention — "Cartouné" in the dialect of Vernante.',
-      'The trade of the "Cartouné" — comparable to that of a lorry driver today — was a very profitable one in the Vermenagna valley, which has always been a route between the province of Cuneo and the sea.',
+      'The earliest record of the Compagnia di Sant\'Eligio of Vernante dates from 5 April 1858, when some twenty members who worked as carters signed the Convention — "Cartunè" in the dialect of Vernante.',
+      'The trade of the "Cartunè" — comparable to that of a lorry driver today — was a very profitable one in the Vermenagna valley, which has always been a route between the province of Cuneo and the sea.',
       "The Compagnia di Sant'Eligio is made up of the descendants of its founding members, and passes strictly down the line of seniority to the youngest male descendant.",
     ],
     photoAlt: 'Members in 2026',
