@@ -68,12 +68,68 @@ export const it = {
     body: [
       'La più antica testimonianza della Compagnia di Sant\'Eligio di Vernante risale al 5 aprile 1858, data della Convenzione sottoscritta da una ventina di Soci che praticavano la professione del Carrettiere (in dialetto Vernantese, "Cartunè").',
       'La professione del "Cartunè" — che potremmo paragonare a quella del camionista dei giorni nostri — rappresentava un mestiere molto redditizio nella Valle Vermenagna, da sempre via di collegamento tra la Provincia di Cuneo e il mare.',
-      "La Compagnia di Sant'Eligio è costituita dai discendenti dei Soci Fondatori e si tramanda rigorosamente per linea gerarchica al discendente maschio più giovane.",
+      "La Compagnia di Sant'Eligio si tramanda per tradizione nelle famiglie dei Soci.",
     ],
+    convenzioneCta: 'Leggi il testo completo della Convenzione del 1858',
     photoAlt: 'Soci 2026',
     sociTitle: 'I Soci della Compagnia',
     sociUpdated: '(Ultimo aggiornamento: 12 luglio 2026)',
     priore: '(Priore)',
+  },
+
+  convenzione: {
+    metaTitle: 'La Convenzione del 1858',
+    metaDescription:
+      "Il testo completo della Convenzione del 5 aprile 1858 con cui i Soci della Compagnia di Sant'Eligio di Vernante si diedero le loro regole, e l'aggiornamento del 1973.",
+    heroTitle: 'La Convenzione del 1858',
+    intro: [
+      "Il 5 aprile 1858 i Soci della Compagnia di Sant'Eligio misero per iscritto le regole della Compagnia: come se ne entrava a far parte, come si dividevano le spese della festa, come si sarebbe restaurata la cappella e come si prendevano le decisioni.",
+      'Il 15 agosto 1973 i Soci confermarono quelle regole, aggiornando la quota e precisando alcuni punti. Di seguito riportiamo entrambi i testi.',
+    ],
+    photoAlt: 'Le prime righe manoscritte della Convenzione del 1858',
+    photoCaption: "L'inizio della Convenzione nel manoscritto originale.",
+    sourceNote:
+      "Testo tratto da una trascrizione del libro dei Soci eseguita nel 2014. La lingua dell'epoca è stata conservata; sono state corrette solo alcune sviste evidenti di battitura e le prime righe seguono il manoscritto.",
+    // Only rendered in the translated versions.
+    translationNote: '',
+    documents: [
+      {
+        title: 'Convenzione, 5 aprile 1858',
+        opening: [
+          "L'anno mille ottocento cinquant'otto ed alli cinque di Aprile, in Vernante.",
+          "Convocatisi volontariamente li individui alla presente sottoscritti ad oggetto di meglio regolarizzare il servizio della veneranda compagnia di Sant'Eligio eretta nella Chiesa di tal nome in questo luogo di Vernante, hanno di buon accordo patuito e stabilito quanto infrasegue cioè:",
+        ],
+        articles: [
+          "Tutte le persone alla presente sottoscritte o che fossero per sottoscriversi in avvenire o sottosegnarsi in presenza di due testimoni sono e s'intenderanno senz'altro costituiti Soci della detta veneranda compagnia di Sant'Eligio.",
+          "Tutti li soci sono obbligati di concorrere annualmente e puntualmente alle spese solite a farsi in occasione della festa di Sant'Eligio e così anche per la musica e cena come si è sinora praticato.",
+          "Desiderando la compagnia di far ristorare ed ampliare la cappella di Sant'Eligio tutti li soci saranno tenuti a contribuirvi a semplice richiesta per la somma di Lire dieci caduno come pure pel trasporto dei materiali necessari.",
+          "Dovranno li soci intervenire secondo il praticato delle Sacre Funzioni e solennità della Festa di Sant'Eligio salvo legittimo impedimento che non dispenserà però mai dal pagamento della rispettiva quota.",
+          "Se qualcheduni fra i soci intendesse dismettersi ossia ritirarsi dalla società dovrà farne dichiarazione verbale in presenza di due testimoni al Sig. Priore o Abbà della compagnia tre mesi almeno prima della Festa di Sant'Eligio, ed intanto dovrà pagare per una volta tanto Lire dieci, le quali serviranno per far fronte a concorrere alle spese della successiva Festa.",
+          'E finalmente occorrendo qualche contestazione fra i Soci o di provvedere per qualche altro bisogno od emergenza relativa al buon andamento della Società dovranno tutti essere personalmente invitati a radunarsi in un giorno ed ora fissa, e trovandosi almeno presenti i due terzi dei Soci potranno deliberare a pluralità di voti e le determinazioni prese saranno obbligatorie per tutti i Soci.',
+        ],
+        closing: [
+          'Quanto sovra li sottoscritti promettono di osservare ed eseguire a pena di stare in caso contrario al ristoro dei danni e spese.',
+          "E siccome la Cappella di Sant'Eligio è di proprietà Comunale la Società si riserva di implorarne l'assistenza di quell'Amministrazione e la sua cooperazione per quanto riflette le ristorazioni necessarie al fabbricato di detta Chiesa.",
+          'E la presente sarà depositata negli archivi del Comune per avervi ove di uopo il debito ricorso.',
+          "N.B. L'Abbà sarà sempre nominato per turno e chi si rifiutasse dovrà pagare la multa di Lire venti a favore della Società, patto questo di rigore.",
+          '[Seguono le firme dei Soci]',
+        ],
+      },
+      {
+        title: 'Integrazione e aggiornamento, 15 agosto 1973',
+        opening: [
+          'Integrazione ed aggiornamento della scrittura di convenzione "Compagnia di S. Eligio".',
+          "L'anno 1973 li 15 Agosto nella casa del Priore in carica Macario geom. Aldo, dopo espressione dei vari pareri si delibera quanto segue:",
+        ],
+        articles: [
+          "È ammessa l'entratura di nuovi soci, restando ferme tutte le condizioni della precedente scrittura, del 5/4/1858, aggiornando solo la quota da Lire 10 a Lire 10.000, pari a 1000 volte la rivalutazione.",
+          'Per quanto riguarda la cavalcata alla Festa avrà diritto di precedenza il socio più anziano o chi per esso.',
+          'Il Priore o Abbà che per turno spetta dovrà (salvo casi di impedimento) presenziare almeno per il trapasso delle consegne.',
+        ],
+        closing: ['Letto confermato e sottoscritto.', 'Vernante, 15/8/1973'],
+      },
+    ],
+    backLink: 'Torna alla storia della Compagnia',
   },
 
   baja: {

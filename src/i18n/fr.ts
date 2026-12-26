@@ -72,12 +72,67 @@ export const fr: typeof it = {
     body: [
       "Le plus ancien témoignage de la Compagnia di Sant'Eligio de Vernante remonte au 5 avril 1858, date de la Convention signée par une vingtaine de membres qui exerçaient le métier de charretier — « Cartunè » dans le dialecte de Vernante.",
       "Le métier de « Cartunè » — que l'on pourrait comparer à celui de routier aujourd'hui — était un métier très lucratif dans la vallée de la Vermenagna, qui a toujours été une voie de liaison entre la province de Cuneo et la mer.",
-      "La Compagnia di Sant'Eligio est constituée des descendants de ses membres fondateurs, et se transmet rigoureusement par ordre d'ancienneté au plus jeune descendant mâle.",
+      "La Compagnia di Sant'Eligio se transmet par tradition au sein des familles de ses membres.",
     ],
+    convenzioneCta: 'Lire le texte complet de la Convention de 1858',
     photoAlt: 'Membres en 2026',
     sociTitle: 'Les membres de la Compagnia',
     sociUpdated: '(Dernière mise à jour : 12 juillet 2026)',
     priore: '(Priore)',
+  },
+
+  convenzione: {
+    metaTitle: 'La Convention de 1858',
+    metaDescription:
+      "Le texte complet de la Convention du 5 avril 1858, par laquelle les membres de la Compagnia di Sant'Eligio de Vernante fixèrent leurs règles, et sa mise à jour de 1973.",
+    heroTitle: 'La Convention de 1858',
+    intro: [
+      "Le 5 avril 1858, les membres de la Compagnia di Sant'Eligio mirent par écrit les règles de la Compagnia : comment on y entrait, comment se partageaient les frais de la fête, comment la chapelle serait restaurée et comment se prenaient les décisions.",
+      'Le 15 août 1973, les membres confirmèrent ces règles, en actualisant la cotisation et en précisant quelques points. Les deux textes sont reproduits ci-dessous.',
+    ],
+    photoAlt: 'Les premières lignes manuscrites de la Convention de 1858',
+    photoCaption: 'Le début de la Convention dans le manuscrit original.',
+    sourceNote:
+      "Le texte provient d'une transcription du livre des membres réalisée en 2014.",
+    translationNote: 'Ceci est une traduction française du texte italien.',
+    documents: [
+      {
+        title: 'Convention, 5 avril 1858',
+        opening: [
+          "L'an mille huit cent cinquante-huit, le cinq avril, à Vernante.",
+          "Les personnes soussignées, réunies de leur plein gré afin de mieux régler le service de la vénérable Compagnia di Sant'Eligio, établie dans l'église du même nom en ce lieu de Vernante, ont d'un commun accord convenu et arrêté ce qui suit :",
+        ],
+        articles: [
+          "Toutes les personnes qui ont signé le présent acte, ou qui à l'avenir le signeraient ou y apposeraient leur marque en présence de deux témoins, sont et seront sans autre formalité considérées comme membres de ladite vénérable Compagnia di Sant'Eligio.",
+          "Tous les membres sont tenus de contribuer, chaque année et ponctuellement, aux dépenses habituelles de la fête de Sant'Eligio, ainsi qu'à celles de la musique et du dîner, comme cela s'est pratiqué jusqu'à présent.",
+          "La Compagnia désirant faire restaurer et agrandir la chapelle de Sant'Eligio, tous les membres seront tenus d'y contribuer, sur simple demande, pour la somme de dix lires chacun, ainsi que pour le transport des matériaux nécessaires.",
+          "Les membres devront assister, selon l'usage, aux offices sacrés et aux solennités de la fête de Sant'Eligio, sauf empêchement légitime, lequel ne dispensera toutefois jamais du paiement de la quote-part de chacun.",
+          "Si l'un des membres entendait démissionner, c'est-à-dire se retirer de la société, il devra en faire la déclaration verbale, en présence de deux témoins, au Priore ou Abbà de la Compagnia, trois mois au moins avant la fête de Sant'Eligio, et devra entre-temps payer, une fois pour toutes, dix lires, qui serviront à contribuer aux dépenses de la fête suivante.",
+          "Enfin, en cas de contestation entre les membres, ou s'il fallait pourvoir à quelque autre besoin ou urgence touchant la bonne marche de la société, tous devront être personnellement invités à se réunir à un jour et à une heure fixés ; si les deux tiers au moins des membres sont présents, ils pourront délibérer à la majorité des voix, et les décisions prises seront obligatoires pour tous les membres.",
+        ],
+        closing: [
+          "Les soussignés promettent d'observer et d'exécuter ce qui précède, sous peine, dans le cas contraire, de répondre des dommages et des frais.",
+          "Et comme la chapelle de Sant'Eligio est propriété communale, la société se réserve de solliciter l'assistance et la coopération de cette administration pour les travaux de restauration nécessaires au bâtiment de ladite église.",
+          'Et le présent acte sera déposé aux archives de la commune, afin de pouvoir y recourir dûment en cas de besoin.',
+          "N.B. L'Abbà sera toujours nommé à tour de rôle, et celui qui refuserait devra payer une amende de vingt lires au profit de la société ; cette condition est de rigueur.",
+          '[Suivent les signatures des membres]',
+        ],
+      },
+      {
+        title: 'Complément et mise à jour, 15 août 1973',
+        opening: [
+          'Complément et mise à jour de la convention écrite « Compagnia di S. Eligio ».',
+          "L'an 1973, le 15 août, au domicile du Priore en exercice, le géomètre Aldo Macario, après expression des différents avis, il est décidé ce qui suit :",
+        ],
+        articles: [
+          "L'entrée de nouveaux membres est admise. Toutes les conditions de l'acte précédent, du 5 avril 1858, restent en vigueur ; seule la cotisation est actualisée, de 10 à 10 000 lires, soit une revalorisation de 1 000 fois.",
+          'Pour la cavalcade lors de la fête, le membre le plus ancien, ou la personne qui le remplace, aura droit de préséance.',
+          'Le Priore ou Abbà dont vient le tour devra (sauf empêchement) être présent au moins pour le passage de témoin.',
+        ],
+        closing: ['Lu, confirmé et signé.', 'Vernante, le 15 août 1973'],
+      },
+    ],
+    backLink: "Retour à l'histoire de la Compagnia",
   },
 
   baja: {
