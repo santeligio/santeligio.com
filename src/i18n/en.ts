@@ -90,7 +90,7 @@ export const en: typeof it = {
     photoAlt: 'The first handwritten lines of the 1858 Convention',
     photoCaption: 'The opening of the Convention in the original manuscript.',
     sourceNote:
-      "The text comes from a transcription of the members' book made in 2014.",
+      "The text comes from the transcription of the members' book made in 2014 by Maurizia Bertaina and Loretta Macario.",
     translationNote: 'This is an English translation of the Italian text.',
     documents: [
       {
