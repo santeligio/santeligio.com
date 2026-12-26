@@ -8,6 +8,7 @@ import {
   LOCALES,
   DEFAULT_LOCALE,
   dictionaries,
+  isTranslated,
   localeFromUrl,
   localePath,
   useTranslations,
@@ -18,6 +19,8 @@ interface Props {
   description?: string;
   /** Path to an OG/social image under /public. */
   image?: string;
+  /** Keep the page out of search results. */
+  noindex?: boolean;
 }
 
 // The locale comes from the URL rather than a prop, so every page gets it right
@@ -29,6 +32,7 @@ const {
   title,
   description = t.siteDescription,
   image = '/santeligio/2024-07-07-foto-gruppo-compagnia.jpg',
+  noindex = false,
 } = Astro.props;
 
 const pageTitle = title ? `${title} — ${SITE.title}` : SITE.title;
@@ -36,7 +40,9 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const imageUrl = new URL(image, SITE.url).href;
 
 // hreflang alternates for every language this page exists in, plus x-default
-// pointing at the Italian original.
+// pointing at the Italian original. Untranslated pages get none: advertising
+// URLs that do not exist sends search engines to 404s.
+const translated = isTranslated(Astro.url.pathname);
 const alternates = LOCALES.map((code) => ({
   code,
   href: new URL(localePath(Astro.url.pathname, code), SITE.url).href,
@@ -54,17 +60,23 @@ const xDefault = new URL(
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <link rel="canonical" href={canonical} />
+    {
+      noindex ? (
+        <meta name="robots" content="noindex" />
+      ) : (
+        <link rel="canonical" href={canonical} />
+      )
+    }
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
 
     {
-      alternates.map((alt) => (
+      translated && alternates.map((alt) => (
         <link rel="alternate" hreflang={dictionaries[alt.code].htmlLang} href={alt.href} />
       ))
     }
-    <link rel="alternate" hreflang="x-default" href={xDefault} />
+    {translated && <link rel="alternate" hreflang="x-default" href={xDefault} />}
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />

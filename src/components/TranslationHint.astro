@@ -7,7 +7,7 @@ import {
   LOCALES,
   dictionaries,
   localeFromUrl,
-  localePath,
+  switchPath,
   useTranslations,
   fill,
 } from '../i18n';
@@ -16,13 +16,11 @@ const lang = localeFromUrl(Astro.url);
 const t = useTranslations(lang);
 
 // Where each language's version of this page lives, for the client script.
-const path = Astro.url.pathname;
-const targetPath = /^\/news\/.+/.test(path) ? '/news' : path;
 const available = LOCALES.filter((code) => code !== lang).map((code) => ({
   code,
   htmlLang: dictionaries[code].htmlLang,
   label: dictionaries[code].label,
-  href: localePath(targetPath, code),
+  href: switchPath(Astro.url.pathname, code),
   // Built per language so the offer is written in the language being offered.
   message: fill(dictionaries[code].hint.available, {
     lang: dictionaries[code].label,
@@ -33,8 +31,9 @@ const available = LOCALES.filter((code) => code !== lang).map((code) => ({
 }));
 ---
 
-<div
+<aside
   id="translation-hint"
+  aria-label={t.ui.language}
   class="border-b border-parchment-200 bg-parchment-100 text-ink-700"
   data-current={lang}
   data-available={JSON.stringify(available)}
@@ -58,7 +57,7 @@ const available = LOCALES.filter((code) => code !== lang).map((code) => ({
       ✕
     </button>
   </div>
-</div>
+</aside>
 
 <script is:inline>
   (function () {

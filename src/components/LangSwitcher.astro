@@ -3,24 +3,17 @@ import {
   LOCALES,
   dictionaries,
   localeFromUrl,
-  localePath,
+  switchPath,
   useTranslations,
 } from '../i18n';
 
 const lang = localeFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-// The registry posts under /news/<slug> exist in Italian only, so switching
-// language from one would land on a page that does not exist. Send those to the
-// localised News index instead of a 404.
-const path = Astro.url.pathname;
-const isItalianOnly = /^\/news\/.+/.test(path);
-const targetPath = isItalianOnly ? '/news' : path;
-
 const options = LOCALES.map((code) => ({
   code,
   label: dictionaries[code].label,
-  href: localePath(targetPath, code),
+  href: switchPath(Astro.url.pathname, code),
   current: code === lang,
 }));
 ---
