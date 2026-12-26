@@ -37,6 +37,7 @@ export const fr: typeof it = {
     footerContacts: 'Contact',
     rightsReserved: 'Tous droits réservés.',
     privacy: 'Confidentialité',
+    credits: 'Crédits',
   },
 
   hint: {
@@ -228,6 +229,31 @@ export const fr: typeof it = {
     privacyBody:
       "Le matériel historique et archivistique publié sur ce site a un caractère documentaire. Les noms des membres vivants ne sont publiés qu'avec leur consentement. Pour toute demande concernant vos propres données, écrivez à l'adresse ci-dessus. Lisez la ",
     privacyLink: 'notice de confidentialité complète',
+  },
+
+  crediti: {
+    metaTitle: 'Crédits',
+    metaDescription:
+      "Les personnes qui ont contribué aux textes et au site de la Compagnia di Sant'Eligio de Vernante.",
+    heroTitle: 'Crédits',
+    intro:
+      "Ce site existe grâce à ceux qui préservent et racontent l'histoire de la Compagnia di Sant'Eligio. Nous remercions en particulier :",
+    textsTitle: 'Textes',
+    bajaCredit: 'texte du passage de témoin de la Baja',
+    convenzioneCredit:
+      'transcription de la Convention de 1858 à partir du livre des membres (2014)',
+    and: 'et',
+    photosTitle: 'Photographies',
+    photosBody:
+      'Certaines des photographies publiées sur ce site sont dues à :',
+    siteTitle: 'Site web',
+    siteAuthor: 'Réalisation :',
+    siteBuilt:
+      'Le site est réalisé avec Astro et publié sur Netlify. Le code source est disponible sur',
+    siteLicence: 'sous licence MIT.',
+    reuseTitle: 'Utilisation des textes et des photographies',
+    reuseBody:
+      'Les droits sur les textes et les photographies sont réservés. Pour demander la permission de les utiliser, ou pour signaler un crédit manquant, écrivez à',
   },
 
   privacy: {

@@ -35,6 +35,7 @@ export const en: typeof it = {
     footerContacts: 'Contact',
     rightsReserved: 'All rights reserved.',
     privacy: 'Privacy',
+    credits: 'Credits',
   },
 
   hint: {
@@ -223,6 +224,30 @@ export const en: typeof it = {
     privacyBody:
       'The historical and archival material published on this site is documentary in nature. The names of living members are published only with their consent. For requests concerning your own data, please write to the address above. Read the ',
     privacyLink: 'full privacy notice',
+  },
+
+  crediti: {
+    metaTitle: 'Credits',
+    metaDescription:
+      "The people behind the texts and the website of the Compagnia di Sant'Eligio of Vernante.",
+    heroTitle: 'Credits',
+    intro:
+      "This site exists thanks to those who preserve and tell the history of the Compagnia di Sant'Eligio. Our particular thanks go to:",
+    textsTitle: 'Texts',
+    bajaCredit: 'text of the handover of the Baja',
+    convenzioneCredit:
+      "transcription of the 1858 Convention from the members' book (2014)",
+    and: 'and',
+    photosTitle: 'Photographs',
+    photosBody: 'Some of the photographs on this site are thanks to:',
+    siteTitle: 'Website',
+    siteAuthor: 'Created by',
+    siteBuilt:
+      'The site is built with Astro and published on Netlify. The source code is available on',
+    siteLicence: 'under the MIT licence.',
+    reuseTitle: 'Use of texts and photographs',
+    reuseBody:
+      'All rights to the texts and photographs are reserved. To ask for permission to use them, or to report a missing credit, write to',
   },
 
   privacy: {

@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hero from '../Hero.astro';
+import { SITE } from '../../consts';
+import { localeFromUrl, localePath, useTranslations } from '../../i18n';
+
+// Living people are named here only with their consent (see the readme).
+const lang = localeFromUrl(Astro.url);
+const t = useTranslations(lang).crediti;
+---
+
+<Base title={t.metaTitle} description={t.metaDescription}>
+  <Hero
+    compact
+    image="/santeligio/santeligio_1900.jpg"
+    imageAlt=""
+    title={t.heroTitle}
+  />
+
+  <article class="prose-eligio mx-auto max-w-3xl px-4 py-12">
+    <p>{t.intro}</p>
+
+    <h2>{t.textsTitle}</h2>
+    <ul>
+      <li>
+        <b>Loretta Macario</b> — <a href={localePath('/baja', lang)}
+          >{t.bajaCredit}</a
+        >
+      </li>
+      <li>
+        <b>Maurizia Bertaina</b>
+        {t.and}
+        <b>Loretta Macario</b> — <a href={localePath('/convenzione', lang)}
+          >{t.convenzioneCredit}</a
+        >
+      </li>
+    </ul>
+
+    <h2>{t.photosTitle}</h2>
+    <p>{t.photosBody}</p>
+    <ul>
+      <li><b>Nuccia Cavallera</b> (Nonna Nuccia)</li>
+      <li><b>Maurizio Macario</b> (Mitto)</li>
+      <li><b>Gianpaolo Macario</b></li>
+    </ul>
+
+    <h2>{t.siteTitle}</h2>
+    <p>{t.siteAuthor} <b>Gianpaolo Macario</b>.</p>
+    <p>
+      {t.siteBuilt}
+      <a
+        href="https://github.com/santeligio/santeligio.com"
+        target="_blank"
+        rel="noopener noreferrer">GitHub</a
+      >
+      {t.siteLicence}
+    </p>
+
+    <h2>{t.reuseTitle}</h2>
+    <p>
+      {t.reuseBody}
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+  </article>
+</Base>

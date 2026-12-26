@@ -35,6 +35,14 @@ const year = new Date().getFullYear();
             </li>
           ))
         }
+        <li>
+          <a
+            class="inline-block py-1 hover:text-gold-500"
+            href={localePath('/crediti', lang)}
+          >
+            {t.ui.credits}
+          </a>
+        </li>
       </ul>
     </nav>
 
@@ -57,6 +65,9 @@ const year = new Date().getFullYear();
       <span>© 2023–{year} Compagnia di Sant'Eligio. {t.ui.rightsReserved}</span>
       <a class="inline-block py-1 hover:text-gold-500" href={localePath('/privacy', lang)}>
         {t.ui.privacy}
+      </a>
+      <a class="inline-block py-1 hover:text-gold-500" href={localePath('/crediti', lang)}>
+        {t.ui.credits}
       </a>
     </p>
   </div>
