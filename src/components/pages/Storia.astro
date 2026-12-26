@@ -4,7 +4,7 @@ import { photo } from '../../photos';
 import Base from '../../layouts/Base.astro';
 import Hero from '../Hero.astro';
 import { SOCI } from '../../consts';
-import { localeFromUrl, useTranslations } from '../../i18n';
+import { localeFromUrl, localePath, useTranslations } from '../../i18n';
 
 const lang = localeFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -35,6 +35,9 @@ const t = useTranslations(lang);
   <article class="prose-eligio mx-auto max-w-3xl px-4 py-12">
     <div id="storia">
       {t.storia.body.map((paragraph) => <p>{paragraph}</p>)}
+      <p>
+        <a href={localePath('/convenzione', lang)}>{t.storia.convenzioneCta}</a>
+      </p>
     </div>
 
     <Image

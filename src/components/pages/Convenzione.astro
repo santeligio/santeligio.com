@@ -1,0 +1,79 @@
+---
+import { Image } from 'astro:assets';
+import { photo } from '../../photos';
+import Base from '../../layouts/Base.astro';
+import Hero from '../Hero.astro';
+import { localeFromUrl, localePath, useTranslations } from '../../i18n';
+
+// The Italian text follows a transcription of the members' book made in 2014.
+// Period spelling is kept; only evident typing slips are corrected, and the
+// opening lines follow the photographed original. The non-Italian versions are
+// translations, marked as such.
+const lang = localeFromUrl(Astro.url);
+const t = useTranslations(lang).convenzione;
+const original = '/santeligio/20190818-convenzione-1858-pag1.jpg';
+---
+
+<Base title={t.metaTitle} description={t.metaDescription}>
+  <Hero compact image={original} imageAlt="" title={t.heroTitle} />
+
+  <article class="prose-eligio mx-auto max-w-3xl px-4 py-12">
+    {t.intro.map((paragraph) => <p>{paragraph}</p>)}
+
+    <figure class="my-8">
+      <a href={original}>
+        <Image
+          class="w-full rounded-lg"
+          src={photo(original)}
+          widths={[480, 736, 1472]}
+          sizes="(min-width: 768px) 736px, 100vw"
+          format="webp"
+          quality="mid"
+          loading="lazy"
+          alt={t.photoAlt}
+        />
+      </a>
+      <figcaption class="text-sm text-ink-700">{t.photoCaption}</figcaption>
+    </figure>
+
+    <p class="text-sm italic text-ink-700">
+      {t.sourceNote}
+      {
+        t.translationNote && (
+          <>
+            {t.translationNote}{' '}
+            <a href={localePath('/convenzione', 'it')} hreflang="it" lang="it">
+              Originale italiano
+            </a>
+            .
+          </>
+        )
+      }
+    </p>
+
+    {
+      t.documents.map((doc) => (
+        <section>
+          <h2>{doc.title}</h2>
+          {doc.opening.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+          <ol>
+            {doc.articles.map((article) => (
+              <li>{article}</li>
+            ))}
+          </ol>
+          {doc.closing.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </section>
+      ))
+    }
+
+    <hr class="my-10 border-parchment-200" />
+
+    <p class="text-sm">
+      <a href={localePath('/storia', lang)}>{t.backLink}</a>
+    </p>
+  </article>
+</Base>

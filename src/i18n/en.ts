@@ -69,12 +69,67 @@ export const en: typeof it = {
     body: [
       'The earliest record of the Compagnia di Sant\'Eligio of Vernante dates from 5 April 1858, when some twenty members who worked as carters signed the Convention — "Cartunè" in the dialect of Vernante.',
       'The trade of the "Cartunè" — comparable to that of a lorry driver today — was a very profitable one in the Vermenagna valley, which has always been a route between the province of Cuneo and the sea.',
-      "The Compagnia di Sant'Eligio is made up of the descendants of its founding members, and passes strictly down the line of seniority to the youngest male descendant.",
+      "The Compagnia di Sant'Eligio is handed down by tradition within the families of its members.",
     ],
+    convenzioneCta: 'Read the full text of the 1858 Convention',
     photoAlt: 'Members in 2026',
     sociTitle: 'The members of the Compagnia',
     sociUpdated: '(Last updated: 12 July 2026)',
     priore: '(Priore)',
+  },
+
+  convenzione: {
+    metaTitle: 'The 1858 Convention',
+    metaDescription:
+      "The full text of the Convention of 5 April 1858, in which the members of the Compagnia di Sant'Eligio of Vernante set down their rules, and its 1973 update.",
+    heroTitle: 'The 1858 Convention',
+    intro: [
+      "On 5 April 1858 the members of the Compagnia di Sant'Eligio put its rules in writing: how to join, how the costs of the feast were shared, how the chapel would be restored and how decisions were taken.",
+      'On 15 August 1973 the members confirmed those rules, updating the fee and clarifying a few points. Both texts are given below.',
+    ],
+    photoAlt: 'The first handwritten lines of the 1858 Convention',
+    photoCaption: 'The opening of the Convention in the original manuscript.',
+    sourceNote:
+      "The text comes from a transcription of the members' book made in 2014.",
+    translationNote: 'This is an English translation of the Italian text.',
+    documents: [
+      {
+        title: 'Convention, 5 April 1858',
+        opening: [
+          'In the year one thousand eight hundred and fifty-eight, on the fifth of April, in Vernante.',
+          "The individuals who have signed this document, having gathered of their own free will in order to better regulate the service of the venerable Compagnia di Sant'Eligio, established in the church of that name in this town of Vernante, have by common accord agreed and settled the following:",
+        ],
+        articles: [
+          "All persons who have signed this document, or who may in future sign it or make their mark in the presence of two witnesses, are and shall without further formality be considered members of the said venerable Compagnia di Sant'Eligio.",
+          "All members are obliged to contribute, every year and on time, to the customary expenses of the feast of Sant'Eligio, and likewise to those of the music and dinner, as has been the practice until now.",
+          "As the Compagnia wishes to have the chapel of Sant'Eligio restored and enlarged, all members shall be bound to contribute, upon simple request, the sum of ten lire each, and also to help transport the necessary materials.",
+          "Members shall attend, according to custom, the sacred services and solemnities of the feast of Sant'Eligio, unless legitimately prevented; this shall never, however, exempt them from paying their share.",
+          "Any member who intends to resign, that is, to withdraw from the society, shall declare this verbally, in the presence of two witnesses, to the Priore or Abbà of the Compagnia at least three months before the feast of Sant'Eligio, and shall meanwhile make a single payment of ten lire, to go towards the expenses of the following feast.",
+          'Finally, should any dispute arise among the members, or should some other need or emergency concerning the good running of the society have to be met, all shall be personally invited to gather on a set day and at a set time; if at least two thirds of the members are present, they may decide by majority vote, and the decisions taken shall be binding on all members.',
+        ],
+        closing: [
+          'The undersigned promise to observe and carry out the above, on pain of otherwise having to make good any damages and expenses.',
+          "And since the chapel of Sant'Eligio is the property of the municipality, the society reserves the right to request the assistance and cooperation of that administration for the restoration work the building of the said church requires.",
+          'And this document shall be deposited in the municipal archives, so that it may be duly consulted there whenever necessary.',
+          'N.B. The Abbà shall always be appointed by turns, and anyone who refuses shall pay a fine of twenty lire to the society; this condition is strict.',
+          '[The signatures of the members follow]',
+        ],
+      },
+      {
+        title: 'Addition and update, 15 August 1973',
+        opening: [
+          'Addition to and update of the written convention "Compagnia di S. Eligio".',
+          'In the year 1973, on 15 August, at the home of the Priore in office, the surveyor Aldo Macario, after the various opinions had been expressed, the following was resolved:',
+        ],
+        articles: [
+          'New members may be admitted. All the conditions of the previous document, of 5 April 1858, remain in force; only the fee is updated, from 10 lire to 10,000 lire, a revaluation of 1,000 times.',
+          'In the cavalcade at the feast, the most senior member, or whoever stands in for them, shall have the right of precedence.',
+          'The Priore or Abbà whose turn it is shall (unless prevented) be present at least for the handover.',
+        ],
+        closing: ['Read, confirmed and signed.', 'Vernante, 15 August 1973'],
+      },
+    ],
+    backLink: 'Back to the history of the Compagnia',
   },
 
   baja: {
