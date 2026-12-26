@@ -1,5 +1,9 @@
 ---
+import { Image } from 'astro:assets';
+import { photo } from '../photos';
+
 interface Props {
+  /** Path of a photo under /public. */
   image: string;
   imageAlt?: string;
   title: string;
@@ -22,13 +26,16 @@ const {
 ---
 
 <section class="relative isolate overflow-hidden">
-  <img
-    src={image}
+  <Image
+    src={photo(image)}
     alt={imageAlt}
-    class:list={[
-      'absolute inset-0 -z-10 h-full w-full object-cover',
-    ]}
+    widths={[640, 960, 1280, 1920]}
+    sizes="100vw"
+    format="webp"
+    quality="mid"
+    class="absolute inset-0 -z-10 h-full w-full object-cover"
     loading="eager"
+    fetchpriority="high"
   />
   <div class="absolute inset-0 -z-10 bg-ink-900/55"></div>
 

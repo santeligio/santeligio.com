@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import { photo } from '../../photos';
 import Base from '../../layouts/Base.astro';
 import Hero from '../Hero.astro';
 import { localeFromUrl, localePath, useTranslations } from '../../i18n';
@@ -25,15 +27,46 @@ const t = useTranslations(lang);
 
   <section class="bg-parchment-100">
     <div
-      class="relative isolate mx-auto flex max-w-5xl flex-col items-start overflow-hidden px-4 py-20 text-parchment-50 sm:px-8"
+      class="mx-auto grid max-w-5xl items-center gap-8 px-4 py-16 md:grid-cols-2"
     >
-      <img
-        src="/santeligio/2024-07-07-foto-gruppo-compagnia.jpg"
-        alt={t.home.sociAlt}
-        class="absolute inset-0 -z-10 h-full w-full object-cover"
+      <Image
+        src={photo('/santeligio/2026-07-12-foto-gruppo-compagnia.jpg')}
+        alt={t.baja.heroAlt}
+        widths={[480, 946]}
+        sizes="(min-width: 1024px) 480px, (min-width: 768px) 50vw, 100vw"
+        format="webp"
+        quality="mid"
+        class="aspect-4/3 w-full rounded-lg object-cover object-[50%_75%]"
         loading="lazy"
       />
-      <div class="absolute inset-0 -z-10 bg-ink-900/60"></div>
+      <div>
+        <h2 class="font-serif text-3xl text-ink-900">{t.baja.heroTitle}</h2>
+        <p class="mt-4 leading-relaxed text-ink-700">{t.baja.intro[0]}</p>
+        <a
+          href={localePath('/baja', lang)}
+          class="mt-6 inline-block rounded bg-wine-700 px-6 py-3 font-medium text-parchment-50 transition hover:bg-wine-800"
+        >
+          {t.home.bajaCta}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative isolate overflow-hidden">
+    <Image
+      src={photo('/santeligio/2024-07-07-foto-gruppo-compagnia.jpg')}
+      alt={t.home.sociAlt}
+      widths={[640, 960, 1280, 1920]}
+      sizes="100vw"
+      format="webp"
+      quality="mid"
+      class="absolute inset-0 -z-10 h-full w-full object-cover"
+      loading="lazy"
+    />
+    <div class="absolute inset-0 -z-10 bg-ink-900/60"></div>
+    <div
+      class="mx-auto flex max-w-5xl flex-col items-start px-4 py-24 text-parchment-50"
+    >
       <h2 class="max-w-xl font-serif text-3xl text-parchment-50">
         {t.home.sociTitle}
       </h2>

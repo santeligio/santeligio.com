@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import { photo } from '../../photos';
 import Base from '../../layouts/Base.astro';
 import Hero from '../Hero.astro';
 import { SOCI } from '../../consts';
@@ -35,9 +37,14 @@ const t = useTranslations(lang);
       {t.storia.body.map((paragraph) => <p>{paragraph}</p>)}
     </div>
 
-    <img
+    <Image
       class="my-8 w-full rounded-lg"
-      src="/santeligio/2026-07-12-foto-gruppo-compagnia.jpg"
+      src={photo('/santeligio/2026-07-12-foto-gruppo-compagnia.jpg')}
+      widths={[480, 736, 946]}
+      sizes="(min-width: 768px) 736px, 100vw"
+      format="webp"
+      quality="mid"
+      loading="lazy"
       alt={t.storia.photoAlt}
     />
 

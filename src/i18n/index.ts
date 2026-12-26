@@ -43,6 +43,24 @@ export function localePath(pathname: string, lang: Locale): string {
   return base.endsWith('/') ? base : `${base}/`;
 }
 
+/**
+ * Whether the page exists in every locale. News posts are Italian only, and
+ * the 404 page is a single file for the whole site, so neither has a
+ * translated URL to link to or to advertise to search engines.
+ */
+export function isTranslated(pathname: string): boolean {
+  return !/^\/(news\/.+|404)/.test(pathname);
+}
+
+/**
+ * Where to send a reader who switches language: the same page if it is
+ * translated, otherwise the closest one that is.
+ */
+export function switchPath(pathname: string, lang: Locale): string {
+  if (isTranslated(pathname)) return localePath(pathname, lang);
+  return localePath(pathname.startsWith('/news/') ? '/news' : '/', lang);
+}
+
 /** Replace {placeholders} in a copy string. */
 export function fill(
   template: string,

@@ -1,0 +1,9 @@
+# Netlify custom headers.
+# Files under /_astro/ carry a content hash in their name, so a given URL never
+# changes and can be cached for good.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

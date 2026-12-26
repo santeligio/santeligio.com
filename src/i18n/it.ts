@@ -52,7 +52,8 @@ export const it = {
       '"Vogliamo proseguire una tradizione che si ripete da duecento anni."',
     sociTitle: 'I soci della Compagnia',
     sociAlt: 'Foto di gruppo dei Soci della Compagnia, luglio 2024',
-    sociCta: 'Dettagli',
+    sociCta: "Vedi l'elenco dei soci",
+    bajaCta: 'Scopri la Baja',
     eventsTitle: 'Prossimi appuntamenti',
     eventsBody:
       "Venite al Comune di Vernante a vedere l'Antica Bandiera della Compagnia dopo il restauro!",
@@ -142,10 +143,13 @@ export const it = {
     captions: {
       'santeligio_1900.jpg': 'Fotografia storica della Compagnia, 1900 circa',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
-      'santeligio_2023.jpg': 'Registro della Compagnia, edizione 2023',
-      '20231125-142120.jpg': 'Momento di vita della Compagnia, novembre 2023',
-      '20231125-142205.jpg': 'Momento di vita della Compagnia, novembre 2023',
-      'wa-2024-06-10-133426-1.jpeg': 'Foto della Compagnia, giugno 2024',
+      'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
+      '20231125-142120.jpg':
+        "La scatola di vini in cui era conservata l'Antica Bandiera, novembre 2023",
+      '20231125-142205.jpg':
+        "L'Antica Bandiera ripiegata nella scatola, novembre 2023",
+      'wa-2024-06-10-133426-1.jpeg':
+        "L'Antica Bandiera con l'effigie di Sant'Eligio prima del restauro",
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Foto di gruppo dei Soci della Compagnia, luglio 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -199,7 +203,7 @@ export const it = {
       "Le novità e gli aggiornamenti della Compagnia di Sant'Eligio.",
     heroTitle: 'News',
     heroSubtitle: 'Le novità della Compagnia',
-    heroAlt: 'Registro della Compagnia',
+    heroAlt: 'Foto di gruppo dei Soci della Compagnia, 2023',
     empty: 'Nessuna novità pubblicata al momento.',
     // Only rendered in the translated versions: the posts are registry
     // snapshots, largely lists of names, and stay in Italian.

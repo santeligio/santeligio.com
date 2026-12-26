@@ -38,7 +38,7 @@ const posts = allNews.sort(
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((post) => (
             <NewsCard
-              href={`/news/${post.id}`}
+              href={`/news/${post.id}/`}
               title={post.data.title}
               description={post.data.description}
               date={post.data.date}

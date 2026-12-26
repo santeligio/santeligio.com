@@ -56,7 +56,8 @@ export const fr: typeof it = {
       '« Nous voulons poursuivre une tradition qui se répète depuis deux cents ans. »',
     sociTitle: 'Les membres de la Compagnia',
     sociAlt: 'Photo de groupe des membres de la Compagnia, juillet 2024',
-    sociCta: 'Détails',
+    sociCta: 'Voir la liste des membres',
+    bajaCta: 'Découvrir la Baja',
     eventsTitle: 'Prochains rendez-vous',
     eventsBody:
       "Venez à la mairie de Vernante voir l'ancienne bannière de la Compagnia après sa restauration !",
@@ -146,12 +147,14 @@ export const fr: typeof it = {
       'santeligio_1900.jpg':
         'Photographie historique de la Compagnia, vers 1900',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
-      'santeligio_2023.jpg': 'Registre de la Compagnia, édition 2023',
+      'santeligio_2023.jpg':
+        'Photo de groupe des membres de la Compagnia, 2023',
       '20231125-142120.jpg':
-        'Un moment de la vie de la Compagnia, novembre 2023',
+        "Le carton de vin dans lequel l'ancienne bannière était conservée, novembre 2023",
       '20231125-142205.jpg':
-        'Un moment de la vie de la Compagnia, novembre 2023',
-      'wa-2024-06-10-133426-1.jpeg': 'Photographie de la Compagnia, juin 2024',
+        "L'ancienne bannière pliée dans son carton, novembre 2023",
+      'wa-2024-06-10-133426-1.jpeg':
+        "L'ancienne bannière à l'effigie de Sant'Eligio, avant sa restauration",
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Photo de groupe des membres de la Compagnia, juillet 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -207,7 +210,7 @@ export const fr: typeof it = {
       "Actualités et mises à jour de la Compagnia di Sant'Eligio.",
     heroTitle: 'Actualités',
     heroSubtitle: 'Les actualités de la Compagnia',
-    heroAlt: 'Registre de la Compagnia',
+    heroAlt: 'Photo de groupe des membres de la Compagnia, 2023',
     empty: "Aucune actualité n'a été publiée pour le moment.",
     italianOnly:
       'Les articles ci-dessous sont des instantanés du registre de la Compagnia et sont publiés uniquement en italien : ils consistent presque entièrement en des noms de membres.',
