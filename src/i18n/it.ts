@@ -54,9 +54,6 @@ export const it = {
     sociAlt: 'Foto di gruppo dei Soci della Compagnia, luglio 2024',
     sociCta: "Vedi l'elenco dei soci",
     bajaCta: 'Scopri la Baja',
-    eventsTitle: 'Prossimi appuntamenti',
-    eventsBody:
-      "Venite al Comune di Vernante a vedere l'Antica Bandiera della Compagnia dopo il restauro!",
   },
 
   storia: {
@@ -69,8 +66,8 @@ export const it = {
     linkStoria: 'Storia',
     linkSoci: 'Elenco Soci',
     body: [
-      'La più antica testimonianza della Compagnia di Sant\'Eligio di Vernante risale al 5 aprile 1858, data della Convenzione sottoscritta da una ventina di Soci che praticavano la professione del Carrettiere (in dialetto Vernantese, "Cartouné").',
-      'La professione del "Cartouné" — che potremmo paragonare a quella del camionista dei giorni nostri — rappresentava un mestiere molto redditizio nella Valle Vermenagna, da sempre via di collegamento tra la Provincia di Cuneo e il mare.',
+      'La più antica testimonianza della Compagnia di Sant\'Eligio di Vernante risale al 5 aprile 1858, data della Convenzione sottoscritta da una ventina di Soci che praticavano la professione del Carrettiere (in dialetto Vernantese, "Cartunè").',
+      'La professione del "Cartunè" — che potremmo paragonare a quella del camionista dei giorni nostri — rappresentava un mestiere molto redditizio nella Valle Vermenagna, da sempre via di collegamento tra la Provincia di Cuneo e il mare.',
       "La Compagnia di Sant'Eligio è costituita dai discendenti dei Soci Fondatori e si tramanda rigorosamente per linea gerarchica al discendente maschio più giovane.",
     ],
     photoAlt: 'Soci 2026',
