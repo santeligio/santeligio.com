@@ -1,5 +1,11 @@
 {
     "image": "mcr.microsoft.com/devcontainers/universal:2",
+    // Astro 7 needs Node >= 22.23.4; keep in step with netlify.toml and package.json.
+    "features": {
+        "ghcr.io/devcontainers/features/node:2": {
+            "version": "22"
+        }
+    },
     "customizations": {
         "vscode": {
             "extensions": [
