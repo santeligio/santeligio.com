@@ -23,8 +23,22 @@ export default defineConfig({
       },
     }),
   ],
+  // Keep HTML whitespace rules. Astro 7 defaults to JSX rules, which drop the
+  // space between a line of text and a link on the next line.
+  compressHTML: true,
   vite: {
     plugins: [tailwindcss()],
+    build: {
+      // Astro defaults to the very latest browsers, which strips the prefixes
+      // older phones need. These are Vite's own defaults.
+      cssTarget: [
+        'chrome111',
+        'edge111',
+        'firefox114',
+        'safari16.4',
+        'ios16.4',
+      ],
+    },
   },
   // Redirects for the previous Gatsby site's URLs are handled by Netlify via
   // public/_redirects (real HTTP 301s, rather than Astro's static meta-refresh

@@ -10,7 +10,7 @@ Hosted on [Netlify](https://www.netlify.com/).
 
 ## Development
 
-Requires Node.js >= 20.9.0.
+Requires Node.js >= 22.23.4.
 
 ```sh
 npm install
