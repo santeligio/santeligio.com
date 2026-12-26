@@ -220,6 +220,11 @@ export const it = {
     heroTitle: 'Contatti',
     intro:
       "Per informazioni, richieste o segnalazioni potete scriverci all'indirizzo:",
+    qrTitle: 'Codice QR',
+    qrBody:
+      'Inquadrate il codice con la fotocamera del telefono per aprire il sito, oppure scaricatelo per stamparlo su volantini e locandine.',
+    qrAlt: 'Codice QR che apre www.santeligio.com',
+    qrDownload: 'Scarica in formato',
     privacyTitle: 'Privacy',
     privacyBody:
       "Il materiale storico e archivistico pubblicato su questo sito è di natura documentaria. I nominativi dei Soci viventi sono pubblicati solo con il loro consenso. Per richieste relative ai propri dati, scrivete all'indirizzo sopra indicato. Leggi l'",
