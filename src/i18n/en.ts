@@ -238,6 +238,8 @@ export const en: typeof it = {
     convenzioneCredit:
       "transcription of the 1858 Convention from the members' book (2014)",
     and: 'and',
+    photosTitle: 'Photographs',
+    photosBody: 'Some of the photographs on this site are thanks to:',
     siteTitle: 'Website',
     siteAuthor: 'Created by',
     siteBuilt:

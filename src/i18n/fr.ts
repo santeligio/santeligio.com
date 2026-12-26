@@ -243,6 +243,9 @@ export const fr: typeof it = {
     convenzioneCredit:
       'transcription de la Convention de 1858 à partir du livre des membres (2014)',
     and: 'et',
+    photosTitle: 'Photographies',
+    photosBody:
+      'Certaines des photographies publiées sur ce site sont dues à :',
     siteTitle: 'Site web',
     siteAuthor: 'Réalisation :',
     siteBuilt:

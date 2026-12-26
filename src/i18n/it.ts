@@ -238,6 +238,9 @@ export const it = {
     convenzioneCredit:
       'trascrizione della Convenzione del 1858 dal libro dei Soci (2014)',
     and: 'e',
+    photosTitle: 'Fotografie',
+    photosBody:
+      'Alcune delle fotografie pubblicate su questo sito si devono a:',
     siteTitle: 'Sito web',
     siteAuthor: 'Realizzazione:',
     siteBuilt:
