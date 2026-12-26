@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import { photo } from '../photos';
 import { localeFromUrl, useTranslations } from '../i18n';
 
 interface Props {
@@ -31,9 +33,13 @@ const dateLabel = new Intl.DateTimeFormat(t.dateLocale, {
   <a href={href} class="block">
     {
       cover && (
-        <img
-          src={cover}
+        <Image
+          src={photo(cover)}
           alt={coverAlt ?? ''}
+          widths={[400, 800]}
+          sizes="(min-width: 1024px) 320px, (min-width: 640px) 50vw, 100vw"
+          format="webp"
+          quality="mid"
           class="h-48 w-full object-cover"
           loading="lazy"
         />
@@ -43,9 +49,9 @@ const dateLabel = new Intl.DateTimeFormat(t.dateLocale, {
       <p class="text-xs uppercase tracking-wide text-ink-700">
         {category} · <time datetime={date.toISOString()}>{dateLabel}</time>
       </p>
-      <h3 class="mt-2 font-serif text-xl text-ink-900 group-hover:text-wine-700">
+      <h2 class="mt-2 font-serif text-xl text-ink-900 group-hover:text-wine-700">
         {title}
-      </h3>
+      </h2>
       {description && <p class="mt-2 text-sm text-ink-700">{description}</p>}
     </div>
   </a>

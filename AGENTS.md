@@ -57,3 +57,6 @@ There is no test suite and no local lint script in `package.json`. Linting runs 
 - **Privacy rule** (from readme): historical/archival material is publishable; living members are named only
   with their consent. Keep this in mind when adding or editing content that names people.
 - Static assets (images, `_redirects`, `_headers`) live under `public/`.
+- Photos go in `public/santeligio/`. Render them with `<Image src={photo('/santeligio/…')}>` (`src/photos.ts`), not a
+  plain `<img>`, so pages serve small WebP versions. New photos appear in the gallery automatically; add a caption for
+  each under `galleria.captions` in all three `src/i18n/` files.
