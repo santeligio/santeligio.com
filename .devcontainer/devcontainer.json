@@ -6,7 +6,13 @@
             "version": "22"
         }
     },
+    "postCreateCommand": "npm ci",
     "customizations": {
+        "codespaces": {
+            // Otherwise the universal image runs Oryx, which switches to its own
+            // Node version and rewrites package-lock.json.
+            "disableAutomaticConfiguration": true
+        },
         "vscode": {
             "extensions": [
                 "Anthropic.claude-code",                // Claude Code for VS Code by Anthropic
