@@ -261,7 +261,7 @@ export const it = {
       'consegne-storiche-01.jpg':
         'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, luglio 1983',
       'consegne-storiche-02.jpg':
-        "La Messa all'aperto sul sagrato, con la bandiera e le alabarde, luglio 1983",
+        "La Messa all'aperto sul sagrato, celebrata da don Francesco Silvestro con Gilberto Sarzotti come chierichetto, con la bandiera e le alabarde, luglio 1983",
       'consegne-storiche-03.jpg':
         'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde, luglio 1983',
       'consegne-storiche-04.jpg':

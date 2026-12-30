@@ -245,7 +245,7 @@ export const fr: typeof it = {
       'consegne-storiche-01.jpg':
         "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin, juillet 1983",
       'consegne-storiche-02.jpg':
-        'La messe en plein air sur le parvis, avec le drapeau et les hallebardes, juillet 1983',
+        "La messe en plein air sur le parvis, célébrée par don Francesco Silvestro avec Gilberto Sarzotti comme servant d'autel, avec le drapeau et les hallebardes, juillet 1983",
       'consegne-storiche-03.jpg':
         "Les membres debout à côté de l'église, avec le drapeau et les hallebardes, juillet 1983",
       'consegne-storiche-04.jpg':

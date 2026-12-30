@@ -242,7 +242,7 @@ export const en: typeof it = {
       'consegne-storiche-01.jpg':
         'The members beside the church, with the flag and the halberds, on the day of the handover, July 1983',
       'consegne-storiche-02.jpg':
-        'Open-air Mass on the church forecourt, with the flag and the halberds, July 1983',
+        'Open-air Mass on the church forecourt, celebrated by don Francesco Silvestro with Gilberto Sarzotti as altar server, with the flag and the halberds, July 1983',
       'consegne-storiche-03.jpg':
         'The members standing beside the church, with the flag and the halberds, July 1983',
       'consegne-storiche-04.jpg':
