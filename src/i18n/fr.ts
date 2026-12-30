@@ -213,7 +213,7 @@ export const fr: typeof it = {
     details: {
       'foto-gruppo-storica-cavalli.jpg': [
         "Sur les mulets, de gauche à droite : Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (non indiqué), (non indiqué), Macario Gianmarco (Gimmi 'd Tonino).",
-        "Debout, de gauche à droite : (non indiqué), Macario Aldo (Aldo 'd Nota), (non indiqué), (non indiqué), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), (non indiqué), Macario Livio, (non indiqué), Macario Antonio (Tonino 'd Carlin), (non indiqué).",
+        "Debout, de gauche à droite : Giacu Rous, Macario Aldo (Aldo 'd Nota), (non indiqué), (non indiqué), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), Bertaina Claudio (Claudio 'd Neta), Macario Livio, (non indiqué), Macario Antonio (Tonino 'd Carlin), Bertaina Adriano (Adriano 'd Neta).",
         'Accroupis avec les hallebardes, de gauche à droite : Macario Maurizio (Mitto), Macario Christian.',
       ].join('\n'),
     } as Record<string, string>,
