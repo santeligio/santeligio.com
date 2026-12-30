@@ -231,6 +231,44 @@ export const it = {
         "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria «Nazionale», fine anni Trenta",
       '1949-macario-aldo-priore-a-cavallo.jpg':
         "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo d'Nota), a cavallo con la bandiera, precede Macario Emilio (Milio del Martinet); a destra Macario Antonio (Tonino d'Carlin)",
+      // From Adriana Pettavino's scans. Only the first print carries a date
+      // ("Abaya 1977"); the others are undated.
+      '1977-baja-cavalieri.jpg':
+        'Cavalieri in costume tra la folla alla Baja del 1977',
+      'baja-storica-rinfresco.jpg':
+        'Il rinfresco durante la festa, con le alabarde appoggiate alla ringhiera',
+      'baja-storica-corteo.jpg':
+        'Il corteo della festa per le vie di Vernante, con la coccarda rossa sulla giacca',
+      'baja-storica-cavalli-1.jpg':
+        'Un cavaliere sul cavallo bardato di rosso, condotto a mano per le vie del paese',
+      'baja-storica-cavalli-2.jpg':
+        'Il cavallo bardato a festa con il suo cavaliere e il conducente',
+      'baja-storica-cavalli-3.jpg':
+        "I cavalieri con la bandiera di Sant'Eligio e i cavalli bardati a festa",
+      'consegne-storiche-01.jpg':
+        'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne',
+      'consegne-storiche-02.jpg':
+        "La Messa all'aperto sul sagrato, con la bandiera e le alabarde",
+      'consegne-storiche-03.jpg':
+        'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde',
+      'consegne-storiche-04.jpg':
+        'Passaggio delle consegne: la bandiera, le alabarde, il cappello piumato e il registro della Compagnia',
+      'consegne-storiche-05.jpg':
+        'Passaggio delle consegne sul sagrato: la bandiera e il cappello davanti al celebrante',
+      'consegne-storiche-06.jpg':
+        'Passaggio delle consegne sul sagrato: il cappello passa di mano accanto alla bandiera',
+      'consegne-storiche-07.jpg':
+        'Passaggio delle consegne sul sagrato: il cappello, con la bandiera sullo sfondo',
+      'consegne-storiche-08.jpg':
+        'Passaggio delle consegne sul sagrato: con il cappello in testa e la bandiera in mano',
+      'consegne-storiche-09.jpg':
+        'Passaggio delle consegne sul sagrato: i Soci intorno alla bandiera',
+      'consegne-storiche-10.jpg':
+        'Passaggio delle consegne sul sagrato: le alabarde e la bandiera davanti alla chiesa',
+      'consegne-storiche-11.jpg':
+        "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati",
+      'foto-gruppo-storica-cavalli.jpg':
+        'Foto di gruppo della Compagnia con i cavalli bardati, le alabarde e la bandiera',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':
@@ -295,6 +333,7 @@ export const it = {
     photosBody:
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
     restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
+    adrianaPhotos: 'tra cui la Baja del 1977 e il passaggio delle consegne',
     bulletinPhoto:
       'tra cui la pagina del bollettino parrocchiale del 1947 e le foto storiche di Macario Giovanni, Macario Aldo e Macario Elio',
     restorationTitle: "Restauro dell'Antica Bandiera",
