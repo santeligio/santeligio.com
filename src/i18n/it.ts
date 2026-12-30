@@ -286,6 +286,10 @@ export const it = {
       'foto-gruppo-storica-cavalli.jpg':
         'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), luglio 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
+      // Year deduced: Livio was Priore in 1978, 1989, 1999 and later, and in the
+      // album this print is on the same page as the 1988 group photo.
+      'macario-livio-priore-con-mitto.jpg':
+        "Macario Livio, Priore, porta la bandiera e Macario Maurizio (Mitto) l'alabarda, probabilmente luglio 1989",
       'santeligio_2023.jpg':
         'Foto di gruppo dei Soci della Compagnia, luglio 2023',
       '20231125-142120.jpg':

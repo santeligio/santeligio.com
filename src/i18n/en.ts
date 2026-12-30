@@ -266,6 +266,8 @@ export const en: typeof it = {
       'foto-gruppo-storica-cavalli.jpg':
         'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet), July 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
+      'macario-livio-priore-con-mitto.jpg':
+        'Macario Livio, Priore, carrying the flag, and Macario Maurizio (Mitto) with the halberd, probably July 1989',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, July 2023',
       '20231125-142120.jpg':
