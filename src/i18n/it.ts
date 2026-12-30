@@ -243,7 +243,7 @@ export const it = {
         "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio dal Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
       // From Adriana Pettavino's scans. Only the first print carries a date
       // ("Abaya 1977"). The
-      // handover, all one day, and the group photo are dated by the Compagnia from
+      // handover, all one day, the group photo and the third horse photo are dated by the Compagnia from
       // the years in office of the Priore; the others are undated.
       '1977-baja-cavalieri.jpg':
         'Cavalieri in costume tra la folla alla Baja del 1977',
@@ -256,7 +256,7 @@ export const it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano davanti al Municipio di Vernante',
       'baja-storica-cavalli-3.jpg':
-        "I cavalieri in Piazza La Mandoulera a Vernante: in sella Bodino Giorgio e, con la bandiera di Sant'Eligio, Risso Francesco, che monta al posto del Priore",
+        "I cavalieri in Piazza La Mandoulera a Vernante: in sella Bodino Giorgio e, con la bandiera di Sant'Eligio, Risso Francesco, che monta al posto del padre, il Priore Risso Giovanni, probabilmente 1982",
       'consegne-storiche-01.jpg':
         'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, probabilmente 1983',
       'consegne-storiche-02.jpg':

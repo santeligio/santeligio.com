@@ -241,7 +241,7 @@ export const fr: typeof it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio sur le mulet paré pour la fête, conduit à la main devant la mairie de Vernante',
       'baja-storica-cavalli-3.jpg':
-        "Les cavaliers sur la Piazza La Mandoulera à Vernante : Bodino Giorgio et, avec le drapeau de Sant'Eligio, Risso Francesco, qui monte à la place du Priore",
+        "Les cavaliers sur la Piazza La Mandoulera à Vernante : Bodino Giorgio et, avec le drapeau de Sant'Eligio, Risso Francesco, qui monte à la place de son père, le Priore Risso Giovanni, probablement en 1982",
       'consegne-storiche-01.jpg':
         "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin, probablement en 1983",
       'consegne-storiche-02.jpg':
