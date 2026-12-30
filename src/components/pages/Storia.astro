@@ -47,6 +47,16 @@ const registers = await registerLinks(lang);
       </p>
     </div>
 
+    <div id="cappella">
+      <h2>{t.storia.cappellaTitle}</h2>
+      {t.storia.cappellaBody.map((paragraph) => <p>{paragraph}</p>)}
+      <p>
+        <a href="/santeligio/1947-07-13-bollettino-festa-vetreria.jpg">
+          {t.storia.cappellaCta}
+        </a>
+      </p>
+    </div>
+
     <Image
       class="my-8 w-full rounded-lg"
       src={photo('/santeligio/2026-07-12-foto-gruppo-compagnia.jpg')}

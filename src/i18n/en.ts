@@ -75,6 +75,13 @@ export const en: typeof it = {
     ],
     convenzioneCta: 'Read the full text of the 1858 Convention',
     photoAlt: 'Members in 2026',
+    cappellaTitle: 'The old chapel',
+    cappellaBody: [
+      "The old chapel of Sant'Eligio stood on the road towards Limone. The 1858 Convention already bound the members to contribute to its restoration and enlargement.",
+      'On 13 July 1947 the feast was celebrated there for the last time. As the Vernante parish bulletin reports, the chapel was being demolished under an agreement between the Church authorities and the management of the glassworks, and was to be rebuilt “a little further up the valley, in the same form”.',
+      "Contrary to that agreement, the chapel was never rebuilt. In partial compensation, the chapel of the Residenza Sacro Cuore in Vernante has a stained-glass window depicting Sant'Eligio, towards which the members decided in 1999 to make a donation.",
+    ],
+    cappellaCta: 'Read the page from the 1947 parish bulletin (in Italian)',
     prioriTitle: 'List of Priori',
     prioriIntro:
       'The Priori of the Compagnia since 1913, the year in which the surviving register begins.',

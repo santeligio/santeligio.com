@@ -74,6 +74,13 @@ export const it = {
     ],
     convenzioneCta: 'Leggi il testo completo della Convenzione del 1858',
     photoAlt: 'Soci 2026',
+    cappellaTitle: 'La vecchia cappella',
+    cappellaBody: [
+      "La vecchia cappella di Sant'Eligio sorgeva sulla via verso Limone. Già la Convenzione del 1858 impegnava i Soci a contribuire al suo restauro e ampliamento.",
+      "Il 13 luglio 1947 vi si celebrò la festa per l'ultima volta. Come racconta il Bollettino Parrocchiale di Vernante, la cappella veniva demolita in seguito ad accordi fra l'Autorità Ecclesiastica e l'Amministrazione della Vetreria, e sarebbe stata ricostruita «un po' più a monte con le stesse forme».",
+      "Contrariamente a quegli accordi, la cappella non è più stata ricostruita. A parziale compensazione, all'interno della cappella della Residenza Sacro Cuore di Vernante è presente una vetrata raffigurante Sant'Eligio, per la quale nel 1999 i Soci decisero di versare un obolo.",
+    ],
+    cappellaCta: 'Leggi la pagina del Bollettino Parrocchiale del 1947',
     prioriTitle: 'Elenco Priori',
     prioriIntro:
       'I Priori della Compagnia dal 1913, anno in cui inizia il registro conservato.',
