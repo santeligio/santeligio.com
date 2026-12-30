@@ -256,7 +256,7 @@ export const it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano davanti al Municipio di Vernante',
       'baja-storica-cavalli-3.jpg':
-        "I cavalieri con la bandiera di Sant'Eligio e i cavalli bardati a festa",
+        "I cavalieri con la bandiera di Sant'Eligio e i cavalli bardati a festa, in Piazza La Mandoulera a Vernante",
       'consegne-storiche-01.jpg':
         'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, probabilmente 1983',
       'consegne-storiche-02.jpg':
