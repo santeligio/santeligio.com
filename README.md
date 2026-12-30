@@ -24,6 +24,7 @@ npm run preview   # preview the production build
 - Pages live under `src/pages/`.
 - News posts (Markdown) live under `src/content/news/` — add a new `.md`
   file with `title`, `date`, and `category` frontmatter to publish one.
+  To translate it, add a file with the same name under its `en/` or `fr/` folder.
 - Static assets (images) live under `public/`.
 - Redirects from the previous site's URLs are defined in `public/_redirects`
   (Netlify's redirect file format).

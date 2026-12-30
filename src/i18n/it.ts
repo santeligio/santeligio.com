@@ -313,8 +313,8 @@ export const it = {
     heroSubtitle: 'Le novità della Compagnia',
     heroAlt: 'Foto di gruppo dei Soci della Compagnia, 2023',
     empty: 'Nessuna novità pubblicata al momento.',
-    // Only rendered in the translated versions: the posts are registry
-    // snapshots, largely lists of names, and stay in Italian.
+    // Only rendered in the translated versions: the registers are largely
+    // lists of names and stay in Italian.
     italianOnly: '',
     backToNews: '← Tutte le news',
   },

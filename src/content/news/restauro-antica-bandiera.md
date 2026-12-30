@@ -1,7 +1,7 @@
 ---
 title: "Il restauro dell'Antica Bandiera"
 description: 'Ritrovata in una vecchia scatola di vini, la prima Bandiera della Compagnia è tornata a mostrarsi grazie al lavoro di Ines Ferrari.'
-date: 2024-10-01
+date: 2024-07-01
 category: storia
 cover: /santeligio/2024-06-18-bandiera-restaurata.jpg
 coverAlt: "L'Antica Bandiera della Compagnia dopo il restauro, montata su un pannello blu"

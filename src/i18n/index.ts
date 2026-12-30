@@ -43,13 +43,26 @@ export function localePath(pathname: string, lang: Locale): string {
   return base.endsWith('/') ? base : `${base}/`;
 }
 
+// Translated posts, as "en/my-post". Only the file names are used here.
+const translatedPosts = new Set(
+  Object.keys(import.meta.glob('../content/news/*/*.md')).map((path) =>
+    path.replace('../content/news/', '').replace(/\.md$/, ''),
+  ),
+);
+
 /**
- * Whether the page exists in every locale. News posts are Italian only, and
- * the 404 page is a single file for the whole site, so neither has a
- * translated URL to link to or to advertise to search engines.
+ * The locales a page exists in. A news post exists in Italian plus whatever it
+ * has been translated into, and the 404 page is a single file for the whole
+ * site; every other page exists in all of them.
  */
-export function isTranslated(pathname: string): boolean {
-  return !/^\/(news\/.+|404)/.test(pathname);
+export function pageLocales(pathname: string): Locale[] {
+  const path = localePath(pathname, DEFAULT_LOCALE);
+  if (path.startsWith('/404')) return [DEFAULT_LOCALE];
+  const slug = path.match(/^\/news\/(.+)\/$/)?.[1];
+  if (!slug) return LOCALES;
+  return LOCALES.filter(
+    (code) => code === DEFAULT_LOCALE || translatedPosts.has(`${code}/${slug}`),
+  );
 }
 
 /**
@@ -57,7 +70,8 @@ export function isTranslated(pathname: string): boolean {
  * translated, otherwise the closest one that is.
  */
 export function switchPath(pathname: string, lang: Locale): string {
-  if (isTranslated(pathname)) return localePath(pathname, lang);
+  if (pathname.startsWith('/404')) return localePath('/', lang);
+  if (pageLocales(pathname).includes(lang)) return localePath(pathname, lang);
   return localePath(pathname.startsWith('/news/') ? '/news' : '/', lang);
 }
 

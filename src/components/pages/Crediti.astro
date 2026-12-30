@@ -49,7 +49,9 @@ const t = useTranslations(lang).crediti;
     <h2>{t.restorationTitle}</h2>
     <p>
       <b>Ines Ferrari</b> — {t.restorationCredit}.
-      <a href="/news/restauro-antica-bandiera/">{t.restorationLink}</a>.
+      <a href={localePath('/news/restauro-antica-bandiera', lang)}
+        >{t.restorationLink}</a
+      >.
     </p>
 
     <h2>{t.siteTitle}</h2>

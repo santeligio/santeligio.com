@@ -1,0 +1,22 @@
+---
+import NewsPost from '../../../components/pages/NewsPost.astro';
+import { LOCALES, DEFAULT_LOCALE } from '../../../i18n';
+import { postSlug, postsIn } from '../../../news';
+
+// Only the posts that have a translation: the others stay at their Italian
+// address, which the News index links to.
+export async function getStaticPaths() {
+  const locales = LOCALES.filter((lang) => lang !== DEFAULT_LOCALE);
+  const paths = await Promise.all(
+    locales.map(async (lang) =>
+      (await postsIn(lang)).map((post) => ({
+        params: { lang, slug: postSlug(post) },
+        props: { post },
+      })),
+    ),
+  );
+  return paths.flat();
+}
+---
+
+<NewsPost post={Astro.props.post} />
