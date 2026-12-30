@@ -1,0 +1,12 @@
+---
+import Bollettino1947 from '../../components/pages/Bollettino1947.astro';
+import { LOCALES, DEFAULT_LOCALE } from '../../i18n';
+
+export function getStaticPaths() {
+  return LOCALES.filter((lang) => lang !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+---
+
+<Bollettino1947 />

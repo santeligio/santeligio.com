@@ -85,7 +85,8 @@ export const it = {
     // single donations, left out because it names the members.
     cappellaQuote:
       'I Soci della Compagnia hanno deciso di versare un obolo per il pagamento della vetrata di San Eligio, situata nella cappella della casa di riposo “Sacro Cuore” di Vernante. Costo della vetrata £ 1.220.000. […] Le 300.000 mancanti sono state prelevate dal libretto in data 20-04-2000.',
-    cappellaCta: 'Leggi la pagina del Bollettino Parrocchiale del 1947',
+    cappellaCta:
+      'Leggi la trascrizione della pagina del Bollettino Parrocchiale del 1947',
     prioriTitle: 'Elenco Priori',
     prioriIntro:
       'I Priori della Compagnia dal 1913, anno in cui inizia il registro conservato.',
@@ -146,6 +147,56 @@ export const it = {
           'Il Priore o Abbà che per turno spetta dovrà (salvo casi di impedimento) presenziare almeno per il trapasso delle consegne.',
         ],
         closing: ['Letto confermato e sottoscritto.', 'Vernante, 15/8/1973'],
+      },
+    ],
+    backLink: 'Torna alla storia della Compagnia',
+  },
+
+  bollettino1947: {
+    metaTitle: 'Il Bollettino Parrocchiale del 1947',
+    metaDescription:
+      "La trascrizione della pagina del Bollettino Parrocchiale di Vernante sulla festa di Sant'Eligio del 13 luglio 1947, l'ultima nella vecchia cappella.",
+    heroTitle: 'Il Bollettino Parrocchiale del 1947',
+    intro: [
+      "Questa pagina del Bollettino Parrocchiale di Vernante racconta la festa di Sant'Eligio del 13 luglio 1947, l'ultima celebrata nella vecchia cappella, e la benedizione della vetreria.",
+      'Di seguito riportiamo il testo di tutta la pagina, comprese le notizie che non riguardano la Compagnia.',
+    ],
+    photoAlt:
+      'La pagina stampata del Bollettino Parrocchiale, trascritta qui sotto',
+    photoCaption: 'La pagina originale del Bollettino.',
+    sourceNote:
+      "Pagina fornita da Maurizio Macario (Mitto). La grafia dell'epoca è stata conservata. La pagina non riporta l'anno: lo abbiamo ricavato dal calendario, perché nel 1947 il 13 luglio era una domenica, e dalle altre notizie.",
+    translationNote: '',
+    articles: [
+      {
+        title: '[Fine di un articolo iniziato nella pagina precedente]',
+        body: [
+          "succedersi di opere buone e sante. L'unica raccomandazione che fece fu questa: PRÆDICATE EVANGELIUM (Predicate il Vangelo).",
+          'Per parte nostra se abbiamo ritrattazioni da fare, scandali da riparare, affari importanti da sistemare col nostro prossimo, non aspettiamo a provvedervi in punto di morte. Siamo certi di averne ancora il tempo, o le forze, o la possibilità?',
+          "Maria SS.ma, assunta in Cielo, fu incoronata regina di tutti gli Angeli e di tutti i Santi. Rammentiamoci che, se anche noi vogliamo giungere un giorno in Cielo e rimanere colà con la Vergine tra gli splendori dell'eterna gloria, dobbiamo essere divoti di Maria, imitarla nelle sue virtù e seguire gli insegnamenti che Ella ci ha lasciati, specialmente l'umiltà, la purezza dei costumi e l'amore al Signore nostro Gesù Cristo.",
+        ],
+        note: '',
+      },
+      {
+        title: 'Festa di S. Eligio e benedizione della Vetreria',
+        body: [
+          "Con la Domenica 13 luglio scorso la vecchia cappella di S. Eligio, sita sulla via verso Limone, ha scritto l'ultima pagina della sua lunga storia. Tutti sanno infatti che essa viene demolita in seguito ad accordi fra l'Autorità Ecclesiastica e l'Amministrazione della Vetreria e che verrà ricostruita un po' più a monte con le stesse forme. Molti fedeli assistettero alle funzioni del mattino e del pomeriggio, sostando nelle adiacenze della Cappelletta, troppo ristretta per accoglierli tutti. Dopo le funzioni del pomeriggio il Pievano procedette alla benedizione del forno della Vetreria, presenti il presidente sig. Picco Pietro, l'amministratore delegato sig. Ravera Giacomo, il direttore generale ing. Dott. Schiavo, l'amministratore capo rag. Lerda, il consigliere capomastro Pessina, il direttore sig. Giuseppe Vallais, il rag. Moresco e sig. Dutto dell'impresa costruttrice e molti altri di cui ci sfugge il nome. Dopo la cerimonia il Rev. D. Pepino venuto appositamente da Cuneo, parlò alla folla ammassatasi davanti allo stabilimento, dimostrando come la Chiesa abbia sempre avuto ed abbia anche oggi molto a cuore la tutela e il benessere delle classi lavoratrici. Il Rev. D. Pepino illustrò poi chiaramente la finalità e il funzionamento delle A. C. L. I. che riuniscono oggi in fascio potente i lavoratori cristiani. L'oratore fu vivamente applaudito. Durante l'intiera giornata festiva prestò servizio la Banda musicale, che va dimostrando una preparazione e un affiatamento sempre migliori.",
+        ],
+        note: 'La cappella non fu poi ricostruita.',
+      },
+      {
+        title: "Grani d'incenso",
+        body: [
+          'Il 29 giugno scorso a Novara è stato ordinato sacerdote il Rev. D. Vallauri Donato, di famiglia vernantese residente in quella città. Al novello levita congratulazioni ed auguri.',
+        ],
+        note: '',
+      },
+      {
+        title: 'La partenza del Prevosto di Limone',
+        body: [
+          "Il 20 giugno scorso, solennità di S. Pietro, il Rev. Teol. Cav. Pietro Falco, da 43 anni prevosto di Limone, si congedava dai suoi parrocchiani per ritirarsi a meritato riposo presso il Santuario della Regina della Pace in Fontanelle di Boves. Per l'occasione l'Autorità ecclesiastica diocesana conferì al Teol. Falco la dignità di canonico onorario della Cattedrale di Cuneo. I Limonesi parteciparono in massa alle manifestazioni della giornata per dimostrare il loro rincrescimento e la loro gratitudine all'ottimo Sig. Prevosto. Il nostro Pievano, appositamente delegato da Mons. Vicario Generale, portò al Can. Falco il plauso e l'omaggio del Clero cuneese, formulando i migliori auguri per il degnissimo Sacerdote.",
+        ],
+        note: "«20 giugno» è scritto così nell'originale. La solennità di San Pietro cade il 29 giugno: probabilmente è un errore di stampa.",
       },
     ],
     backLink: 'Torna alla storia della Compagnia',
@@ -214,6 +265,8 @@ export const it = {
     // falls back to genericAlt rather than being dropped.
     // Shown with the caption in the enlarged view only.
     details: {
+      '1947-07-13-bollettino-festa-vetreria.jpg':
+        'La trascrizione completa si apre dalla pagina Storia.',
       'consegne-storiche-01.jpg':
         'Si riconoscono, da sinistra: Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, sotto la bandiera), Berutti Stefano, Bertaina Adriano e Bassignano Sebastiano (Nini).',
       'foto-gruppo-storica-cavalli.jpg': [
@@ -414,7 +467,6 @@ export const it = {
     limitsTitle: 'Limiti conosciuti',
     limits: [
       'Non abbiamo ancora provato il sito con un lettore di schermo.',
-      'La pagina del Bollettino Parrocchiale del 1947 è pubblicata come immagine, senza trascrizione completa. La pagina Storia ne riassume il contenuto. Della Convenzione del 1858 pubblichiamo invece il testo integrale.',
       'Le didascalie delle foto storiche sono brevi e non descrivono ogni dettaglio.',
     ],
     checksTitle: 'Come lo abbiamo verificato',

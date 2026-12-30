@@ -86,7 +86,8 @@ export const fr: typeof it = {
     ],
     cappellaQuote:
       "Les membres de la Compagnia ont décidé de verser une obole pour le paiement du vitrail de Sant'Eligio, situé dans la chapelle de la maison de retraite « Sacro Cuore » de Vernante. Coût du vitrail : 1 220 000 lires. […] Les 300 000 manquantes ont été prélevées sur le livret le 20-04-2000.",
-    cappellaCta: 'Lire la page du bulletin paroissial de 1947 (en italien)',
+    cappellaCta:
+      'Lire la page du bulletin paroissial de 1947, traduite en français',
     prioriTitle: 'Liste des Priori',
     prioriIntro:
       'Les Priori de la Compagnia depuis 1913, année où commence le registre conservé.',
@@ -146,6 +147,56 @@ export const fr: typeof it = {
           'Le Priore ou Abbà dont vient le tour devra (sauf empêchement) être présent au moins pour le passage de témoin.',
         ],
         closing: ['Lu, confirmé et signé.', 'Vernante, le 15 août 1973'],
+      },
+    ],
+    backLink: "Retour à l'histoire de la Compagnia",
+  },
+
+  bollettino1947: {
+    metaTitle: 'Le bulletin paroissial de 1947',
+    metaDescription:
+      "La traduction française de la page du bulletin paroissial de Vernante sur la fête de Sant'Eligio du 13 juillet 1947, la dernière dans l'ancienne chapelle.",
+    heroTitle: 'Le bulletin paroissial de 1947',
+    intro: [
+      "Cette page du bulletin paroissial de Vernante raconte la fête de Sant'Eligio du 13 juillet 1947, la dernière célébrée dans l'ancienne chapelle, et la bénédiction de la verrerie.",
+      'Le texte de toute la page est reproduit ci-dessous, y compris les nouvelles qui ne concernent pas la Compagnia.',
+    ],
+    photoAlt:
+      'La page imprimée du bulletin paroissial, en italien, traduite ci-dessous',
+    photoCaption: 'La page originale du bulletin.',
+    sourceNote:
+      "Page fournie par Maurizio Macario (Mitto). Elle n'indique pas l'année : nous l'avons déduite du calendrier, car le 13 juillet 1947 était un dimanche, et des autres nouvelles.",
+    translationNote: 'Ceci est une traduction française du texte italien.',
+    articles: [
+      {
+        title: "[Fin d'un article commencé à la page précédente]",
+        body: [
+          "succession d'œuvres bonnes et saintes. La seule recommandation qu'il fit fut celle-ci : PRÆDICATE EVANGELIUM (Prêchez l'Évangile).",
+          "Pour notre part, si nous avons des rétractations à faire, des scandales à réparer, des affaires importantes à régler avec notre prochain, n'attendons pas l'article de la mort pour y pourvoir. Sommes-nous certains d'en avoir encore le temps, ou les forces, ou la possibilité ?",
+          "La Très Sainte Vierge Marie, élevée au Ciel, fut couronnée reine de tous les Anges et de tous les Saints. Rappelons-nous que, si nous voulons nous aussi arriver un jour au Ciel et y demeurer avec la Vierge dans les splendeurs de la gloire éternelle, nous devons être dévots à Marie, l'imiter dans ses vertus et suivre les enseignements qu'Elle nous a laissés, spécialement l'humilité, la pureté des mœurs et l'amour de notre Seigneur Jésus-Christ.",
+        ],
+        note: '',
+      },
+      {
+        title: 'Fête de S. Eligio et bénédiction de la Verrerie',
+        body: [
+          "Le dimanche 13 juillet dernier, l'ancienne chapelle de S. Eligio, située sur la route de Limone, a écrit la dernière page de sa longue histoire. Tout le monde sait en effet qu'elle est démolie à la suite d'accords entre l'autorité ecclésiastique et l'administration de la Verrerie, et qu'elle sera reconstruite un peu plus en amont dans les mêmes formes. De nombreux fidèles assistèrent aux offices du matin et de l'après-midi, en se tenant aux abords de la petite chapelle, trop étroite pour les accueillir tous. Après les offices de l'après-midi, le curé procéda à la bénédiction du four de la Verrerie, en présence du président, M. Picco Pietro, de l'administrateur délégué, M. Ravera Giacomo, du directeur général, l'ingénieur Schiavo, de l'administrateur en chef, le comptable Lerda, du conseiller Pessina, maître maçon, du directeur, M. Giuseppe Vallais, du comptable Moresco et de M. Dutto, de l'entreprise de construction, et de beaucoup d'autres dont le nom nous échappe. Après la cérémonie, le Rév. Don Pepino, venu spécialement de Cuneo, parla à la foule massée devant l'établissement, en montrant combien l'Église a toujours eu, et a encore aujourd'hui, à cœur la protection et le bien-être des classes laborieuses. Le Rév. Don Pepino expliqua ensuite clairement le but et le fonctionnement des A.C.L.I. (les associations chrétiennes des travailleurs italiens), qui réunissent aujourd'hui en un faisceau puissant les travailleurs chrétiens. L'orateur fut vivement applaudi. Pendant toute la journée de fête, la fanfare prêta son concours ; elle montre une préparation et une cohésion toujours meilleures.",
+        ],
+        note: 'Finalement, la chapelle ne fut pas reconstruite.',
+      },
+      {
+        title: "Grains d'encens",
+        body: [
+          "Le 29 juin dernier, à Novare, le Rév. Don Vallauri Donato, d'une famille de Vernante résidant dans cette ville, a été ordonné prêtre. Au nouveau prêtre, félicitations et meilleurs vœux.",
+        ],
+        note: '',
+      },
+      {
+        title: 'Le départ du prévôt de Limone',
+        body: [
+          "Le 20 juin dernier, solennité de saint Pierre, le Rév. Pietro Falco, théologien et Cavaliere, prévôt de Limone depuis 43 ans, prenait congé de ses paroissiens pour se retirer dans un repos mérité au Sanctuaire de la Reine de la Paix à Fontanelle di Boves. À cette occasion, l'autorité ecclésiastique diocésaine lui conféra la dignité de chanoine honoraire de la cathédrale de Cuneo. Les habitants de Limone participèrent en masse aux manifestations de la journée pour témoigner leurs regrets et leur gratitude à leur excellent prévôt. Notre curé, spécialement délégué par Mgr le Vicaire général, apporta au chanoine Falco les félicitations et l'hommage du clergé de Cuneo, en formulant les meilleurs vœux pour ce très digne prêtre.",
+        ],
+        note: "L'original indique bien « 20 juin ». La solennité de saint Pierre tombe le 29 juin : il s'agit probablement d'une erreur d'impression.",
       },
     ],
     backLink: "Retour à l'histoire de la Compagnia",
@@ -212,6 +263,8 @@ export const fr: typeof it = {
     counter: '{n} sur {total}',
     genericAlt: "Photographie des archives de la Compagnia di Sant'Eligio",
     details: {
+      '1947-07-13-bollettino-festa-vetreria.jpg':
+        'Le texte complet, traduit en français, est accessible depuis la page Histoire.',
       'consegne-storiche-01.jpg':
         'On reconnaît, de gauche à droite : Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, sous le drapeau), Berutti Stefano, Bertaina Adriano et Bassignano Sebastiano (Nini).',
       'foto-gruppo-storica-cavalli.jpg': [
@@ -397,7 +450,6 @@ export const fr: typeof it = {
     limitsTitle: 'Limites connues',
     limits: [
       "Nous n'avons pas encore testé le site avec un lecteur d'écran.",
-      "La page du bulletin paroissial de 1947 est publiée sous forme d'image, sans transcription complète. La page Histoire en résume le contenu. La Convention de 1858, en revanche, est publiée intégralement sous forme de texte.",
       'Les légendes des photos historiques sont courtes et ne décrivent pas chaque détail.',
     ],
     checksTitle: "Comment nous l'avons vérifié",
