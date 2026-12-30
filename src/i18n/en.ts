@@ -84,7 +84,8 @@ export const en: typeof it = {
     ],
     cappellaQuote:
       "The members of the Compagnia have decided to make a donation towards the payment of the window of Sant'Eligio, in the chapel of the “Sacro Cuore” rest home in Vernante. Cost of the window: 1,220,000 lire. […] The missing 300,000 were withdrawn from the savings book on 20-04-2000.",
-    cappellaCta: 'Read the page from the 1947 parish bulletin (in Italian)',
+    cappellaCta:
+      'Read the page from the 1947 parish bulletin, translated into English',
     prioriTitle: 'List of Priori',
     prioriIntro:
       'The Priori of the Compagnia since 1913, the year in which the surviving register begins.',
@@ -144,6 +145,56 @@ export const en: typeof it = {
           'The Priore or Abbà whose turn it is shall (unless prevented) be present at least for the handover.',
         ],
         closing: ['Read, confirmed and signed.', 'Vernante, 15 August 1973'],
+      },
+    ],
+    backLink: 'Back to the history of the Compagnia',
+  },
+
+  bollettino1947: {
+    metaTitle: 'The 1947 parish bulletin',
+    metaDescription:
+      "An English translation of the page of the Vernante parish bulletin on the feast of Sant'Eligio of 13 July 1947, the last in the old chapel.",
+    heroTitle: 'The 1947 parish bulletin',
+    intro: [
+      "This page of the Vernante parish bulletin reports on the feast of Sant'Eligio of 13 July 1947, the last one celebrated in the old chapel, and on the blessing of the glassworks.",
+      'The text of the whole page is given below, including the news that does not concern the Compagnia.',
+    ],
+    photoAlt:
+      'The printed page of the parish bulletin, in Italian, translated below',
+    photoCaption: 'The original page of the bulletin.',
+    sourceNote:
+      'Page provided by Maurizio Macario (Mitto). It does not give the year: we worked it out from the calendar, because 13 July was a Sunday in 1947, and from the other news.',
+    translationNote: 'This is an English translation of the Italian text.',
+    articles: [
+      {
+        title: '[End of an article begun on the previous page]',
+        body: [
+          'succession of good and holy works. The only recommendation he made was this: PRÆDICATE EVANGELIUM (Preach the Gospel).',
+          'For our part, if we have statements to retract, scandals to make good or important matters to settle with our neighbour, let us not wait until we are at the point of death to see to them. Are we certain that we shall still have the time, or the strength, or the opportunity?',
+          'Mary Most Holy, assumed into Heaven, was crowned queen of all the Angels and all the Saints. Let us remember that if we too wish to reach Heaven one day, and to remain there with the Virgin amid the splendours of eternal glory, we must be devoted to Mary, imitate her virtues and follow the teachings she left us, especially humility, purity of morals and love for our Lord Jesus Christ.',
+        ],
+        note: '',
+      },
+      {
+        title: 'Feast of S. Eligio and blessing of the Glassworks',
+        body: [
+          'On Sunday 13 July last, the old chapel of S. Eligio, on the road towards Limone, wrote the last page of its long history. Everyone knows that it is being demolished under an agreement between the Church authorities and the management of the Glassworks, and that it will be rebuilt a little further uphill in the same form. Many of the faithful attended the morning and afternoon services, standing around the little chapel, which was too small to hold them all. After the afternoon services the parish priest proceeded to bless the furnace of the Glassworks, in the presence of the chairman, Mr Picco Pietro; the managing director, Mr Ravera Giacomo; the general manager, Dr Schiavo, engineer; the chief administrator, Mr Lerda, accountant; the board member Pessina, master builder; the manager, Mr Giuseppe Vallais; Mr Moresco, accountant, and Mr Dutto of the building firm; and many others whose names escape us. After the ceremony the Rev. Fr Pepino, who had come specially from Cuneo, spoke to the crowd gathered in front of the works, showing how the Church has always had, and still has today, the protection and welfare of the working classes very much at heart. The Rev. Fr Pepino then clearly explained the purpose and workings of the A.C.L.I. (the Christian associations of Italian workers), which today unite Christian workers in a powerful body. The speaker was warmly applauded. Throughout the feast day the town band played, showing ever better preparation and ensemble.',
+        ],
+        note: 'In the end the chapel was not rebuilt.',
+      },
+      {
+        title: 'Grains of incense',
+        body: [
+          'On 29 June last, in Novara, the Rev. Fr Vallauri Donato, from a Vernante family living in that city, was ordained a priest. Congratulations and best wishes to the new priest.',
+        ],
+        note: '',
+      },
+      {
+        title: 'The departure of the Provost of Limone',
+        body: [
+          'On 20 June last, the solemnity of St Peter, the Rev. Pietro Falco, theologian and Cavaliere, provost of Limone for 43 years, took leave of his parishioners to retire to a well-earned rest at the Sanctuary of the Queen of Peace in Fontanelle di Boves. For the occasion the diocesan authorities conferred on him the dignity of honorary canon of the Cathedral of Cuneo. The people of Limone took part in the day’s events in great numbers, to show their regret and their gratitude to their excellent Provost. Our parish priest, specially delegated by the Vicar General, brought Canon Falco the praise and homage of the clergy of Cuneo, with best wishes for this most worthy priest.',
+        ],
+        note: 'The original does say “20 June”. The solemnity of St Peter falls on 29 June, so this is probably a misprint.',
       },
     ],
     backLink: 'Back to the history of the Compagnia',
@@ -209,6 +260,8 @@ export const en: typeof it = {
     counter: '{n} of {total}',
     genericAlt: "Photograph from the archive of the Compagnia di Sant'Eligio",
     details: {
+      '1947-07-13-bollettino-festa-vetreria.jpg':
+        'The full text, translated into English, is linked from the History page.',
       'consegne-storiche-01.jpg':
         'Among those present, from left: Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, beneath the flag), Berutti Stefano, Bertaina Adriano and Bassignano Sebastiano (Nini).',
       'foto-gruppo-storica-cavalli.jpg': [
@@ -390,13 +443,12 @@ export const en: typeof it = {
       ', level AA. The site is partially conformant: it meets most of the requirements, with the limits listed below.',
     limitsTitle: 'Known limits',
     limits: [
-      'We have not yet tested the site with a screen reader.',
-      'The page from the 1947 parish bulletin is published as an image, without a full transcription. The History page sums up what it says. The 1858 Convention, by contrast, is published in full as text.',
+      'We have not yet checked every requirement of the guidelines one by one.',
       'The captions of the historic photos are short and do not describe every detail.',
     ],
     checksTitle: 'How we checked it',
     checksBody:
-      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We did this ourselves; no outside body was involved.',
+      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We also tried the site with the NVDA 2026.3.3 screen reader on Windows 11 and have found no problems so far. We did this ourselves; no outside body was involved.',
     contactTitle: 'Tell us about a problem',
     contactBody:
       'If something does not work, or you need some content in another format, write to us and we will reply as soon as we can:',

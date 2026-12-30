@@ -1,0 +1,90 @@
+---
+import { Image } from 'astro:assets';
+import { photo } from '../../photos';
+import Base from '../../layouts/Base.astro';
+import Hero from '../Hero.astro';
+import { localeFromUrl, localePath, useTranslations } from '../../i18n';
+
+// The Italian text is a transcription of the printed page: wording and spelling
+// are kept as printed, only the line-end hyphens are joined. The non-Italian
+// versions are translations, marked as such.
+const lang = localeFromUrl(Astro.url);
+const t = useTranslations(lang).bollettino1947;
+const original = '/santeligio/1947-07-13-bollettino-festa-vetreria.jpg';
+
+// The one Latin quotation, marked so that screen readers pronounce it as Latin.
+const LATIN = 'PRÆDICATE EVANGELIUM';
+---
+
+<Base title={t.metaTitle} description={t.metaDescription}>
+  <Hero
+    compact
+    image="/santeligio/santeligio_1922.jpg"
+    imageAlt=""
+    title={t.heroTitle}
+  />
+
+  <article class="prose-eligio mx-auto max-w-3xl px-4 py-12">
+    {t.intro.map((paragraph) => <p>{paragraph}</p>)}
+
+    <figure class="my-8">
+      <a href={original}>
+        <Image
+          class="w-full rounded-lg"
+          src={photo(original)}
+          widths={[480, 736, 1235]}
+          sizes="(min-width: 768px) 736px, 100vw"
+          format="webp"
+          quality="mid"
+          loading="lazy"
+          alt={t.photoAlt}
+        />
+      </a>
+      <figcaption class="text-sm text-ink-700">{t.photoCaption}</figcaption>
+    </figure>
+
+    <p class="text-sm italic text-ink-700">
+      {t.sourceNote}
+      {
+        t.translationNote && (
+          <>
+            {t.translationNote}{' '}
+            <a
+              href={localePath('/bollettino-1947', 'it')}
+              hreflang="it"
+              lang="it"
+            >
+              Originale italiano
+            </a>
+            .
+          </>
+        )
+      }
+    </p>
+
+    {
+      t.articles.map((article) => (
+        <section>
+          <h2>{article.title}</h2>
+          {article.body.map((paragraph) => (
+            <p>
+              {paragraph.split(LATIN).map((part, i) => (
+                <>
+                  {i > 0 && <span lang="la">{LATIN}</span>}
+                  {part}
+                </>
+              ))}
+            </p>
+          ))}
+          {article.note && (
+            <p class="text-sm italic text-ink-700">{article.note}</p>
+          )}
+        </section>
+      ))
+    }
+
+    <p class="text-sm">
+      <a href={localePath('/storia', lang)}>{t.backLink}</a>
+    </p>
+  </article>
+</Base>
