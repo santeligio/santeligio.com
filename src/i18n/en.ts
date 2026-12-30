@@ -205,6 +205,20 @@ export const en: typeof it = {
         'The historic banner folded inside its box, November 2023',
       'wa-2024-06-10-133426-1.jpeg':
         "The historic banner with the image of Sant'Eligio, before its restoration",
+      '2024-06-10-bandiera-strappi.jpg':
+        'The tears in the historic banner before its restoration, June 2024',
+      '2024-06-10-bandiera-volto-prima.jpg':
+        "The face of Sant'Eligio on the historic banner before its restoration, June 2024",
+      '2024-06-10-bandiera-spilli.jpg':
+        'Restoring the historic banner: the torn edges held in place with pins, June 2024',
+      '2024-06-13-bandiera-volto-dopo.jpg':
+        "The face of Sant'Eligio on the historic banner after its restoration, June 2024",
+      '2024-06-17-bandiera-scritta-dopo.jpg':
+        'The words “Ora pro nobis” after the restoration, June 2024',
+      '2024-06-18-bandiera-restaurata.jpg':
+        'The historic banner restored by Ines Ferrari, June 2024',
+      '2024-07-04-bandiera-cornice.jpg':
+        'The restored historic banner in its frame, July 2024',
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Group photograph of the members of the Compagnia, July 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -245,6 +259,11 @@ export const en: typeof it = {
     and: 'and',
     photosTitle: 'Photographs',
     photosBody: 'Some of the photographs on this site are thanks to:',
+    restorationPhotos: 'photographs of the restoration of the historic banner',
+    restorationTitle: 'Restoration of the historic banner',
+    restorationCredit:
+      'craft embroidery; restored the historic banner of the Compagnia',
+    restorationLink: 'Read the story of the restoration (in Italian)',
     siteTitle: 'Website',
     siteAuthor: 'Created by',
     siteBuilt:
@@ -289,7 +308,7 @@ export const en: typeof it = {
     heroAlt: 'Group photograph of the members of the Compagnia, 2023',
     empty: 'No news has been published yet.',
     italianOnly:
-      "The entries below are snapshots of the Compagnia's register and are published in Italian only: they consist almost entirely of members' names.",
+      "The entries below are published in Italian only. Most are snapshots of the Compagnia's register, consisting almost entirely of members' names.",
     backToNews: '← All news',
   },
 

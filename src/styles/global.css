@@ -125,3 +125,25 @@
   border-radius: 0.5rem;
   margin: 1.5rem 0;
 }
+
+/* Photos in a post: a portrait one must not outgrow the screen. */
+.prose-eligio p > img {
+  margin-inline: auto;
+  max-height: 40rem;
+  width: auto;
+}
+
+/* Two photos in one paragraph are a before/after pair, side by side. */
+.prose-eligio p:has(> img + img) {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 1fr;
+}
+.prose-eligio p > img:has(+ img),
+.prose-eligio p > img + img {
+  aspect-ratio: 3 / 4;
+  height: auto;
+  margin-block: 0.5rem;
+  object-fit: cover;
+  width: 100%;
+}

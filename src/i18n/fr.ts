@@ -208,6 +208,20 @@ export const fr: typeof it = {
         "L'ancienne bannière pliée dans son carton, novembre 2023",
       'wa-2024-06-10-133426-1.jpeg':
         "L'ancienne bannière à l'effigie de Sant'Eligio, avant sa restauration",
+      '2024-06-10-bandiera-strappi.jpg':
+        "Les déchirures de l'ancienne bannière avant sa restauration, juin 2024",
+      '2024-06-10-bandiera-volto-prima.jpg':
+        "Le visage de Sant'Eligio sur l'ancienne bannière avant sa restauration, juin 2024",
+      '2024-06-10-bandiera-spilli.jpg':
+        "La restauration de l'ancienne bannière : les bords déchirés maintenus par des épingles, juin 2024",
+      '2024-06-13-bandiera-volto-dopo.jpg':
+        "Le visage de Sant'Eligio sur l'ancienne bannière après sa restauration, juin 2024",
+      '2024-06-17-bandiera-scritta-dopo.jpg':
+        "L'inscription « Ora pro nobis » après la restauration, juin 2024",
+      '2024-06-18-bandiera-restaurata.jpg':
+        "L'ancienne bannière restaurée par Ines Ferrari, juin 2024",
+      '2024-07-04-bandiera-cornice.jpg':
+        "L'ancienne bannière restaurée, dans son cadre, juillet 2024",
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Photo de groupe des membres de la Compagnia, juillet 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -250,6 +264,12 @@ export const fr: typeof it = {
     photosTitle: 'Photographies',
     photosBody:
       'Certaines des photographies publiées sur ce site sont dues à :',
+    restorationPhotos:
+      "photographies de la restauration de l'ancienne bannière",
+    restorationTitle: "Restauration de l'ancienne bannière",
+    restorationCredit:
+      "broderie artisanale ; a restauré l'ancienne bannière de la Compagnia",
+    restorationLink: "Lire l'histoire de la restauration (en italien)",
     siteTitle: 'Site web',
     siteAuthor: 'Réalisation :',
     siteBuilt:
@@ -296,7 +316,7 @@ export const fr: typeof it = {
     heroAlt: 'Photo de groupe des membres de la Compagnia, 2023',
     empty: "Aucune actualité n'a été publiée pour le moment.",
     italianOnly:
-      'Les articles ci-dessous sont des instantanés du registre de la Compagnia et sont publiés uniquement en italien : ils consistent presque entièrement en des noms de membres.',
+      'Les articles ci-dessous sont publiés uniquement en italien. La plupart sont des instantanés du registre de la Compagnia, composés presque entièrement de noms de membres.',
     backToNews: '← Toutes les actualités',
   },
 
