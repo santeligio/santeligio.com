@@ -55,6 +55,8 @@ There is no test suite and no local lint script in `package.json`. Linting runs 
 ## Content editing notes
 
 - New news posts: add a `.md` file under `src/content/news/` with `title`, `date`, and `category` frontmatter.
+- Every year, add the members' register as `soci-<year>.md` and the new Priore to `src/priori.ts`. The Storia page and the
+  home page link to the register by themselves.
 - To translate a post, add a file with the same name under `src/content/news/en/` or `src/content/news/fr/`. The language
   switcher, the `hreflang` tags and the News index pick it up; posts without a translation are listed in Italian.
 - **Privacy rule** (from readme): historical/archival material is publishable; living members are named only
