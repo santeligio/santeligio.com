@@ -242,9 +242,10 @@ export const it = {
       '1949-macario-aldo-priore-a-cavallo.jpg':
         "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio dal Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
       // From Adriana Pettavino's scans. Only the first print carries a date
-      // ("Abaya 1977"). The
-      // handover and the third horse photo, all one day, and the group photo are dated by the Compagnia from
-      // the years in office of the Priore; the others are undated.
+      // ("Abaya 1977"). The handover and the third horse photo are from one
+      // feast, in July 1983: the register has Risso Giovanni, the outgoing
+      // Priore, in 1982 and Pettavino Sebastiano in 1983. The Compagnia dated the
+      // group photo to 1988; the others are undated.
       '1977-baja-cavalieri.jpg':
         'Cavalieri in costume tra la folla alla Baja del 1977',
       'baja-storica-rinfresco.jpg':
@@ -256,29 +257,29 @@ export const it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano davanti al Municipio di Vernante',
       'baja-storica-cavalli-3.jpg':
-        "I cavalieri in Piazza La Mandoulera a Vernante: in sella Bodino Giorgio e, con la bandiera di Sant'Eligio, Risso Francesco, che monta al posto del padre, il Priore uscente Risso Giovanni, probabilmente 1983",
+        "I cavalieri in Piazza La Mandoulera a Vernante: in sella Bodino Giorgio e, con la bandiera di Sant'Eligio, Risso Francesco, che monta al posto del padre, il Priore uscente Risso Giovanni, luglio 1983",
       'consegne-storiche-01.jpg':
-        'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, probabilmente 1983',
+        'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, luglio 1983',
       'consegne-storiche-02.jpg':
-        "La Messa all'aperto sul sagrato, con la bandiera e le alabarde, probabilmente 1983",
+        "La Messa all'aperto sul sagrato, con la bandiera e le alabarde, luglio 1983",
       'consegne-storiche-03.jpg':
-        'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde, probabilmente 1983',
+        'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde, luglio 1983',
       'consegne-storiche-04.jpg':
-        "Pettavino Sebastiano (Bastianin 'd Pietru) al passaggio delle consegne, con la bandiera, le alabarde, il cappello piumato e il registro della Compagnia, probabilmente 1983",
+        "Pettavino Sebastiano (Bastianin 'd Pietru) al passaggio delle consegne, con la bandiera, le alabarde, il cappello piumato e il registro della Compagnia, luglio 1983",
       'consegne-storiche-05.jpg':
-        'Passaggio delle consegne sul sagrato: la bandiera e il cappello davanti al celebrante, probabilmente 1983',
+        'Passaggio delle consegne sul sagrato: la bandiera e il cappello davanti al celebrante, luglio 1983',
       'consegne-storiche-06.jpg':
-        'Passaggio delle consegne sul sagrato: il cappello passa di mano accanto alla bandiera, probabilmente 1983',
+        'Passaggio delle consegne sul sagrato: il cappello passa di mano accanto alla bandiera, luglio 1983',
       'consegne-storiche-07.jpg':
-        'Passaggio delle consegne sul sagrato: il cappello, con la bandiera sullo sfondo, probabilmente 1983',
+        'Passaggio delle consegne sul sagrato: il cappello, con la bandiera sullo sfondo, luglio 1983',
       'consegne-storiche-08.jpg':
-        'Passaggio delle consegne sul sagrato: con il cappello in testa e la bandiera in mano, probabilmente 1983',
+        'Passaggio delle consegne sul sagrato: con il cappello in testa e la bandiera in mano, luglio 1983',
       'consegne-storiche-09.jpg':
-        'Passaggio delle consegne sul sagrato: i Soci intorno alla bandiera, probabilmente 1983',
+        'Passaggio delle consegne sul sagrato: i Soci intorno alla bandiera, luglio 1983',
       'consegne-storiche-10.jpg':
-        'Passaggio delle consegne sul sagrato: le alabarde e la bandiera davanti alla chiesa, probabilmente 1983',
+        'Passaggio delle consegne sul sagrato: le alabarde e la bandiera davanti alla chiesa, luglio 1983',
       'consegne-storiche-11.jpg':
-        "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, probabilmente 1983",
+        "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, luglio 1983",
       'foto-gruppo-storica-cavalli.jpg':
         'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',

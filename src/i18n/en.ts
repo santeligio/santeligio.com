@@ -238,29 +238,29 @@ export const en: typeof it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio riding a mule in its festive trappings, led on foot outside the Vernante town hall',
       'baja-storica-cavalli-3.jpg':
-        "The riders in Piazza La Mandoulera, Vernante: Bodino Giorgio and, with the flag of Sant'Eligio, Risso Francesco, riding in place of his father, the outgoing Priore Risso Giovanni, probably 1983",
+        "The riders in Piazza La Mandoulera, Vernante: Bodino Giorgio and, with the flag of Sant'Eligio, Risso Francesco, riding in place of his father, the outgoing Priore Risso Giovanni, July 1983",
       'consegne-storiche-01.jpg':
-        'The members beside the church, with the flag and the halberds, on the day of the handover, probably 1983',
+        'The members beside the church, with the flag and the halberds, on the day of the handover, July 1983',
       'consegne-storiche-02.jpg':
-        'Open-air Mass on the church forecourt, with the flag and the halberds, probably 1983',
+        'Open-air Mass on the church forecourt, with the flag and the halberds, July 1983',
       'consegne-storiche-03.jpg':
-        'The members standing beside the church, with the flag and the halberds, probably 1983',
+        'The members standing beside the church, with the flag and the halberds, July 1983',
       'consegne-storiche-04.jpg':
-        "Pettavino Sebastiano (Bastianin 'd Pietru) at the handover, with the flag, the halberds, the plumed hat and the register of the Compagnia, probably 1983",
+        "Pettavino Sebastiano (Bastianin 'd Pietru) at the handover, with the flag, the halberds, the plumed hat and the register of the Compagnia, July 1983",
       'consegne-storiche-05.jpg':
-        'The handover on the church forecourt: the flag and the hat in front of the priest, probably 1983',
+        'The handover on the church forecourt: the flag and the hat in front of the priest, July 1983',
       'consegne-storiche-06.jpg':
-        'The handover on the church forecourt: the hat changes hands beside the flag, probably 1983',
+        'The handover on the church forecourt: the hat changes hands beside the flag, July 1983',
       'consegne-storiche-07.jpg':
-        'The handover on the church forecourt: the hat, with the flag in the background, probably 1983',
+        'The handover on the church forecourt: the hat, with the flag in the background, July 1983',
       'consegne-storiche-08.jpg':
-        'The handover on the church forecourt: hat on and flag in hand, probably 1983',
+        'The handover on the church forecourt: hat on and flag in hand, July 1983',
       'consegne-storiche-09.jpg':
-        'The handover on the church forecourt: the members around the flag, probably 1983',
+        'The handover on the church forecourt: the members around the flag, July 1983',
       'consegne-storiche-10.jpg':
-        'The handover on the church forecourt: the halberds and the flag in front of the church, probably 1983',
+        'The handover on the church forecourt: the halberds and the flag in front of the church, July 1983',
       'consegne-storiche-11.jpg':
-        "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, probably 1983",
+        "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, July 1983",
       'foto-gruppo-storica-cavalli.jpg':
         'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet), 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',

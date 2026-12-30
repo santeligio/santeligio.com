@@ -241,29 +241,29 @@ export const fr: typeof it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio sur le mulet paré pour la fête, conduit à la main devant la mairie de Vernante',
       'baja-storica-cavalli-3.jpg':
-        "Les cavaliers sur la Piazza La Mandoulera à Vernante : Bodino Giorgio et, avec le drapeau de Sant'Eligio, Risso Francesco, qui monte à la place de son père, le Priore sortant Risso Giovanni, probablement en 1983",
+        "Les cavaliers sur la Piazza La Mandoulera à Vernante : Bodino Giorgio et, avec le drapeau de Sant'Eligio, Risso Francesco, qui monte à la place de son père, le Priore sortant Risso Giovanni, juillet 1983",
       'consegne-storiche-01.jpg':
-        "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin, probablement en 1983",
+        "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin, juillet 1983",
       'consegne-storiche-02.jpg':
-        'La messe en plein air sur le parvis, avec le drapeau et les hallebardes, probablement en 1983',
+        'La messe en plein air sur le parvis, avec le drapeau et les hallebardes, juillet 1983',
       'consegne-storiche-03.jpg':
-        "Les membres debout à côté de l'église, avec le drapeau et les hallebardes, probablement en 1983",
+        "Les membres debout à côté de l'église, avec le drapeau et les hallebardes, juillet 1983",
       'consegne-storiche-04.jpg':
-        "Pettavino Sebastiano (Bastianin 'd Pietru) lors du passage de témoin, avec le drapeau, les hallebardes, le chapeau à plumes et le registre de la Compagnia, probablement en 1983",
+        "Pettavino Sebastiano (Bastianin 'd Pietru) lors du passage de témoin, avec le drapeau, les hallebardes, le chapeau à plumes et le registre de la Compagnia, juillet 1983",
       'consegne-storiche-05.jpg':
-        'Le passage de témoin sur le parvis : le drapeau et le chapeau devant le prêtre, probablement en 1983',
+        'Le passage de témoin sur le parvis : le drapeau et le chapeau devant le prêtre, juillet 1983',
       'consegne-storiche-06.jpg':
-        'Le passage de témoin sur le parvis : le chapeau change de mains à côté du drapeau, probablement en 1983',
+        'Le passage de témoin sur le parvis : le chapeau change de mains à côté du drapeau, juillet 1983',
       'consegne-storiche-07.jpg':
-        "Le passage de témoin sur le parvis : le chapeau, avec le drapeau à l'arrière-plan, probablement en 1983",
+        "Le passage de témoin sur le parvis : le chapeau, avec le drapeau à l'arrière-plan, juillet 1983",
       'consegne-storiche-08.jpg':
-        'Le passage de témoin sur le parvis : chapeau sur la tête et drapeau à la main, probablement en 1983',
+        'Le passage de témoin sur le parvis : chapeau sur la tête et drapeau à la main, juillet 1983',
       'consegne-storiche-09.jpg':
-        'Le passage de témoin sur le parvis : les membres autour du drapeau, probablement en 1983',
+        'Le passage de témoin sur le parvis : les membres autour du drapeau, juillet 1983',
       'consegne-storiche-10.jpg':
-        "Le passage de témoin sur le parvis : les hallebardes et le drapeau devant l'église, probablement en 1983",
+        "Le passage de témoin sur le parvis : les hallebardes et le drapeau devant l'église, juillet 1983",
       'consegne-storiche-11.jpg':
-        "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes, probablement en 1983",
+        "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes, juillet 1983",
       'foto-gruppo-storica-cavalli.jpg':
         'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
