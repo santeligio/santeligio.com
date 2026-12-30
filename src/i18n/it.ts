@@ -471,7 +471,7 @@ export const it = {
     ],
     checksTitle: 'Come lo abbiamo verificato',
     checksBody:
-      'Nel dicembre 2026 abbiamo controllato tutte le pagine con uno strumento automatico (axe) e con prove nel browser Chromium: uso da tastiera, schermi stretti, testo ingrandito, spaziatura del testo e contrasto dei colori. Abbiamo anche provato il sito con il lettore di schermo NVDA su Windows 11, senza trovare finora problemi. È una verifica fatta da noi, non da un ente esterno.',
+      'Nel dicembre 2026 abbiamo controllato tutte le pagine con uno strumento automatico (axe) e con prove nel browser Chromium: uso da tastiera, schermi stretti, testo ingrandito, spaziatura del testo e contrasto dei colori. Abbiamo anche provato il sito con il lettore di schermo NVDA 2026.3.3 su Windows 11, senza trovare finora problemi. È una verifica fatta da noi, non da un ente esterno.',
     contactTitle: 'Segnalaci un problema',
     contactBody:
       'Se qualcosa non funziona, o se ti serve un contenuto in un altro formato, scrivici: risponderemo il prima possibile. Indirizzo:',
