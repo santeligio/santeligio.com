@@ -83,7 +83,7 @@ const ENTRIES: Entry[] = [
   [2001, 'Macario Loris'],
   [2002, 'Risso Francesco'],
   [2003, 'Pettavino Piero'],
-  [2004, 'Macario Gianpaolo', 'deduced'],
+  [2004, 'Macario Gianpaolo'],
   [2005, 'Vallauri Francesca'],
   [2006, null],
   [2007, 'Macario Antonio'],
