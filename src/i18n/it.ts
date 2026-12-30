@@ -206,6 +206,11 @@ export const it = {
       // (https://youtu.be/3LCcDtl8UHE?t=49).
       'santeligio_1922.jpg':
         "La Compagnia alla festa di Sant'Eligio, Vernante, 9 luglio 1922",
+      // The page gives no year. It is 1947: 13 July was a Sunday, and the same
+      // page reports the farewell of don Pietro Falco, parish priest of Limone
+      // from 1904 to 1947.
+      '1947-07-13-bollettino-festa-vetreria.jpg':
+        "La festa di Sant'Eligio del 13 luglio 1947, l'ultima nella vecchia cappella, e la benedizione della vetreria, nel bollettino parrocchiale di Vernante",
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':
@@ -270,6 +275,7 @@ export const it = {
     photosBody:
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
     restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
+    bulletinPhoto: 'tra cui la pagina del bollettino parrocchiale del 1947',
     restorationTitle: "Restauro dell'Antica Bandiera",
     restorationCredit:
       "ricamo artigianale; ha restaurato l'Antica Bandiera della Compagnia",
