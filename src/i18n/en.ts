@@ -238,7 +238,7 @@ export const en: typeof it = {
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio riding a mule in its festive trappings, led on foot outside the Vernante town hall',
       'baja-storica-cavalli-3.jpg':
-        "The riders in Piazza La Mandoulera, Vernante: Bodino Giorgio and, with the flag of Sant'Eligio, Risso Francesco, riding in place of his father, the Priore Risso Giovanni, probably 1982",
+        "The riders in Piazza La Mandoulera, Vernante: Bodino Giorgio and, with the flag of Sant'Eligio, Risso Francesco, riding in place of his father, the outgoing Priore Risso Giovanni, probably 1983",
       'consegne-storiche-01.jpg':
         'The members beside the church, with the flag and the halberds, on the day of the handover, probably 1983',
       'consegne-storiche-02.jpg':
