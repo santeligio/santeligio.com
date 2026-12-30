@@ -254,7 +254,7 @@ export const it = {
       'baja-storica-cavalli-1.jpg':
         'Un cavaliere sul cavallo bardato di rosso, condotto a mano per le vie del paese',
       'baja-storica-cavalli-2.jpg':
-        'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano',
+        'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano davanti al Municipio di Vernante',
       'baja-storica-cavalli-3.jpg':
         "I cavalieri con la bandiera di Sant'Eligio e i cavalli bardati a festa",
       'consegne-storiche-01.jpg':

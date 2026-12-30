@@ -236,7 +236,7 @@ export const en: typeof it = {
       'baja-storica-cavalli-1.jpg':
         'A rider on a horse dressed in red, led on foot through the village',
       'baja-storica-cavalli-2.jpg':
-        'Bodino Giorgio riding a mule in its festive trappings, led on foot',
+        'Bodino Giorgio riding a mule in its festive trappings, led on foot outside the Vernante town hall',
       'baja-storica-cavalli-3.jpg':
         "The riders with the flag of Sant'Eligio and the horses in their festive trappings",
       'consegne-storiche-01.jpg':
