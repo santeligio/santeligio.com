@@ -211,6 +211,16 @@ export const it = {
     genericAlt: "Fotografia dell'archivio della Compagnia di Sant'Eligio",
     // Keyed by file name under public/santeligio/. A photo without an entry
     // falls back to genericAlt rather than being dropped.
+    // Shown with the caption in the enlarged view only.
+    details: {
+      'consegne-storiche-01.jpg':
+        'Si riconoscono, da sinistra: Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, sotto la bandiera), Berutti Stefano, Bertaina Adriano e Bassignano Sebastiano (Nini).',
+      'foto-gruppo-storica-cavalli.jpg': [
+        "In sella ai muli, da sinistra: Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (non indicato), (non indicato), Macario Gianmarco (Gimmi 'd Tonino).",
+        "In piedi, da sinistra: Giacu Rous, Macario Aldo (Aldo 'd Nota), (non indicato), (non indicato), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), Bertaina Claudio (Claudio 'd Neta), Macario Livio, (non indicato), Macario Antonio (Tonino 'd Carlin), Bertaina Adriano (Adriano 'd Neta).",
+        'Accovacciati con le alabarde, da sinistra: Macario Maurizio (Mitto), Macario Christian.',
+      ].join('\n'),
+    } as Record<string, string>,
     captions: {
       // Dated by the inscription on another print of the same photograph:
       // "Festa di S. Eligio - Ricordo - Vernante 9 luglio 1922"
@@ -230,9 +240,51 @@ export const it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria «Nazionale», fine anni Trenta",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo d'Nota), a cavallo con la bandiera, precede Macario Emilio (Milio del Martinet); a destra Macario Antonio (Tonino d'Carlin)",
+        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio dal Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
+      // From Adriana Pettavino's scans. Only the first print carries a date
+      // ("Abaya 1977"). The handover and the third horse photo are from one
+      // feast, in July 1983: the register has Risso Giovanni, the outgoing
+      // Priore, in 1982 and Pettavino Sebastiano in 1983. The Compagnia dated the
+      // group photo to 1988; the others are undated.
+      '1977-baja-cavalieri.jpg':
+        'Cavalieri in costume tra la folla alla Baja del 1977',
+      'baja-storica-rinfresco.jpg':
+        "Il rinfresco durante la festa: si riconoscono, da sinistra, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Gianpaolo",
+      'baja-storica-corteo.jpg':
+        "Il corteo della festa per le vie di Vernante: da sinistra, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Aldo (Aldo 'd Nota)",
+      'baja-storica-cavalli-1.jpg':
+        "Bodino Giorgio sul mulo bardato di rosso, condotto a mano per le vie del paese; a sinistra, Macario Antonio (Tonino 'd Carlin)",
+      'baja-storica-cavalli-2.jpg':
+        'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano davanti al Municipio di Vernante',
+      'baja-storica-cavalli-3.jpg':
+        "I cavalieri in Piazza La Mandoulera a Vernante: in sella Bodino Giorgio e, con la bandiera di Sant'Eligio, Risso Francesco, che monta al posto del padre, il Priore uscente Risso Giovanni, luglio 1983",
+      'consegne-storiche-01.jpg':
+        'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, luglio 1983',
+      'consegne-storiche-02.jpg':
+        "La Messa all'aperto sul sagrato, celebrata da don Francesco Silvestro con Gilberto Sarzotti come chierichetto, con la bandiera e le alabarde, luglio 1983",
+      'consegne-storiche-03.jpg':
+        'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde, luglio 1983',
+      'consegne-storiche-04.jpg':
+        "Pettavino Sebastiano (Bastianin 'd Pietru) al passaggio delle consegne, con la bandiera, le alabarde, il cappello piumato e il registro della Compagnia, luglio 1983",
+      'consegne-storiche-05.jpg':
+        'Passaggio delle consegne sul sagrato: la bandiera e il cappello davanti al celebrante, luglio 1983',
+      'consegne-storiche-06.jpg':
+        'Passaggio delle consegne sul sagrato: il cappello passa di mano accanto alla bandiera, luglio 1983',
+      'consegne-storiche-07.jpg':
+        'Passaggio delle consegne sul sagrato: il cappello, con la bandiera sullo sfondo, luglio 1983',
+      'consegne-storiche-08.jpg':
+        'Passaggio delle consegne sul sagrato: con il cappello in testa e la bandiera in mano, luglio 1983',
+      'consegne-storiche-09.jpg':
+        'Passaggio delle consegne sul sagrato: i Soci intorno alla bandiera, luglio 1983',
+      'consegne-storiche-10.jpg':
+        'Passaggio delle consegne sul sagrato: le alabarde e la bandiera davanti alla chiesa, luglio 1983',
+      'consegne-storiche-11.jpg':
+        "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, luglio 1983",
+      'foto-gruppo-storica-cavalli.jpg':
+        'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), luglio 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
-      'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
+      'santeligio_2023.jpg':
+        'Foto di gruppo dei Soci della Compagnia, luglio 2023',
       '20231125-142120.jpg':
         "La scatola di vini in cui era conservata l'Antica Bandiera, novembre 2023",
       '20231125-142205.jpg':
@@ -295,6 +347,7 @@ export const it = {
     photosBody:
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
     restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
+    adrianaPhotos: 'tra cui la Baja del 1977 e il passaggio delle consegne',
     bulletinPhoto:
       'tra cui la pagina del bollettino parrocchiale del 1947 e le foto storiche di Macario Giovanni, Macario Aldo e Macario Elio',
     restorationTitle: "Restauro dell'Antica Bandiera",

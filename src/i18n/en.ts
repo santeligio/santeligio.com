@@ -207,6 +207,15 @@ export const en: typeof it = {
     openOriginal: 'Open the original image',
     counter: '{n} of {total}',
     genericAlt: "Photograph from the archive of the Compagnia di Sant'Eligio",
+    details: {
+      'consegne-storiche-01.jpg':
+        'Among those present, from left: Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, beneath the flag), Berutti Stefano, Bertaina Adriano and Bassignano Sebastiano (Nini).',
+      'foto-gruppo-storica-cavalli.jpg': [
+        "Riding the mules, from left: Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (not named), (not named), Macario Gianmarco (Gimmi 'd Tonino).",
+        "Standing, from left: Giacu Rous, Macario Aldo (Aldo 'd Nota), (not named), (not named), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), Bertaina Claudio (Claudio 'd Neta), Macario Livio, (not named), Macario Antonio (Tonino 'd Carlin), Bertaina Adriano (Adriano 'd Neta).",
+        'Crouching with the halberds, from left: Macario Maurizio (Mitto), Macario Christian.',
+      ].join('\n'),
+    } as Record<string, string>,
     captions: {
       'santeligio_1922.jpg':
         "The Compagnia at the feast of Sant'Eligio, Vernante, 9 July 1922",
@@ -217,10 +226,46 @@ export const en: typeof it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria “Nazionale”, late 1930s',
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo d'Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio del Martinet); on the right, Macario Antonio (Tonino d'Carlin)",
+        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo 'd Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio dal Martinet); on the right, Macario Antonio (Tonino 'd Carlin)",
+      '1977-baja-cavalieri.jpg':
+        'Riders in costume among the crowd at the Baja, 1977',
+      'baja-storica-rinfresco.jpg':
+        "Refreshments during the feast; from left, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Gianpaolo",
+      'baja-storica-corteo.jpg':
+        "The feast-day procession through the streets of Vernante: from left, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Aldo (Aldo 'd Nota)",
+      'baja-storica-cavalli-1.jpg':
+        "Bodino Giorgio on the mule in red trappings, led by hand through the village streets; on the left, Macario Antonio (Tonino 'd Carlin)",
+      'baja-storica-cavalli-2.jpg':
+        'Bodino Giorgio riding a mule in its festive trappings, led on foot outside the Vernante town hall',
+      'baja-storica-cavalli-3.jpg':
+        "The riders in Piazza La Mandoulera, Vernante: Bodino Giorgio and, with the flag of Sant'Eligio, Risso Francesco, riding in place of his father, the outgoing Priore Risso Giovanni, July 1983",
+      'consegne-storiche-01.jpg':
+        'The members beside the church, with the flag and the halberds, on the day of the handover, July 1983',
+      'consegne-storiche-02.jpg':
+        'Open-air Mass on the church forecourt, celebrated by don Francesco Silvestro with Gilberto Sarzotti as altar server, with the flag and the halberds, July 1983',
+      'consegne-storiche-03.jpg':
+        'The members standing beside the church, with the flag and the halberds, July 1983',
+      'consegne-storiche-04.jpg':
+        "Pettavino Sebastiano (Bastianin 'd Pietru) at the handover, with the flag, the halberds, the plumed hat and the register of the Compagnia, July 1983",
+      'consegne-storiche-05.jpg':
+        'The handover on the church forecourt: the flag and the hat in front of the priest, July 1983',
+      'consegne-storiche-06.jpg':
+        'The handover on the church forecourt: the hat changes hands beside the flag, July 1983',
+      'consegne-storiche-07.jpg':
+        'The handover on the church forecourt: the hat, with the flag in the background, July 1983',
+      'consegne-storiche-08.jpg':
+        'The handover on the church forecourt: hat on and flag in hand, July 1983',
+      'consegne-storiche-09.jpg':
+        'The handover on the church forecourt: the members around the flag, July 1983',
+      'consegne-storiche-10.jpg':
+        'The handover on the church forecourt: the halberds and the flag in front of the church, July 1983',
+      'consegne-storiche-11.jpg':
+        "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, July 1983",
+      'foto-gruppo-storica-cavalli.jpg':
+        'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet), July 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
-        'Group photograph of the members of the Compagnia, 2023',
+        'Group photograph of the members of the Compagnia, July 2023',
       '20231125-142120.jpg':
         'The wine box in which the historic flag was kept, November 2023',
       '20231125-142205.jpg':
@@ -282,6 +327,7 @@ export const en: typeof it = {
     photosTitle: 'Photographs',
     photosBody: 'Some of the photographs on this site are thanks to:',
     restorationPhotos: 'photographs of the restoration of the historic flag',
+    adrianaPhotos: 'including the 1977 Baja and the handover ceremony',
     bulletinPhoto:
       'including the page from the 1947 parish bulletin and the historic photos of Macario Giovanni, Macario Aldo and Macario Elio',
     restorationTitle: 'Restoration of the historic flag',

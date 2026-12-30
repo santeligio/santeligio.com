@@ -210,6 +210,15 @@ export const fr: typeof it = {
     openOriginal: "Ouvrir l'image originale",
     counter: '{n} sur {total}',
     genericAlt: "Photographie des archives de la Compagnia di Sant'Eligio",
+    details: {
+      'consegne-storiche-01.jpg':
+        'On reconnaît, de gauche à droite : Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, sous le drapeau), Berutti Stefano, Bertaina Adriano et Bassignano Sebastiano (Nini).',
+      'foto-gruppo-storica-cavalli.jpg': [
+        "Sur les mulets, de gauche à droite : Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (non indiqué), (non indiqué), Macario Gianmarco (Gimmi 'd Tonino).",
+        "Debout, de gauche à droite : Giacu Rous, Macario Aldo (Aldo 'd Nota), (non indiqué), (non indiqué), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), Bertaina Claudio (Claudio 'd Neta), Macario Livio, (non indiqué), Macario Antonio (Tonino 'd Carlin), Bertaina Adriano (Adriano 'd Neta).",
+        'Accroupis avec les hallebardes, de gauche à droite : Macario Maurizio (Mitto), Macario Christian.',
+      ].join('\n'),
+    } as Record<string, string>,
     captions: {
       'santeligio_1922.jpg':
         "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
@@ -220,10 +229,46 @@ export const fr: typeof it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         "Macario Giovanni (Giuanin Gros) avec un cheval paré pour la fête, devant l'entrée de la trattoria « Nazionale », fin des années 1930",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo d'Nota), à cheval avec le drapeau, précède Macario Emilio (Milio del Martinet) ; à droite, Macario Antonio (Tonino d'Carlin)",
+        "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio dal Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
+      '1977-baja-cavalieri.jpg':
+        'Cavaliers en costume au milieu de la foule à la Baja de 1977',
+      'baja-storica-rinfresco.jpg':
+        "Le rafraîchissement pendant la fête : on reconnaît, de gauche à droite, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
+      'baja-storica-corteo.jpg':
+        "Le cortège de la fête dans les rues de Vernante : de gauche à droite, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Aldo (Aldo 'd Nota)",
+      'baja-storica-cavalli-1.jpg':
+        "Bodino Giorgio sur le mulet harnaché de rouge, mené à la main dans les rues du village ; à gauche, Macario Antonio (Tonino 'd Carlin)",
+      'baja-storica-cavalli-2.jpg':
+        'Bodino Giorgio sur le mulet paré pour la fête, conduit à la main devant la mairie de Vernante',
+      'baja-storica-cavalli-3.jpg':
+        "Les cavaliers sur la Piazza La Mandoulera à Vernante : Bodino Giorgio et, avec le drapeau de Sant'Eligio, Risso Francesco, qui monte à la place de son père, le Priore sortant Risso Giovanni, juillet 1983",
+      'consegne-storiche-01.jpg':
+        "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin, juillet 1983",
+      'consegne-storiche-02.jpg':
+        "La messe en plein air sur le parvis, célébrée par don Francesco Silvestro avec Gilberto Sarzotti comme servant d'autel, avec le drapeau et les hallebardes, juillet 1983",
+      'consegne-storiche-03.jpg':
+        "Les membres debout à côté de l'église, avec le drapeau et les hallebardes, juillet 1983",
+      'consegne-storiche-04.jpg':
+        "Pettavino Sebastiano (Bastianin 'd Pietru) lors du passage de témoin, avec le drapeau, les hallebardes, le chapeau à plumes et le registre de la Compagnia, juillet 1983",
+      'consegne-storiche-05.jpg':
+        'Le passage de témoin sur le parvis : le drapeau et le chapeau devant le prêtre, juillet 1983',
+      'consegne-storiche-06.jpg':
+        'Le passage de témoin sur le parvis : le chapeau change de mains à côté du drapeau, juillet 1983',
+      'consegne-storiche-07.jpg':
+        "Le passage de témoin sur le parvis : le chapeau, avec le drapeau à l'arrière-plan, juillet 1983",
+      'consegne-storiche-08.jpg':
+        'Le passage de témoin sur le parvis : chapeau sur la tête et drapeau à la main, juillet 1983',
+      'consegne-storiche-09.jpg':
+        'Le passage de témoin sur le parvis : les membres autour du drapeau, juillet 1983',
+      'consegne-storiche-10.jpg':
+        "Le passage de témoin sur le parvis : les hallebardes et le drapeau devant l'église, juillet 1983",
+      'consegne-storiche-11.jpg':
+        "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes, juillet 1983",
+      'foto-gruppo-storica-cavalli.jpg':
+        'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), juillet 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
-        'Photo de groupe des membres de la Compagnia, 2023',
+        'Photo de groupe des membres de la Compagnia, juillet 2023',
       '20231125-142120.jpg':
         'Le carton de vin dans lequel le drapeau historique était conservé, novembre 2023',
       '20231125-142205.jpg':
@@ -287,6 +332,7 @@ export const fr: typeof it = {
     photosBody:
       'Certaines des photographies publiées sur ce site sont dues à :',
     restorationPhotos: 'photographies de la restauration du drapeau historique',
+    adrianaPhotos: 'dont la Baja de 1977 et le passage de témoin',
     bulletinPhoto:
       'dont la page du bulletin paroissial de 1947 et les photos historiques de Macario Giovanni, Macario Aldo et Macario Elio',
     restorationTitle: 'Restauration du drapeau historique',
