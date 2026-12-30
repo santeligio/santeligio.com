@@ -208,6 +208,8 @@ export const en: typeof it = {
     counter: '{n} of {total}',
     genericAlt: "Photograph from the archive of the Compagnia di Sant'Eligio",
     details: {
+      'consegne-storiche-01.jpg':
+        'Among those present, from left: Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, beneath the flag), Berutti Stefano, Bertaina Adriano and Bassignano Sebastiano (Nini).',
       'foto-gruppo-storica-cavalli.jpg': [
         "Riding the mules, from left: Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (not named), (not named), Macario Gianmarco (Gimmi 'd Tonino).",
         "Standing, from left: Giacu Rous, Macario Aldo (Aldo 'd Nota), (not named), (not named), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), Bertaina Claudio (Claudio 'd Neta), Macario Livio, (not named), Macario Antonio (Tonino 'd Carlin), Bertaina Adriano (Adriano 'd Neta).",

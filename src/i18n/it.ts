@@ -213,6 +213,8 @@ export const it = {
     // falls back to genericAlt rather than being dropped.
     // Shown with the caption in the enlarged view only.
     details: {
+      'consegne-storiche-01.jpg':
+        'Si riconoscono, da sinistra: Risso Francesco, Macario Aldo, Bertaina Claudio, Pettavino Sebastiano (Priore, sotto la bandiera), Berutti Stefano, Bertaina Adriano e Bassignano Sebastiano (Nini).',
       'foto-gruppo-storica-cavalli.jpg': [
         "In sella ai muli, da sinistra: Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (non indicato), (non indicato), Macario Gianmarco (Gimmi 'd Tonino).",
         "In piedi, da sinistra: Giacu Rous, Macario Aldo (Aldo 'd Nota), (non indicato), (non indicato), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), Bertaina Claudio (Claudio 'd Neta), Macario Livio, (non indicato), Macario Antonio (Tonino 'd Carlin), Bertaina Adriano (Adriano 'd Neta).",
