@@ -1,10 +1,10 @@
 ---
-title: "La restauration de l'ancien drapeau"
+title: 'La restauration du drapeau historique'
 description: "Retrouvé dans un vieux carton de vin, le premier drapeau de la Compagnia se laisse à nouveau admirer grâce au travail d'Ines Ferrari."
 date: 2024-07-01
 category: histoire
 cover: /santeligio/2024-06-18-bandiera-restaurata.jpg
-coverAlt: "L'ancien drapeau de la Compagnia après sa restauration, monté sur un panneau bleu"
+coverAlt: 'Le drapeau historique de la Compagnia après sa restauration, monté sur un panneau bleu'
 ---
 
 Retrouvé par hasard dans un vieux carton de vin, le premier drapeau est un précieux témoin du passé, que la Compagnia di Sant'Eligio a voulu préserver en souvenir de la tradition. C'est la main d'**Ines Ferrari**, artiste de la broderie artisanale, qui lui a redonné vie en se chargeant de sa restauration.
@@ -23,7 +23,7 @@ Mais un rabat soulevé laisse deviner son véritable contenu : une frange dorée
 
 Une fois déplié, le drapeau montre la figure de Sant'Eligio en habits épiscopaux, avec la mitre et la crosse, sur une étoffe claire entre deux bandes rouges. Autour du Saint court l'invocation latine _Sancte Eligii, ora pro nobis_ : « Saint Éloi, priez pour nous ».
 
-![L'ancien drapeau étendu avant sa restauration, avec de larges déchirures dans la partie inférieure](../../../../public/santeligio/wa-2024-06-10-133426-1.jpeg)
+![Le drapeau historique étendu avant sa restauration, avec de larges déchirures dans la partie inférieure](../../../../public/santeligio/wa-2024-06-10-133426-1.jpeg)
 
 Mais le temps a laissé sa marque. Le tissu clair est usé et lacéré, surtout vers le bas, et le rouge du dessous apparaît à travers les déchirures.
 
@@ -48,10 +48,10 @@ L'inscription _ora pro nobis_, interrompue par les déchirures, est elle aussi d
 
 Une fois le travail terminé, le drapeau a été monté sur un panneau bleu, qui met en valeur ses couleurs et sa frange dorée.
 
-![L'ancien drapeau restauré, monté sur un panneau bleu](../../../../public/santeligio/2024-06-18-bandiera-restaurata.jpg)
+![Le drapeau historique restauré, monté sur un panneau bleu](../../../../public/santeligio/2024-06-18-bandiera-restaurata.jpg)
 
 Début juillet 2024, il a trouvé place dans un cadre en bois, protégé par une plaque transparente. Ce même été, la Compagnia a invité tout le monde à la mairie de Vernante pour l'admirer.
 
-![L'ancien drapeau dans son cadre en bois](../../../../public/santeligio/2024-07-04-bandiera-cornice.jpg)
+![Le drapeau historique dans son cadre en bois](../../../../public/santeligio/2024-07-04-bandiera-cornice.jpg)
 
 Toute la Compagnia remercie Ines Ferrari pour la patience et la maîtrise qui ont rendu à Vernante un morceau de son histoire, et pour le partage des photographies de la restauration.
