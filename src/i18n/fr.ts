@@ -233,7 +233,7 @@ export const fr: typeof it = {
       '1977-baja-cavalieri.jpg':
         'Cavaliers en costume au milieu de la foule à la Baja de 1977',
       'macario-giovanni-porta-bandiera.jpg':
-        "Macario Giovanni (Gianni 'd Carin) porte le drapeau en procession, probablement en juillet 1980",
+        "Macario Giovanni (Gianni 'd Carin) porte le drapeau en procession en tant que Priore, juillet 1980",
       'baja-storica-rinfresco.jpg':
         "Le rafraîchissement pendant la fête : on reconnaît, de gauche à droite, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
       'baja-storica-corteo.jpg':

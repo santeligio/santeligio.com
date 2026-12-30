@@ -59,7 +59,8 @@ const ENTRIES: Entry[] = [
   [1977, 'Macario Franco'],
   [1978, 'Macario Livio'],
   [1979, 'Berutti Stefano'],
-  [1980, 'Macario (eredi Carin)'],
+  // The register has "Macario (eredi Carin)"; the Compagnia named him.
+  [1980, 'Macario Giovanni'],
   [1981, 'Cordero Lorenzo'],
   [1982, 'Risso Giovanni'],
   [1983, 'Pettavino Sebastiano'],

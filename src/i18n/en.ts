@@ -230,7 +230,7 @@ export const en: typeof it = {
       '1977-baja-cavalieri.jpg':
         'Riders in costume among the crowd at the Baja, 1977',
       'macario-giovanni-porta-bandiera.jpg':
-        "Macario Giovanni (Gianni 'd Carin) carrying the flag in the procession, probably July 1980",
+        "Macario Giovanni (Gianni 'd Carin) carrying the flag in the procession as Priore, July 1980",
       'baja-storica-rinfresco.jpg':
         "Refreshments during the feast; from left, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Gianpaolo",
       'baja-storica-corteo.jpg':
