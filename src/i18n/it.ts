@@ -264,9 +264,10 @@ export const it = {
     photosTitle: 'Fotografie',
     photosBody:
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
+    restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
     restorationTitle: "Restauro dell'Antica Bandiera",
     restorationCredit:
-      "ricamo artigianale; ha restaurato l'Antica Bandiera della Compagnia e ne ha condiviso le fotografie",
+      "ricamo artigianale; ha restaurato l'Antica Bandiera della Compagnia",
     restorationLink: 'Leggi la storia del restauro',
     siteTitle: 'Sito web',
     siteAuthor: 'Realizzazione:',

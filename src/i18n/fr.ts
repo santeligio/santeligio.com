@@ -264,9 +264,11 @@ export const fr: typeof it = {
     photosTitle: 'Photographies',
     photosBody:
       'Certaines des photographies publiées sur ce site sont dues à :',
+    restorationPhotos:
+      "photographies de la restauration de l'ancienne bannière",
     restorationTitle: "Restauration de l'ancienne bannière",
     restorationCredit:
-      "broderie artisanale ; a restauré l'ancienne bannière de la Compagnia et partagé les photographies du travail",
+      "broderie artisanale ; a restauré l'ancienne bannière de la Compagnia",
     restorationLink: "Lire l'histoire de la restauration (en italien)",
     siteTitle: 'Site web',
     siteAuthor: 'Réalisation :',

@@ -259,9 +259,10 @@ export const en: typeof it = {
     and: 'and',
     photosTitle: 'Photographs',
     photosBody: 'Some of the photographs on this site are thanks to:',
+    restorationPhotos: 'photographs of the restoration of the historic banner',
     restorationTitle: 'Restoration of the historic banner',
     restorationCredit:
-      'craft embroidery; restored the historic banner of the Compagnia and shared the photographs of the work',
+      'craft embroidery; restored the historic banner of the Compagnia',
     restorationLink: 'Read the story of the restoration (in Italian)',
     siteTitle: 'Website',
     siteAuthor: 'Created by',
