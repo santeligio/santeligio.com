@@ -51,7 +51,7 @@ export const fr: typeof it = {
     heroTitle: "Compagnia di Sant'Eligio",
     heroSubtitle: 'Une longue histoire que nous aimons rappeler',
     heroAlt:
-      "Photographie historique de la Compagnia di Sant'Eligio, vers 1900",
+      "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
     cta: "Découvrir l'histoire",
     quote:
       '« Nous voulons poursuivre une tradition qui se répète depuis deux cents ans. »',
@@ -199,7 +199,7 @@ export const fr: typeof it = {
     genericAlt: "Photographie des archives de la Compagnia di Sant'Eligio",
     captions: {
       'santeligio_1900.jpg':
-        'Photographie historique de la Compagnia, vers 1900',
+        "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',
