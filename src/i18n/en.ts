@@ -234,7 +234,7 @@ export const en: typeof it = {
       'baja-storica-corteo.jpg':
         "The feast-day procession through the streets of Vernante: from left, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
-        'A rider on a horse dressed in red, led on foot through the village',
+        "Bodino Giorgio on the mule in red trappings, led by hand through the village streets; on the left, Macario Antonio (Tonino 'd Carlin)",
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio riding a mule in its festive trappings, led on foot outside the Vernante town hall',
       'baja-storica-cavalli-3.jpg':

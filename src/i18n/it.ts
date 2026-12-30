@@ -253,7 +253,7 @@ export const it = {
       'baja-storica-corteo.jpg':
         "Il corteo della festa per le vie di Vernante: da sinistra, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
-        'Un cavaliere sul cavallo bardato di rosso, condotto a mano per le vie del paese',
+        "Bodino Giorgio sul mulo bardato di rosso, condotto a mano per le vie del paese; a sinistra, Macario Antonio (Tonino 'd Carlin)",
       'baja-storica-cavalli-2.jpg':
         'Bodino Giorgio in sella al mulo bardato a festa, condotto a mano davanti al Municipio di Vernante',
       'baja-storica-cavalli-3.jpg':
