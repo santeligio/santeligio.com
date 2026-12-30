@@ -238,16 +238,17 @@ export const it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria «Nazionale», fine anni Trenta",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio del Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
+        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio dal Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
       // From Adriana Pettavino's scans. Only the first print carries a date
-      // ("Abaya 1977"); the year
-      // of the handover, all one day, is the Compagnia's estimate. The others are undated.
+      // ("Abaya 1977"). The
+      // handover, all one day, and the group photo are dated by the Compagnia from
+      // the years in office of the Priore; the others are undated.
       '1977-baja-cavalieri.jpg':
         'Cavalieri in costume tra la folla alla Baja del 1977',
       'baja-storica-rinfresco.jpg':
         "Il rinfresco durante la festa: si riconoscono, da sinistra, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Gianpaolo",
       'baja-storica-corteo.jpg':
-        "Il corteo della festa per le vie di Vernante: da sinistra, Macario Antonio (Tonino), Bassignano Sebastiano (Nini del Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Aldo (Aldo 'd Nota)",
+        "Il corteo della festa per le vie di Vernante: da sinistra, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
         'Un cavaliere sul cavallo bardato di rosso, condotto a mano per le vie del paese',
       'baja-storica-cavalli-2.jpg':
@@ -277,7 +278,7 @@ export const it = {
       'consegne-storiche-11.jpg':
         "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, probabilmente 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet)',
+        'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':

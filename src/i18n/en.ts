@@ -224,13 +224,13 @@ export const en: typeof it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria “Nazionale”, late 1930s',
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo 'd Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio del Martinet); on the right, Macario Antonio (Tonino 'd Carlin)",
+        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo 'd Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio dal Martinet); on the right, Macario Antonio (Tonino 'd Carlin)",
       '1977-baja-cavalieri.jpg':
         'Riders in costume among the crowd at the Baja, 1977',
       'baja-storica-rinfresco.jpg':
         "Refreshments during the feast; from left, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Gianpaolo",
       'baja-storica-corteo.jpg':
-        "The feast-day procession through the streets of Vernante: from left, Macario Antonio (Tonino), Bassignano Sebastiano (Nini del Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Aldo (Aldo 'd Nota)",
+        "The feast-day procession through the streets of Vernante: from left, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) and Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
         'A rider on a horse dressed in red, led on foot through the village',
       'baja-storica-cavalli-2.jpg':
@@ -260,7 +260,7 @@ export const en: typeof it = {
       'consegne-storiche-11.jpg':
         "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, probably 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet)',
+        'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet), 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',

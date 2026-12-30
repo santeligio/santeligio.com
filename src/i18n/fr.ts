@@ -227,13 +227,13 @@ export const fr: typeof it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         "Macario Giovanni (Giuanin Gros) avec un cheval paré pour la fête, devant l'entrée de la trattoria « Nazionale », fin des années 1930",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio del Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
+        "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio dal Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
       '1977-baja-cavalieri.jpg':
         'Cavaliers en costume au milieu de la foule à la Baja de 1977',
       'baja-storica-rinfresco.jpg':
         "Le rafraîchissement pendant la fête : on reconnaît, de gauche à droite, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
       'baja-storica-corteo.jpg':
-        "Le cortège de la fête dans les rues de Vernante : de gauche à droite, Macario Antonio (Tonino), Bassignano Sebastiano (Nini del Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Aldo (Aldo 'd Nota)",
+        "Le cortège de la fête dans les rues de Vernante : de gauche à droite, Macario Antonio (Tonino), Bassignano Sebastiano (Nini dal Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
         'Un cavalier sur un cheval paré de rouge, conduit à la main dans les rues du village',
       'baja-storica-cavalli-2.jpg':
@@ -263,7 +263,7 @@ export const fr: typeof it = {
       'consegne-storiche-11.jpg':
         "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes, probablement en 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet)',
+        'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',
