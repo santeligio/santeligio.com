@@ -204,6 +204,8 @@ export const fr: typeof it = {
     captions: {
       'santeligio_1922.jpg':
         "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
+      '1947-07-13-bollettino-festa-vetreria.jpg':
+        "La fête de Sant'Eligio du 13 juillet 1947, la dernière dans l'ancienne chapelle, et la bénédiction de la verrerie, dans le bulletin paroissial de Vernante",
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',
@@ -270,6 +272,7 @@ export const fr: typeof it = {
     photosBody:
       'Certaines des photographies publiées sur ce site sont dues à :',
     restorationPhotos: 'photographies de la restauration du drapeau historique',
+    bulletinPhoto: 'dont la page du bulletin paroissial de 1947',
     restorationTitle: 'Restauration du drapeau historique',
     restorationCredit:
       'broderie artisanale ; a restauré le drapeau historique de la Compagnia',

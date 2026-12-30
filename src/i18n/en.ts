@@ -201,6 +201,8 @@ export const en: typeof it = {
     captions: {
       'santeligio_1922.jpg':
         "The Compagnia at the feast of Sant'Eligio, Vernante, 9 July 1922",
+      '1947-07-13-bollettino-festa-vetreria.jpg':
+        "The feast of Sant'Eligio on 13 July 1947, the last in the old chapel, and the blessing of the glassworks, in the Vernante parish bulletin",
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',
@@ -265,6 +267,7 @@ export const en: typeof it = {
     photosTitle: 'Photographs',
     photosBody: 'Some of the photographs on this site are thanks to:',
     restorationPhotos: 'photographs of the restoration of the historic flag',
+    bulletinPhoto: 'including the page from the 1947 parish bulletin',
     restorationTitle: 'Restoration of the historic flag',
     restorationCredit:
       'craft embroidery; restored the historic flag of the Compagnia',
