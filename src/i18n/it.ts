@@ -209,6 +209,20 @@ export const it = {
         "L'Antica Bandiera ripiegata nella scatola, novembre 2023",
       'wa-2024-06-10-133426-1.jpeg':
         "L'Antica Bandiera con l'effigie di Sant'Eligio prima del restauro",
+      '2024-06-10-bandiera-strappi.jpg':
+        "Gli strappi dell'Antica Bandiera prima del restauro, giugno 2024",
+      '2024-06-10-bandiera-volto-prima.jpg':
+        "Il volto di Sant'Eligio sull'Antica Bandiera prima del restauro, giugno 2024",
+      '2024-06-10-bandiera-spilli.jpg':
+        "Il restauro dell'Antica Bandiera: i lembi fermati con gli spilli, giugno 2024",
+      '2024-06-13-bandiera-volto-dopo.jpg':
+        "Il volto di Sant'Eligio sull'Antica Bandiera dopo il restauro, giugno 2024",
+      '2024-06-17-bandiera-scritta-dopo.jpg':
+        'La scritta «Ora pro nobis» dopo il restauro, giugno 2024',
+      '2024-06-18-bandiera-restaurata.jpg':
+        "L'Antica Bandiera restaurata da Ines Ferrari, giugno 2024",
+      '2024-07-04-bandiera-cornice.jpg':
+        "L'Antica Bandiera restaurata, nella sua cornice, luglio 2024",
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Foto di gruppo dei Soci della Compagnia, luglio 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -250,6 +264,10 @@ export const it = {
     photosTitle: 'Fotografie',
     photosBody:
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
+    restorationTitle: "Restauro dell'Antica Bandiera",
+    restorationCredit:
+      "ricamo artigianale; ha restaurato l'Antica Bandiera della Compagnia e ne ha condiviso le fotografie",
+    restorationLink: 'Leggi la storia del restauro',
     siteTitle: 'Sito web',
     siteAuthor: 'Realizzazione:',
     siteBuilt:

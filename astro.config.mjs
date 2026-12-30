@@ -15,6 +15,9 @@ export default defineConfig({
     locales: ['it', 'en', 'fr'],
     routing: { prefixDefaultLocale: false },
   },
+  // Photos inside Markdown posts get smaller versions for small screens. Every
+  // <Image> in a component sets its own widths and sizes, which take precedence.
+  image: { layout: 'constrained' },
   integrations: [
     sitemap({
       i18n: {
