@@ -78,8 +78,12 @@ export const it = {
     cappellaBody: [
       "La vecchia cappella di Sant'Eligio sorgeva sulla via verso Limone. Già la Convenzione del 1858 impegnava i Soci a contribuire al suo restauro e ampliamento.",
       "Il 13 luglio 1947 vi si celebrò la festa per l'ultima volta. Come racconta il Bollettino Parrocchiale di Vernante, la cappella veniva demolita in seguito ad accordi fra l'Autorità Ecclesiastica e l'Amministrazione della Vetreria, e sarebbe stata ricostruita «un po' più a monte con le stesse forme».",
-      "Contrariamente a quegli accordi, la cappella non è più stata ricostruita. A parziale compensazione, all'interno della cappella della Residenza Sacro Cuore di Vernante è presente una vetrata raffigurante Sant'Eligio, per la quale nel 1999 i Soci decisero di versare un obolo.",
+      "Contrariamente a quegli accordi, la cappella non è più stata ricostruita. A parziale compensazione, all'interno della cappella della Residenza Sacro Cuore di Vernante è presente una vetrata raffigurante Sant'Eligio. Nel registro della Compagnia, all'anno 1999, si legge:",
     ],
+    // From the 1999 page of the register. The […] stands for the list of
+    // single donations, left out because it names the members.
+    cappellaQuote:
+      'I Soci della Compagnia hanno deciso di versare un obolo per il pagamento della vetrata di San Eligio, situata nella cappella della casa di riposo “Sacro Cuore” di Vernante. Costo della vetrata £ 1.220.000. […] Le 300.000 mancanti sono state prelevate dal libretto in data 20-04-2000.',
     cappellaCta: 'Leggi la pagina del Bollettino Parrocchiale del 1947',
     prioriTitle: 'Elenco Priori',
     prioriIntro:

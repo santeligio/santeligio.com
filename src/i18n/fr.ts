@@ -81,8 +81,10 @@ export const fr: typeof it = {
     cappellaBody: [
       "L'ancienne chapelle de Sant'Eligio se trouvait sur la route de Limone. La Convention de 1858 engageait déjà les membres à contribuer à sa restauration et à son agrandissement.",
       "Le 13 juillet 1947, la fête y fut célébrée pour la dernière fois. Comme le raconte le bulletin paroissial de Vernante, la chapelle était démolie à la suite d'accords entre l'autorité ecclésiastique et l'administration de la verrerie, et devait être reconstruite « un peu plus en amont, dans les mêmes formes ».",
-      "Contrairement à ces accords, la chapelle n'a jamais été reconstruite. En compensation partielle, la chapelle de la Residenza Sacro Cuore de Vernante abrite un vitrail représentant Sant'Eligio, pour lequel les membres décidèrent en 1999 de verser une obole.",
+      "Contrairement à ces accords, la chapelle n'a jamais été reconstruite. En compensation partielle, la chapelle de la Residenza Sacro Cuore de Vernante abrite un vitrail représentant Sant'Eligio. On lit dans le registre de la Compagnia, à l'année 1999 :",
     ],
+    cappellaQuote:
+      "Les membres de la Compagnia ont décidé de verser une obole pour le paiement du vitrail de Sant'Eligio, situé dans la chapelle de la maison de retraite « Sacro Cuore » de Vernante. Coût du vitrail : 1 220 000 lires. […] Les 300 000 manquantes ont été prélevées sur le livret le 20-04-2000.",
     cappellaCta: 'Lire la page du bulletin paroissial de 1947 (en italien)',
     prioriTitle: 'Liste des Priori',
     prioriIntro:

@@ -79,8 +79,10 @@ export const en: typeof it = {
     cappellaBody: [
       "The old chapel of Sant'Eligio stood on the road towards Limone. The 1858 Convention already bound the members to contribute to its restoration and enlargement.",
       'On 13 July 1947 the feast was celebrated there for the last time. As the Vernante parish bulletin reports, the chapel was being demolished under an agreement between the Church authorities and the management of the glassworks, and was to be rebuilt “a little further up the valley, in the same form”.',
-      "Contrary to that agreement, the chapel was never rebuilt. In partial compensation, the chapel of the Residenza Sacro Cuore in Vernante has a stained-glass window depicting Sant'Eligio, towards which the members decided in 1999 to make a donation.",
+      "Contrary to that agreement, the chapel was never rebuilt. In partial compensation, the chapel of the Residenza Sacro Cuore in Vernante has a stained-glass window depicting Sant'Eligio. The register of the Compagnia records, for the year 1999:",
     ],
+    cappellaQuote:
+      "The members of the Compagnia have decided to make a donation towards the payment of the window of Sant'Eligio, in the chapel of the “Sacro Cuore” rest home in Vernante. Cost of the window: 1,220,000 lire. […] The missing 300,000 were withdrawn from the savings book on 20-04-2000.",
     cappellaCta: 'Read the page from the 1947 parish bulletin (in Italian)',
     prioriTitle: 'List of Priori',
     prioriIntro:

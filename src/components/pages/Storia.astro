@@ -50,6 +50,9 @@ const registers = await registerLinks(lang);
     <div id="cappella">
       <h2>{t.storia.cappellaTitle}</h2>
       {t.storia.cappellaBody.map((paragraph) => <p>{paragraph}</p>)}
+      <blockquote class="mb-4 border-l-4 border-gold-500 pl-4 italic">
+        {t.storia.cappellaQuote}
+      </blockquote>
       <p>
         <a href="/santeligio/1947-07-13-bollettino-festa-vetreria.jpg">
           {t.storia.cappellaCta}
