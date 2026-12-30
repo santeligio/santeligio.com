@@ -281,7 +281,7 @@ export const it = {
       'consegne-storiche-11.jpg':
         "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, luglio 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), 1988',
+        'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), luglio 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':

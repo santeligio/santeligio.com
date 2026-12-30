@@ -265,7 +265,7 @@ export const fr: typeof it = {
       'consegne-storiche-11.jpg':
         "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes, juillet 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), 1988',
+        'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), juillet 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',

@@ -262,7 +262,7 @@ export const en: typeof it = {
       'consegne-storiche-11.jpg':
         "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, July 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet), 1988',
+        'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet), July 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',
