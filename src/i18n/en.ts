@@ -35,6 +35,7 @@ export const en: typeof it = {
     footerContacts: 'Contact',
     rightsReserved: 'All rights reserved.',
     privacy: 'Privacy',
+    accessibility: 'Accessibility',
     credits: 'Credits',
   },
 
@@ -372,6 +373,33 @@ export const en: typeof it = {
     changesTitle: 'Changes to this notice',
     changesBody:
       'This page may be updated in future, for example if the services the site uses change. The date of the last update is shown at the top of the page.',
+  },
+
+  accessibilita: {
+    metaTitle: 'Accessibility',
+    metaDescription:
+      "Accessibility statement for the website of the Compagnia di Sant'Eligio of Vernante.",
+    heroTitle: 'Accessibility',
+    updated: 'Last updated: 30 December 2026.',
+    intro:
+      'We want everyone to be able to read this site, including people who use a keyboard instead of a mouse, enlarge the text or rely on a screen reader. This statement is voluntary.',
+    statusTitle: 'Current status',
+    statusBefore: 'We follow the',
+    standardName: 'WCAG 2.2 guidelines',
+    statusAfter:
+      ', level AA. The site is partially conformant: it meets most of the requirements, with the limits listed below.',
+    limitsTitle: 'Known limits',
+    limits: [
+      'We have not yet tested the site with a screen reader.',
+      'The page from the 1947 parish bulletin is published as an image, without a full transcription. The History page sums up what it says. The 1858 Convention, by contrast, is published in full as text.',
+      'The captions of the historic photos are short and do not describe every detail.',
+    ],
+    checksTitle: 'How we checked it',
+    checksBody:
+      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We did this ourselves; no outside body was involved.',
+    contactTitle: 'Tell us about a problem',
+    contactBody:
+      'If something does not work, or you need some content in another format, write to us and we will reply as soon as we can:',
   },
 
   news: {

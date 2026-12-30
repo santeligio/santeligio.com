@@ -32,6 +32,7 @@ export const it = {
     footerContacts: 'Contatti',
     rightsReserved: 'Tutti i diritti riservati.',
     privacy: 'Privacy',
+    accessibility: 'Accessibilità',
     credits: 'Crediti',
   },
 
@@ -395,6 +396,33 @@ export const it = {
     changesTitle: 'Modifiche a questa informativa',
     changesBody:
       'Questa pagina potrà essere aggiornata in futuro, ad esempio in caso di variazioni nei servizi utilizzati dal sito. La data di ultimo aggiornamento è indicata in cima alla pagina.',
+  },
+
+  accessibilita: {
+    metaTitle: 'Accessibilità',
+    metaDescription:
+      "Dichiarazione di accessibilità del sito della Compagnia di Sant'Eligio di Vernante.",
+    heroTitle: 'Accessibilità',
+    updated: 'Ultimo aggiornamento: 30 dicembre 2026.',
+    intro:
+      'Vogliamo che tutti possano leggere questo sito, anche chi usa la tastiera al posto del mouse, ingrandisce il testo o si serve di un lettore di schermo. Questa dichiarazione è volontaria.',
+    statusTitle: 'Stato attuale',
+    statusBefore: 'Il nostro riferimento sono le',
+    standardName: 'linee guida WCAG 2.2',
+    statusAfter:
+      ', livello AA. Il sito è parzialmente conforme: ne rispetta la maggior parte dei requisiti, con i limiti indicati qui sotto.',
+    limitsTitle: 'Limiti conosciuti',
+    limits: [
+      'Non abbiamo ancora provato il sito con un lettore di schermo.',
+      'La pagina del Bollettino Parrocchiale del 1947 è pubblicata come immagine, senza trascrizione completa. La pagina Storia ne riassume il contenuto. Della Convenzione del 1858 pubblichiamo invece il testo integrale.',
+      'Le didascalie delle foto storiche sono brevi e non descrivono ogni dettaglio.',
+    ],
+    checksTitle: 'Come lo abbiamo verificato',
+    checksBody:
+      'Nel dicembre 2026 abbiamo controllato tutte le pagine con uno strumento automatico (axe) e con prove nel browser Chromium: uso da tastiera, schermi stretti, testo ingrandito, spaziatura del testo e contrasto dei colori. È una verifica fatta da noi, non da un ente esterno.',
+    contactTitle: 'Segnalaci un problema',
+    contactBody:
+      'Se qualcosa non funziona, o se ti serve un contenuto in un altro formato, scrivici: risponderemo il prima possibile. Indirizzo:',
   },
 
   news: {
