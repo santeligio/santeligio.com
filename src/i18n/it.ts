@@ -226,7 +226,7 @@ export const it = {
       // Priore. The register has him in office only in 1959, but lists no
       // payment to a band that year, and the photo shows one.
       'macario-elio-priore-a-cavallo.jpg':
-        "Il Priore Macario Elio a cavallo con la bandiera alla festa di Sant'Eligio e, dietro, Bassignano Sebastiano (Nini), probabilmente 1959",
+        "Il Priore Macario Elio a cavallo con la bandiera alla festa di Sant'Eligio; alla sua destra Levrone Ido (Ido d'la Mulinera), dietro Bassignano Sebastiano (Nini), probabilmente 1959",
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':
@@ -291,7 +291,8 @@ export const it = {
     photosBody:
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
     restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
-    bulletinPhoto: 'tra cui la pagina del bollettino parrocchiale del 1947',
+    bulletinPhoto:
+      'tra cui la pagina del bollettino parrocchiale del 1947 e la foto del Priore Macario Elio a cavallo',
     restorationTitle: "Restauro dell'Antica Bandiera",
     restorationCredit:
       "ricamo artigianale; ha restaurato l'Antica Bandiera della Compagnia",
