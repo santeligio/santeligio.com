@@ -217,6 +217,10 @@ export const fr: typeof it = {
         "La fête de Sant'Eligio du 13 juillet 1947, la dernière dans l'ancienne chapelle, et la bénédiction de la verrerie, dans le bulletin paroissial de Vernante",
       'macario-elio-priore-a-cavallo.jpg':
         "Le Priore Macario Elio à cheval avec le drapeau à la fête de Sant'Eligio ; à sa droite Levrone Ido (Ido d'la Mulinera), derrière eux Bassignano Sebastiano (Nini), probablement en 1959",
+      'macario-giovanni-trattoria-anni-30.jpg':
+        "Macario Giovanni (Giuanin Gros) avec un cheval paré pour la fête, devant l'entrée de la trattoria, fin des années 1930",
+      '1949-macario-aldo-priore-a-cavallo.jpg':
+        "Le Priore Macario Aldo (Aldo d'Nota) à cheval avec le drapeau, précédé de la fanfare, à la fête de Sant'Eligio de 1949",
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',
@@ -284,7 +288,7 @@ export const fr: typeof it = {
       'Certaines des photographies publiées sur ce site sont dues à :',
     restorationPhotos: 'photographies de la restauration du drapeau historique',
     bulletinPhoto:
-      'dont la page du bulletin paroissial de 1947 et la photo du Priore Macario Elio à cheval',
+      'dont la page du bulletin paroissial de 1947 et les photos historiques de Macario Giovanni, Macario Aldo et Macario Elio',
     restorationTitle: 'Restauration du drapeau historique',
     restorationCredit:
       'broderie artisanale ; a restauré le drapeau historique de la Compagnia',

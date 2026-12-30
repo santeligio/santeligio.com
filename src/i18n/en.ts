@@ -214,6 +214,10 @@ export const en: typeof it = {
         "The feast of Sant'Eligio on 13 July 1947, the last in the old chapel, and the blessing of the glassworks, in the Vernante parish bulletin",
       'macario-elio-priore-a-cavallo.jpg':
         "The Priore Macario Elio on horseback with the flag at the feast of Sant'Eligio; on his right Levrone Ido (Ido d'la Mulinera), behind them Bassignano Sebastiano (Nini), probably 1959",
+      'macario-giovanni-trattoria-anni-30.jpg':
+        'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria, late 1930s',
+      '1949-macario-aldo-priore-a-cavallo.jpg':
+        "The Priore Macario Aldo (Aldo d'Nota) on horseback with the flag, behind the band, at the feast of Sant'Eligio in 1949",
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',
@@ -279,7 +283,7 @@ export const en: typeof it = {
     photosBody: 'Some of the photographs on this site are thanks to:',
     restorationPhotos: 'photographs of the restoration of the historic flag',
     bulletinPhoto:
-      'including the page from the 1947 parish bulletin and the photo of the Priore Macario Elio on horseback',
+      'including the page from the 1947 parish bulletin and the historic photos of Macario Giovanni, Macario Aldo and Macario Elio',
     restorationTitle: 'Restoration of the historic flag',
     restorationCredit:
       'craft embroidery; restored the historic flag of the Compagnia',

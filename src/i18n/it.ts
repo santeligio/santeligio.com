@@ -227,6 +227,10 @@ export const it = {
       // payment to a band that year, and the photo shows one.
       'macario-elio-priore-a-cavallo.jpg':
         "Il Priore Macario Elio a cavallo con la bandiera alla festa di Sant'Eligio; alla sua destra Levrone Ido (Ido d'la Mulinera), dietro Bassignano Sebastiano (Nini), probabilmente 1959",
+      'macario-giovanni-trattoria-anni-30.jpg':
+        "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria, fine anni Trenta",
+      '1949-macario-aldo-priore-a-cavallo.jpg':
+        "Il Priore Macario Aldo (Aldo d'Nota) a cavallo con la bandiera, preceduto dalla banda, alla festa di Sant'Eligio del 1949",
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':
@@ -292,7 +296,7 @@ export const it = {
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
     restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
     bulletinPhoto:
-      'tra cui la pagina del bollettino parrocchiale del 1947 e la foto del Priore Macario Elio a cavallo',
+      'tra cui la pagina del bollettino parrocchiale del 1947 e le foto storiche di Macario Giovanni, Macario Aldo e Macario Elio',
     restorationTitle: "Restauro dell'Antica Bandiera",
     restorationCredit:
       "ricamo artigianale; ha restaurato l'Antica Bandiera della Compagnia",
