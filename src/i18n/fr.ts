@@ -37,6 +37,7 @@ export const fr: typeof it = {
     footerContacts: 'Contact',
     rightsReserved: 'Tous droits réservés.',
     privacy: 'Confidentialité',
+    accessibility: 'Accessibilité',
     credits: 'Crédits',
   },
 
@@ -378,6 +379,33 @@ export const fr: typeof it = {
     changesTitle: 'Modifications de cette notice',
     changesBody:
       "Cette page pourra être mise à jour à l'avenir, par exemple en cas de changement dans les services utilisés par le site. La date de dernière mise à jour est indiquée en haut de la page.",
+  },
+
+  accessibilita: {
+    metaTitle: 'Accessibilité',
+    metaDescription:
+      "Déclaration d'accessibilité du site de la Compagnia di Sant'Eligio de Vernante.",
+    heroTitle: 'Accessibilité',
+    updated: 'Dernière mise à jour : 30 décembre 2026.',
+    intro:
+      "Nous voulons que tout le monde puisse lire ce site, y compris les personnes qui utilisent le clavier plutôt que la souris, agrandissent le texte ou se servent d'un lecteur d'écran. Cette déclaration est volontaire.",
+    statusTitle: 'État actuel',
+    statusBefore: 'Notre référence est le',
+    standardName: 'standard WCAG 2.2',
+    statusAfter:
+      ', niveau AA. Le site est partiellement conforme : il respecte la plupart des exigences, avec les limites indiquées ci-dessous.',
+    limitsTitle: 'Limites connues',
+    limits: [
+      "Nous n'avons pas encore testé le site avec un lecteur d'écran.",
+      "La page du bulletin paroissial de 1947 est publiée sous forme d'image, sans transcription complète. La page Histoire en résume le contenu. La Convention de 1858, en revanche, est publiée intégralement sous forme de texte.",
+      'Les légendes des photos historiques sont courtes et ne décrivent pas chaque détail.',
+    ],
+    checksTitle: "Comment nous l'avons vérifié",
+    checksBody:
+      'En décembre 2026, nous avons contrôlé toutes les pages avec un outil automatique (axe) et par des essais dans le navigateur Chromium : utilisation au clavier, écrans étroits, texte agrandi, espacement du texte et contraste des couleurs. Nous avons fait cette vérification nous-mêmes, sans organisme extérieur.',
+    contactTitle: 'Signaler un problème',
+    contactBody:
+      "Si quelque chose ne fonctionne pas, ou si vous avez besoin d'un contenu dans un autre format, écrivez-nous : nous répondrons dans les meilleurs délais. Adresse :",
   },
 
   news: {

@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hero from '../Hero.astro';
+import { SITE } from '../../consts';
+import { localeFromUrl, useTranslations } from '../../i18n';
+
+// This is a public commitment: when the site or the checks behind it change,
+// update the text and its date in every language.
+const lang = localeFromUrl(Astro.url);
+const t = useTranslations(lang).accessibilita;
+---
+
+<Base title={t.metaTitle} description={t.metaDescription}>
+  <Hero
+    compact
+    image="/santeligio/santeligio_2023.jpg"
+    imageAlt=""
+    title={t.heroTitle}
+  />
+
+  <article class="prose-eligio mx-auto max-w-3xl px-4 py-12">
+    <p>{t.updated}</p>
+    <p>{t.intro}</p>
+
+    <h2>{t.statusTitle}</h2>
+    <p>
+      {t.statusBefore}
+      <a href="https://www.w3.org/TR/WCAG22/" hreflang="en">{t.standardName}</a
+      >{t.statusAfter}
+    </p>
+
+    <h2>{t.limitsTitle}</h2>
+    <ul>
+      {t.limits.map((limit) => <li>{limit}</li>)}
+    </ul>
+
+    <h2>{t.checksTitle}</h2>
+    <p>{t.checksBody}</p>
+
+    <h2>{t.contactTitle}</h2>
+    <p>
+      {t.contactBody}
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+  </article>
+</Base>
