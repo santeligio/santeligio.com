@@ -270,7 +270,7 @@ export const fr: typeof it = {
         'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), juillet 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'macario-livio-priore-con-mitto.jpg':
-        'Macario Livio, Priore, porte le drapeau et Macario Maurizio (Mitto) la hallebarde, probablement en juillet 1989',
+        'Macario Livio, Priore, porte le drapeau et Macario Maurizio (Mitto) la hallebarde, juillet 1989',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, juillet 2023',
       '20231125-142120.jpg':
