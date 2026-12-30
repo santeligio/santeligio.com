@@ -283,7 +283,8 @@ export const it = {
       'foto-gruppo-storica-cavalli.jpg':
         'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), luglio 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
-      'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
+      'santeligio_2023.jpg':
+        'Foto di gruppo dei Soci della Compagnia, luglio 2023',
       '20231125-142120.jpg':
         "La scatola di vini in cui era conservata l'Antica Bandiera, novembre 2023",
       '20231125-142205.jpg':

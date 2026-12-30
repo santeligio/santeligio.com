@@ -268,7 +268,7 @@ export const fr: typeof it = {
         'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), juillet 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
-        'Photo de groupe des membres de la Compagnia, 2023',
+        'Photo de groupe des membres de la Compagnia, juillet 2023',
       '20231125-142120.jpg':
         'Le carton de vin dans lequel le drapeau historique était conservé, novembre 2023',
       '20231125-142205.jpg':
