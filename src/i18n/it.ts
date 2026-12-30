@@ -236,7 +236,7 @@ export const it = {
       '1977-baja-cavalieri.jpg':
         'Cavalieri in costume tra la folla alla Baja del 1977',
       'baja-storica-rinfresco.jpg':
-        'Il rinfresco durante la festa, con le alabarde appoggiate alla ringhiera',
+        "Il rinfresco durante la festa: si riconoscono Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Gianpaolo",
       'baja-storica-corteo.jpg':
         'Il corteo della festa per le vie di Vernante, con la coccarda rossa sulla giacca',
       'baja-storica-cavalli-1.jpg':

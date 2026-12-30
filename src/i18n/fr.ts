@@ -224,7 +224,7 @@ export const fr: typeof it = {
       '1977-baja-cavalieri.jpg':
         'Cavaliers en costume au milieu de la foule à la Baja de 1977',
       'baja-storica-rinfresco.jpg':
-        'Le rafraîchissement pendant la fête, avec les hallebardes appuyées contre la rambarde',
+        "Le rafraîchissement pendant la fête : on reconnaît Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
       'baja-storica-corteo.jpg':
         'Le cortège de la fête dans les rues de Vernante, avec la cocarde rouge sur la veste',
       'baja-storica-cavalli-1.jpg':
