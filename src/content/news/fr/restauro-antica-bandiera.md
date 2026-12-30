@@ -1,7 +1,7 @@
 ---
 title: "La restauration de l'ancien drapeau"
 description: "Retrouvé dans un vieux carton de vin, le premier drapeau de la Compagnia se laisse à nouveau admirer grâce au travail d'Ines Ferrari."
-date: 2024-10-01
+date: 2024-07-01
 category: histoire
 cover: /santeligio/2024-06-18-bandiera-restaurata.jpg
 coverAlt: "L'ancien drapeau de la Compagnia après sa restauration, monté sur un panneau bleu"

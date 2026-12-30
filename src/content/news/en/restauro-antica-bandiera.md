@@ -1,7 +1,7 @@
 ---
 title: 'The restoration of the historic flag'
 description: "Found in an old wine box, the Compagnia's first flag can be seen again thanks to the work of Ines Ferrari."
-date: 2024-10-01
+date: 2024-07-01
 category: history
 cover: /santeligio/2024-06-18-bandiera-restaurata.jpg
 coverAlt: 'The historic flag of the Compagnia after its restoration, mounted on a blue panel'
