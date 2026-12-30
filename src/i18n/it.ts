@@ -247,7 +247,7 @@ export const it = {
       // Priore, in 1982 and Pettavino Sebastiano in 1983. The Compagnia dated the
       // group photo to 1988; the others are undated.
       '1977-baja-cavalieri.jpg':
-        'Cavalieri in costume tra la folla alla Baja del 1977',
+        'Cavalieri in costume tra la folla alla Baja del 1977: in sella, in primo piano, Macario Gianpaolo e, a destra, Bodino Giorgio',
       // Dated by the Compagnia from the year he was Priore.
       'macario-giovanni-porta-bandiera.jpg':
         "Macario Giovanni (Gianni 'd Carin) porta la bandiera in processione come Priore, luglio 1980",
