@@ -248,6 +248,9 @@ export const it = {
       // group photo to 1988; the others are undated.
       '1977-baja-cavalieri.jpg':
         'Cavalieri in costume tra la folla alla Baja del 1977',
+      // The Compagnia's estimate; the 1980 Priore is listed as the Carin heirs.
+      'macario-giovanni-porta-bandiera.jpg':
+        "Macario Giovanni (Gianni 'd Carin) porta la bandiera in processione, probabilmente luglio 1980",
       'baja-storica-rinfresco.jpg':
         "Il rinfresco durante la festa: si riconoscono, da sinistra, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Gianpaolo",
       'baja-storica-corteo.jpg':

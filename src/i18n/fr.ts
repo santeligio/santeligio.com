@@ -232,6 +232,8 @@ export const fr: typeof it = {
         "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio dal Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
       '1977-baja-cavalieri.jpg':
         'Cavaliers en costume au milieu de la foule à la Baja de 1977',
+      'macario-giovanni-porta-bandiera.jpg':
+        "Macario Giovanni (Gianni 'd Carin) porte le drapeau en procession, probablement en juillet 1980",
       'baja-storica-rinfresco.jpg':
         "Le rafraîchissement pendant la fête : on reconnaît, de gauche à droite, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
       'baja-storica-corteo.jpg':
