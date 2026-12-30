@@ -50,8 +50,7 @@ export const fr: typeof it = {
   home: {
     heroTitle: "Compagnia di Sant'Eligio",
     heroSubtitle: 'Une longue histoire que nous aimons rappeler',
-    heroAlt:
-      "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
+    heroAlt: "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
     cta: "Découvrir l'histoire",
     quote:
       '« Nous voulons poursuivre une tradition qui se répète depuis deux cents ans. »',
