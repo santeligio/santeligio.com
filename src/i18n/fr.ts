@@ -269,7 +269,7 @@ export const fr: typeof it = {
     restorationTitle: "Restauration de l'ancienne bannière",
     restorationCredit:
       "broderie artisanale ; a restauré l'ancienne bannière de la Compagnia",
-    restorationLink: "Lire l'histoire de la restauration (en italien)",
+    restorationLink: "Lire l'histoire de la restauration",
     siteTitle: 'Site web',
     siteAuthor: 'Réalisation :',
     siteBuilt:
@@ -316,7 +316,7 @@ export const fr: typeof it = {
     heroAlt: 'Photo de groupe des membres de la Compagnia, 2023',
     empty: "Aucune actualité n'a été publiée pour le moment.",
     italianOnly:
-      'Les articles ci-dessous sont publiés uniquement en italien. La plupart sont des instantanés du registre de la Compagnia, composés presque entièrement de noms de membres.',
+      'Les registres ci-dessous sont publiés uniquement en italien : ils se composent presque entièrement de noms de membres.',
     backToNews: '← Toutes les actualités',
   },
 

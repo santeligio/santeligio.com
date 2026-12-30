@@ -5,12 +5,11 @@ import Footer from '../components/Footer.astro';
 import TranslationHint from '../components/TranslationHint.astro';
 import { SITE } from '../consts';
 import {
-  LOCALES,
   DEFAULT_LOCALE,
   dictionaries,
-  isTranslated,
   localeFromUrl,
   localePath,
+  pageLocales,
   useTranslations,
 } from '../i18n';
 
@@ -40,10 +39,11 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const imageUrl = new URL(image, SITE.url).href;
 
 // hreflang alternates for every language this page exists in, plus x-default
-// pointing at the Italian original. Untranslated pages get none: advertising
+// pointing at the Italian original. Italian-only pages get none: advertising
 // URLs that do not exist sends search engines to 404s.
-const translated = isTranslated(Astro.url.pathname);
-const alternates = LOCALES.map((code) => ({
+const locales = pageLocales(Astro.url.pathname);
+const translated = locales.length > 1;
+const alternates = locales.map((code) => ({
   code,
   href: new URL(localePath(Astro.url.pathname, code), SITE.url).href,
 }));

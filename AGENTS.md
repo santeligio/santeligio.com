@@ -25,9 +25,10 @@ There is no test suite and no local lint script in `package.json`. Linting runs 
 
 ## Architecture
 
-- **Routing**: file-based, under `src/pages/`. `src/pages/news/[...slug].astro` is the one dynamic route — it
-  calls `getStaticPaths()` over the `news` content collection (filtering out `draft: true` entries) and renders
-  each post via `getCollection`/`render` from `astro:content`.
+- **Routing**: file-based, under `src/pages/`. Italian lives at the root, English and French under `/en/` and `/fr/`
+  (`src/pages/[lang]/`). News posts have dynamic routes: `src/pages/news/[...slug].astro` for the Italian originals and
+  `src/pages/[lang]/news/[slug].astro` for the translated ones. Both read the `news` collection through `src/news.ts`,
+  which leaves out `draft: true` entries, and render `src/components/pages/NewsPost.astro`.
 - **Content collections**: defined in `src/content.config.ts`. The `news` collection loads Markdown from
   `src/content/news/*.md` (frontmatter: `title`, `description?`, `date`, `cover?`, `coverAlt?`,
   `category` default `"storia"`, `draft` default `false`). This collection is the site's "news"/"novità" section
@@ -54,6 +55,8 @@ There is no test suite and no local lint script in `package.json`. Linting runs 
 ## Content editing notes
 
 - New news posts: add a `.md` file under `src/content/news/` with `title`, `date`, and `category` frontmatter.
+- To translate a post, add a file with the same name under `src/content/news/en/` or `src/content/news/fr/`. The language
+  switcher, the `hreflang` tags and the News index pick it up; posts without a translation are listed in Italian.
 - **Privacy rule** (from readme): historical/archival material is publishable; living members are named only
   with their consent. Keep this in mind when adding or editing content that names people.
 - Static assets (images, `_redirects`, `_headers`) live under `public/`.

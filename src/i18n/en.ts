@@ -263,7 +263,7 @@ export const en: typeof it = {
     restorationTitle: 'Restoration of the historic banner',
     restorationCredit:
       'craft embroidery; restored the historic banner of the Compagnia',
-    restorationLink: 'Read the story of the restoration (in Italian)',
+    restorationLink: 'Read the story of the restoration',
     siteTitle: 'Website',
     siteAuthor: 'Created by',
     siteBuilt:
@@ -308,7 +308,7 @@ export const en: typeof it = {
     heroAlt: 'Group photograph of the members of the Compagnia, 2023',
     empty: 'No news has been published yet.',
     italianOnly:
-      "The entries below are published in Italian only. Most are snapshots of the Compagnia's register, consisting almost entirely of members' names.",
+      "The registers below are published in Italian only: they consist almost entirely of members' names.",
     backToNews: '← All news',
   },
 
