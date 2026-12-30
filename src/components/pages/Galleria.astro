@@ -69,6 +69,8 @@ const images = ordered.map((file) => ({
   src: byName.get(file)!,
   original: `/santeligio/${file}`,
   alt: t.galleria.captions[file] ?? t.galleria.genericAlt,
+  // Longer notes, such as who is who, shown only in the enlarged view.
+  detail: t.galleria.details[file],
 }));
 
 // The enlarged view is a 1600px WebP rather than the raw original: plenty for
@@ -106,6 +108,7 @@ const gallery = await Promise.all(
             data-lightbox
             data-index={i}
             data-alt={img.alt}
+            data-detail={img.detail}
             data-original={img.original}
             class="group block rounded-lg"
           >
@@ -182,6 +185,12 @@ const gallery = await Promise.all(
           {t.galleria.openOriginal}
         </a>
       </p>
+      <p
+        id="lightbox-detail"
+        hidden
+        class="max-h-[30dvh] shrink-0 overflow-y-auto whitespace-pre-line px-4 pb-3 text-sm text-parchment-100"
+      >
+      </p>
     </div>
   </dialog>
 
@@ -194,6 +203,7 @@ const gallery = await Promise.all(
       var img = document.getElementById('lightbox-img');
       var original = document.getElementById('lightbox-original');
       var caption = document.getElementById('lightbox-caption');
+      var detail = document.getElementById('lightbox-detail');
       var counter = document.getElementById('lightbox-counter');
       var close = document.getElementById('lightbox-close');
       var prev = document.getElementById('lightbox-prev');
@@ -219,6 +229,9 @@ const gallery = await Promise.all(
         img.src = link.getAttribute('href');
         img.alt = link.getAttribute('data-alt') || '';
         caption.textContent = img.alt;
+        detail.textContent = link.getAttribute('data-detail') || '';
+        detail.hidden = !detail.textContent;
+        detail.scrollTop = 0;
         original.href = link.getAttribute('data-original');
         counter.textContent = counterTemplate
           .replace('{n}', current + 1)

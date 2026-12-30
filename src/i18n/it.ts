@@ -211,6 +211,14 @@ export const it = {
     genericAlt: "Fotografia dell'archivio della Compagnia di Sant'Eligio",
     // Keyed by file name under public/santeligio/. A photo without an entry
     // falls back to genericAlt rather than being dropped.
+    // Shown with the caption in the enlarged view only.
+    details: {
+      'foto-gruppo-storica-cavalli.jpg': [
+        "In sella ai muli, da sinistra: Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (non indicato), (non indicato), Macario Gianmarco (Gimmi 'd Tonino).",
+        "In piedi, da sinistra: (non indicato), Macario Aldo (Aldo 'd Nota), (non indicato), (non indicato), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), (non indicato), Macario Livio, (non indicato), Macario Antonio (Tonino 'd Carlin), (non indicato).",
+        'Accovacciati con le alabarde, da sinistra: Macario Maurizio (Mitto), Macario Christian.',
+      ].join('\n'),
+    } as Record<string, string>,
     captions: {
       // Dated by the inscription on another print of the same photograph:
       // "Festa di S. Eligio - Ricordo - Vernante 9 luglio 1922"
@@ -269,7 +277,7 @@ export const it = {
       'consegne-storiche-11.jpg':
         "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, probabilmente 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Foto di gruppo della Compagnia con i cavalli bardati, le alabarde e la bandiera',
+        'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet)',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':

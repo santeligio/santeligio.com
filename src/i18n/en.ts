@@ -207,6 +207,13 @@ export const en: typeof it = {
     openOriginal: 'Open the original image',
     counter: '{n} of {total}',
     genericAlt: "Photograph from the archive of the Compagnia di Sant'Eligio",
+    details: {
+      'foto-gruppo-storica-cavalli.jpg': [
+        "Riding the mules, from left: Macario Gianpaolo, Macario Franco, Pettavino Piero (Pieretto), Macario Giovanni (Gianni 'd Carin), (not named), (not named), Macario Gianmarco (Gimmi 'd Tonino).",
+        "Standing, from left: (not named), Macario Aldo (Aldo 'd Nota), (not named), (not named), Pettavino Sebastiano (Bastianin dal Tripoli), Bassignano Sebastiano (Nini dal Torrente), (not named), Macario Livio, (not named), Macario Antonio (Tonino 'd Carlin), (not named).",
+        'Crouching with the halberds, from left: Macario Maurizio (Mitto), Macario Christian.',
+      ].join('\n'),
+    } as Record<string, string>,
     captions: {
       'santeligio_1922.jpg':
         "The Compagnia at the feast of Sant'Eligio, Vernante, 9 July 1922",
@@ -253,7 +260,7 @@ export const en: typeof it = {
       'consegne-storiche-11.jpg':
         "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, probably 1983",
       'foto-gruppo-storica-cavalli.jpg':
-        'Group photo of the Compagnia with the horses in their trappings, the halberds and the flag',
+        'Group photo of the Compagnia outside the house of the Priore Macario Franco (Franco dal Martinet)',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',
