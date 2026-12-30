@@ -38,6 +38,7 @@ export const fr: typeof it = {
     rightsReserved: 'Tous droits réservés.',
     privacy: 'Confidentialité',
     accessibility: 'Accessibilité',
+    siteMap: 'Plan du site',
     credits: 'Crédits',
   },
 
@@ -446,18 +447,25 @@ export const fr: typeof it = {
     statusBefore: 'Notre référence est le',
     standardName: 'standard WCAG 2.2',
     statusAfter:
-      ', niveau AA. Le site est partiellement conforme : il respecte la plupart des exigences, avec les limites indiquées ci-dessous.',
+      ", niveau AA. D'après notre vérification, le site respecte toutes les exigences qui s'appliquent à lui.",
     limitsTitle: 'Limites connues',
     limits: [
-      "Nous n'avons pas encore vérifié une à une toutes les exigences du standard.",
+      "Nous n'avons essayé qu'un seul lecteur d'écran, NVDA. Nous n'avons pas encore essayé VoiceOver, TalkBack et JAWS.",
       'Les légendes des photos historiques sont courtes et ne décrivent pas chaque détail.',
     ],
     checksTitle: "Comment nous l'avons vérifié",
     checksBody:
-      "En décembre 2026, nous avons contrôlé toutes les pages avec un outil automatique (axe) et par des essais dans le navigateur Chromium : utilisation au clavier, écrans étroits, texte agrandi, espacement du texte et contraste des couleurs. Nous avons aussi essayé le site avec le lecteur d'écran NVDA 2026.3.3 sous Windows 11, sans rencontrer de problème à ce jour. Nous avons fait cette vérification nous-mêmes, sans organisme extérieur.",
+      "En décembre 2026, nous avons vérifié une à une les exigences de niveau A et AA. Nous avons contrôlé toutes les pages avec un outil automatique (axe) et par des essais dans le navigateur Chromium : utilisation au clavier, écrans étroits, texte agrandi, espacement du texte et contraste des couleurs. Nous avons aussi essayé le site avec le lecteur d'écran NVDA 2026.3.3 sous Windows 11, sans rencontrer de problème à ce jour. Nous avons fait cette vérification nous-mêmes, sans organisme extérieur.",
     contactTitle: 'Signaler un problème',
     contactBody:
       "Si quelque chose ne fonctionne pas, ou si vous avez besoin d'un contenu dans un autre format, écrivez-nous : nous répondrons dans les meilleurs délais. Adresse :",
+  },
+
+  mappa: {
+    metaTitle: 'Plan du site',
+    metaDescription:
+      "La liste de toutes les pages du site de la Compagnia di Sant'Eligio de Vernante.",
+    intro: 'Toutes les pages du site, en une seule liste.',
   },
 
   news: {

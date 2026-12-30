@@ -1,0 +1,103 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hero from '../Hero.astro';
+import {
+  dictionaries,
+  localeFromUrl,
+  localePath,
+  useTranslations,
+} from '../../i18n';
+import { postLocale, postSlug, postsFor } from '../../news';
+
+// A second way to reach every page (WCAG 2.4.5), so it has to list them all.
+const lang = localeFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+interface Entry {
+  href: string;
+  label: string;
+  /** Set when the page is not in the language of the map. */
+  lang?: string;
+  children?: Entry[];
+}
+
+const posts: Entry[] = (await postsFor(lang)).map((post) => ({
+  href: localePath(`/news/${postSlug(post)}`, postLocale(post)),
+  label: post.data.title,
+  lang:
+    postLocale(post) === lang
+      ? undefined
+      : dictionaries[postLocale(post)].htmlLang,
+}));
+
+const page = (path: string, label: string, children?: Entry[]): Entry => ({
+  href: localePath(path, lang),
+  label,
+  children,
+});
+
+const entries: Entry[] = [
+  page('/', t.nav.home),
+  page('/storia', t.nav.storia, [
+    page('/convenzione', t.convenzione.metaTitle),
+    page('/bollettino-1947', t.bollettino1947.metaTitle),
+  ]),
+  page('/baja', t.nav.baja),
+  page('/news', t.nav.news, posts),
+  page('/galleria', t.nav.galleria),
+  page('/contatti', t.nav.contatti),
+  page('/crediti', t.ui.credits),
+  page('/privacy', t.ui.privacy),
+  page('/accessibilita', t.ui.accessibility),
+];
+
+// Fail the build rather than publish a map that misses a page.
+const listed = new Set(
+  entries.flatMap((e) => [e, ...(e.children ?? [])]).map((e) => e.href),
+);
+for (const file of Object.keys(import.meta.glob('../../pages/*.astro'))) {
+  const name = file.split('/').pop()!.replace('.astro', '');
+  if (name === '404' || name === 'mappa-del-sito') continue;
+  const href = localePath(name === 'index' ? '/' : `/${name}`, lang);
+  if (!listed.has(href)) {
+    throw new Error(`Add ${href} to the site map (MappaDelSito.astro)`);
+  }
+}
+---
+
+<Base title={t.mappa.metaTitle} description={t.mappa.metaDescription}>
+  <Hero
+    compact
+    image="/santeligio/santeligio_1922.jpg"
+    imageAlt=""
+    title={t.mappa.metaTitle}
+  />
+
+  <article class="prose-eligio mx-auto max-w-3xl px-4 py-12">
+    <p>{t.mappa.intro}</p>
+    <ul>
+      {
+        entries.map((entry) => (
+          <li>
+            <a href={entry.href}>{entry.label}</a>
+            {entry.children && (
+              <ul>
+                {entry.children.map((child) => (
+                  <li>
+                    <a
+                      href={child.href}
+                      lang={child.lang}
+                      hreflang={child.lang}
+                    >
+                      {child.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </article>
+</Base>

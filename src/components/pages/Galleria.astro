@@ -249,9 +249,10 @@ const gallery = await Promise.all(
         );
         img.src = link.getAttribute('href');
         img.alt = link.getAttribute('data-alt') || '';
-        caption.textContent = img.alt;
+        // Copy the thumbnail's caption with its markup: it says which words are Latin.
+        caption.innerHTML = link.querySelector('span').innerHTML;
         // Read out with the counter when paging: the photo changes silently.
-        status.textContent = img.alt;
+        status.innerHTML = caption.innerHTML;
         detail.textContent = link.getAttribute('data-detail') || '';
         detail.hidden = !detail.textContent;
         detail.scrollTop = 0;
