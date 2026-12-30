@@ -203,25 +203,25 @@ export const fr: typeof it = {
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',
       '20231125-142120.jpg':
-        "Le carton de vin dans lequel l'ancien drapeau était conservé, novembre 2023",
+        'Le carton de vin dans lequel le drapeau historique était conservé, novembre 2023',
       '20231125-142205.jpg':
-        "L'ancien drapeau plié dans son carton, novembre 2023",
+        'Le drapeau historique plié dans son carton, novembre 2023',
       'wa-2024-06-10-133426-1.jpeg':
-        "L'ancien drapeau à l'effigie de Sant'Eligio, avant sa restauration",
+        "Le drapeau historique à l'effigie de Sant'Eligio, avant sa restauration",
       '2024-06-10-bandiera-strappi.jpg':
-        "Les déchirures de l'ancien drapeau avant sa restauration, juin 2024",
+        'Les déchirures du drapeau historique avant sa restauration, juin 2024',
       '2024-06-10-bandiera-volto-prima.jpg':
-        "Le visage de Sant'Eligio sur l'ancien drapeau avant sa restauration, juin 2024",
+        "Le visage de Sant'Eligio sur le drapeau historique avant sa restauration, juin 2024",
       '2024-06-10-bandiera-spilli.jpg':
-        "La restauration de l'ancien drapeau : les bords déchirés maintenus par des épingles, juin 2024",
+        'La restauration du drapeau historique : les bords déchirés maintenus par des épingles, juin 2024',
       '2024-06-13-bandiera-volto-dopo.jpg':
-        "Le visage de Sant'Eligio sur l'ancien drapeau après sa restauration, juin 2024",
+        "Le visage de Sant'Eligio sur le drapeau historique après sa restauration, juin 2024",
       '2024-06-17-bandiera-scritta-dopo.jpg':
         "L'inscription « Ora pro nobis » après la restauration, juin 2024",
       '2024-06-18-bandiera-restaurata.jpg':
-        "L'ancien drapeau restauré par Ines Ferrari, juin 2024",
+        'Le drapeau historique restauré par Ines Ferrari, juin 2024',
       '2024-07-04-bandiera-cornice.jpg':
-        "L'ancien drapeau restauré, dans son cadre, juillet 2024",
+        'Le drapeau historique restauré, dans son cadre, juillet 2024',
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Photo de groupe des membres de la Compagnia, juillet 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -264,10 +264,10 @@ export const fr: typeof it = {
     photosTitle: 'Photographies',
     photosBody:
       'Certaines des photographies publiées sur ce site sont dues à :',
-    restorationPhotos: "photographies de la restauration de l'ancien drapeau",
-    restorationTitle: "Restauration de l'ancien drapeau",
+    restorationPhotos: 'photographies de la restauration du drapeau historique',
+    restorationTitle: 'Restauration du drapeau historique',
     restorationCredit:
-      "broderie artisanale ; a restauré l'ancien drapeau de la Compagnia",
+      'broderie artisanale ; a restauré le drapeau historique de la Compagnia',
     restorationLink: "Lire l'histoire de la restauration",
     siteTitle: 'Site web',
     siteAuthor: 'Réalisation :',
