@@ -228,9 +228,9 @@ export const it = {
       'macario-elio-priore-a-cavallo.jpg':
         "Il Priore Macario Elio a cavallo con la bandiera alla festa di Sant'Eligio; alla sua destra Levrone Ido (Ido d'la Mulinera), dietro Bassignano Sebastiano (Nini), probabilmente 1959",
       'macario-giovanni-trattoria-anni-30.jpg':
-        "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria, fine anni Trenta",
+        "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria «Nazionale», fine anni Trenta",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Il Priore Macario Aldo (Aldo d'Nota) a cavallo con la bandiera, preceduto dalla banda, alla festa di Sant'Eligio del 1949",
+        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo d'Nota), a cavallo con la bandiera, precede Macario Emilio (Milio del Martinet); a destra Macario Antonio (Tonino d'Carlin)",
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':

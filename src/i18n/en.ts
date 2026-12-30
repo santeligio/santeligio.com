@@ -215,9 +215,9 @@ export const en: typeof it = {
       'macario-elio-priore-a-cavallo.jpg':
         "The Priore Macario Elio on horseback with the flag at the feast of Sant'Eligio; on his right Levrone Ido (Ido d'la Mulinera), behind them Bassignano Sebastiano (Nini), probably 1959",
       'macario-giovanni-trattoria-anni-30.jpg':
-        'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria, late 1930s',
+        'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria “Nazionale”, late 1930s',
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "The Priore Macario Aldo (Aldo d'Nota) on horseback with the flag, behind the band, at the feast of Sant'Eligio in 1949",
+        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo d'Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio del Martinet); on the right, Macario Antonio (Tonino d'Carlin)",
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',
