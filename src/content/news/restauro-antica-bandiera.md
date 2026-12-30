@@ -11,7 +11,7 @@ Ritrovata per caso in una vecchia scatola di vini, la prima Bandiera è un cimel
 
 ## Il ritrovamento
 
-In una giornata di novembre 2023, in un ripostiglio della Pro Loco di Vernante, viene ritrovata una vecchia scatola di cartone che in origine conteneva delle bottiglie di vino.
+In una giornata di novembre 2023 **Adriana Pettavino** e il marito **Giorgio Bodino** ritrovano, in un ripostiglio della Pro Loco di Vernante, una vecchia scatola di cartone che in origine conteneva delle bottiglie di vino.
 
 ![La vecchia scatola di vini in cui era conservata la Bandiera](../../../public/santeligio/20231125-142120.jpg)
 
