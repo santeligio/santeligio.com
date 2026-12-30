@@ -36,6 +36,7 @@ export const en: typeof it = {
     rightsReserved: 'All rights reserved.',
     privacy: 'Privacy',
     accessibility: 'Accessibility',
+    siteMap: 'Site map',
     credits: 'Credits',
   },
 
@@ -440,18 +441,25 @@ export const en: typeof it = {
     statusBefore: 'We follow the',
     standardName: 'WCAG 2.2 guidelines',
     statusAfter:
-      ', level AA. The site is partially conformant: it meets most of the requirements, with the limits listed below.',
+      ', level AA. According to our own checks, the site meets all the requirements that apply to it.',
     limitsTitle: 'Known limits',
     limits: [
-      'We have not yet checked every requirement of the guidelines one by one.',
+      'We have tried only one screen reader, NVDA. We have not yet tried VoiceOver, TalkBack or JAWS.',
       'The captions of the historic photos are short and do not describe every detail.',
     ],
     checksTitle: 'How we checked it',
     checksBody:
-      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We also tried the site with the NVDA 2026.3.3 screen reader on Windows 11 and have found no problems so far. We did this ourselves; no outside body was involved.',
+      'In December 2026 we went through the level A and AA requirements one by one. We checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We also tried the site with the NVDA 2026.3.3 screen reader on Windows 11 and have found no problems so far. We did this ourselves; no outside body was involved.',
     contactTitle: 'Tell us about a problem',
     contactBody:
       'If something does not work, or you need some content in another format, write to us and we will reply as soon as we can:',
+  },
+
+  mappa: {
+    metaTitle: 'Site map',
+    metaDescription:
+      "The list of all the pages on the website of the Compagnia di Sant'Eligio of Vernante.",
+    intro: 'All the pages of the site in one list.',
   },
 
   news: {
