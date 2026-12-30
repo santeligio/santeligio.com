@@ -239,7 +239,7 @@ export const fr: typeof it = {
       'baja-storica-cavalli-1.jpg':
         'Un cavalier sur un cheval paré de rouge, conduit à la main dans les rues du village',
       'baja-storica-cavalli-2.jpg':
-        'Le cheval paré pour la fête avec son cavalier et son conducteur',
+        'Bodino Giorgio sur le mulet paré pour la fête, conduit à la main',
       'baja-storica-cavalli-3.jpg':
         "Les cavaliers avec le drapeau de Sant'Eligio et les chevaux parés pour la fête",
       'consegne-storiche-01.jpg':
