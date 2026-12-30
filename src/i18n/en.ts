@@ -139,7 +139,7 @@ export const en: typeof it = {
     metaDescription:
       "The Baja of Vernante and the handover of the Compagnia di Sant'Eligio: its origins, the emblems of the Abbà, and the rite that renews the tradition each year.",
     heroTitle: 'The Baja of Vernante',
-    heroAlt: 'The Abbà and members of the Compagnia with halberds and banner',
+    heroAlt: 'The Abbà and members of the Compagnia with halberds and flag',
     intro: [
       "Each year, on the church forecourt, the Compagnia di Sant'Eligio renews the rite of the handover: the outgoing Abbà entrusts to his successor the halberds and the register of the Compagnia, and with them the duty of keeping, for a year, a tradition passed down in Vernante for centuries.",
       'The text below accompanies the ceremony: it recounts its origins, explains what the emblems of the Abbà mean, and describes the gesture by which the tradition changes hands.',
@@ -200,25 +200,25 @@ export const en: typeof it = {
       'santeligio_2023.jpg':
         'Group photograph of the members of the Compagnia, 2023',
       '20231125-142120.jpg':
-        'The wine box in which the historic banner was kept, November 2023',
+        'The wine box in which the historic flag was kept, November 2023',
       '20231125-142205.jpg':
-        'The historic banner folded inside its box, November 2023',
+        'The historic flag folded inside its box, November 2023',
       'wa-2024-06-10-133426-1.jpeg':
-        "The historic banner with the image of Sant'Eligio, before its restoration",
+        "The historic flag with the image of Sant'Eligio, before its restoration",
       '2024-06-10-bandiera-strappi.jpg':
-        'The tears in the historic banner before its restoration, June 2024',
+        'The tears in the historic flag before its restoration, June 2024',
       '2024-06-10-bandiera-volto-prima.jpg':
-        "The face of Sant'Eligio on the historic banner before its restoration, June 2024",
+        "The face of Sant'Eligio on the historic flag before its restoration, June 2024",
       '2024-06-10-bandiera-spilli.jpg':
-        'Restoring the historic banner: the torn edges held in place with pins, June 2024',
+        'Restoring the historic flag: the torn edges held in place with pins, June 2024',
       '2024-06-13-bandiera-volto-dopo.jpg':
-        "The face of Sant'Eligio on the historic banner after its restoration, June 2024",
+        "The face of Sant'Eligio on the historic flag after its restoration, June 2024",
       '2024-06-17-bandiera-scritta-dopo.jpg':
         'The words “Ora pro nobis” after the restoration, June 2024',
       '2024-06-18-bandiera-restaurata.jpg':
-        'The historic banner restored by Ines Ferrari, June 2024',
+        'The historic flag restored by Ines Ferrari, June 2024',
       '2024-07-04-bandiera-cornice.jpg':
-        'The restored historic banner in its frame, July 2024',
+        'The restored historic flag in its frame, July 2024',
       '2024-07-07-foto-gruppo-compagnia.jpg':
         'Group photograph of the members of the Compagnia, July 2024',
       '2025-07-13-foto-gruppo-compagnia.jpg':
@@ -259,10 +259,10 @@ export const en: typeof it = {
     and: 'and',
     photosTitle: 'Photographs',
     photosBody: 'Some of the photographs on this site are thanks to:',
-    restorationPhotos: 'photographs of the restoration of the historic banner',
-    restorationTitle: 'Restoration of the historic banner',
+    restorationPhotos: 'photographs of the restoration of the historic flag',
+    restorationTitle: 'Restoration of the historic flag',
     restorationCredit:
-      'craft embroidery; restored the historic banner of the Compagnia',
+      'craft embroidery; restored the historic flag of the Compagnia',
     restorationLink: 'Read the story of the restoration',
     siteTitle: 'Website',
     siteAuthor: 'Created by',
