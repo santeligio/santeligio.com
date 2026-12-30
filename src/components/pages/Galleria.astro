@@ -19,10 +19,10 @@ const byName = new Map(
 const lang = localeFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-// Curated display order; anything found on disk but not listed is appended.
+// Curated display order, oldest subject first; anything found on disk but not listed is appended.
 const ORDER = [
-  'santeligio_1900.jpg',
   '20190818-convenzione-1858-pag1.jpg',
+  'santeligio_1922.jpg',
   'santeligio_2023.jpg',
   '20231125-142120.jpg',
   '20231125-142205.jpg',
@@ -62,7 +62,7 @@ const gallery = await Promise.all(
 <Base title={t.galleria.metaTitle} description={t.galleria.metaDescription}>
   <Hero
     compact
-    image="/santeligio/santeligio_1900.jpg"
+    image="/santeligio/santeligio_1922.jpg"
     imageAlt=""
     title={t.galleria.heroTitle}
   />

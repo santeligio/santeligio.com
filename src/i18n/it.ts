@@ -198,8 +198,8 @@ export const it = {
     captions: {
       // Dated by the inscription on another print of the same photograph:
       // "Festa di S. Eligio - Ricordo - Vernante 9 luglio 1922"
-      // (https://youtu.be/3LCcDtl8UHE?t=49). The file name predates this.
-      'santeligio_1900.jpg':
+      // (https://youtu.be/3LCcDtl8UHE?t=49).
+      'santeligio_1922.jpg':
         "La Compagnia alla festa di Sant'Eligio, Vernante, 9 luglio 1922",
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',

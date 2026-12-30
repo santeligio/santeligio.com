@@ -7,3 +7,6 @@
 /support            /contatti          301
 /support/*          /contatti          301
 /faq                /contatti          301
+
+# Photo renamed once its date was established (9 July 1922).
+/santeligio/santeligio_1900.jpg /santeligio/santeligio_1922.jpg 301
