@@ -127,7 +127,10 @@ const gallery = await Promise.all(
               decoding="async"
             />
             <span class="mt-2 block text-sm text-ink-700 group-hover:text-wine-700">
-              {img.alt}
+              {/* Screen readers need to know which words are Latin. */}
+              {img.alt
+                .split(/(ora pro nobis)/i)
+                .map((part, n) => (n % 2 ? <i lang="la">{part}</i> : part))}
             </span>
           </a>
         ))
@@ -139,16 +142,21 @@ const gallery = await Promise.all(
     A full-viewport dark stage rather than a panel sized to the photo: the
     photos have very different aspect ratios, and anything smaller either jumps
     around as you page through them or leaves large empty bands around the
-    portrait ones.
+    portrait ones. On a short viewport, such as a phone held sideways or a
+    page zoomed to 400%, the stage scrolls instead, or the texts would leave no
+    room for the photo.
   -->
   <dialog
     id="lightbox"
     aria-label={t.galleria.enlarged}
     class="m-0 h-dvh max-h-none w-screen max-w-none bg-ink-900/95 p-0 backdrop:bg-ink-900/80"
   >
-    <div class="flex h-full flex-col">
+    <div class="flex h-full flex-col [@media(max-height:30rem)]:h-auto">
       <div class="flex items-center justify-between gap-2 p-2">
-        <p id="lightbox-counter" aria-live="polite" class="px-2 text-sm text-parchment-100"></p>
+        <p aria-live="polite" class="px-2 text-sm text-parchment-100">
+          <span id="lightbox-counter"></span>
+          <span id="lightbox-status" class="sr-only"></span>
+        </p>
         <button
           type="button"
           id="lightbox-close"
@@ -159,7 +167,7 @@ const gallery = await Promise.all(
         </button>
       </div>
 
-      <div class="relative flex min-h-0 flex-1 items-center justify-center px-2">
+      <div class="relative flex min-h-0 flex-1 items-center justify-center px-2 [@media(max-height:30rem)]:h-[70dvh] [@media(max-height:30rem)]:flex-none">
         <img
           id="lightbox-img"
           alt=""
@@ -189,8 +197,10 @@ const gallery = await Promise.all(
       </p>
       <p
         id="lightbox-detail"
+        role="group"
+        aria-labelledby="lightbox-caption"
         hidden
-        class="max-h-[30dvh] shrink-0 overflow-y-auto whitespace-pre-line px-4 pb-3 text-sm text-parchment-100"
+        class="[@media(max-height:30rem)]:max-h-none max-h-[30dvh] shrink-0 overflow-y-auto whitespace-pre-line px-4 pb-3 text-sm text-parchment-100"
       >
       </p>
     </div>
@@ -207,6 +217,7 @@ const gallery = await Promise.all(
       var caption = document.getElementById('lightbox-caption');
       var detail = document.getElementById('lightbox-detail');
       var counter = document.getElementById('lightbox-counter');
+      var status = document.getElementById('lightbox-status');
       var close = document.getElementById('lightbox-close');
       var prev = document.getElementById('lightbox-prev');
       var next = document.getElementById('lightbox-next');
@@ -214,6 +225,14 @@ const gallery = await Promise.all(
       var links = Array.prototype.slice.call(document.querySelectorAll('a[data-lightbox]'));
       if (!links.length) return;
       var current = 0;
+
+      // A text that scrolls must be reachable by keyboard; one that fits must not
+      // add a tab stop.
+      function updateDetailFocus() {
+        if (detail.scrollHeight > detail.clientHeight + 1) detail.tabIndex = 0;
+        else detail.removeAttribute('tabindex');
+      }
+      window.addEventListener('resize', updateDetailFocus);
 
       function show(i) {
         // Wrap around, so neither end is a dead stop.
@@ -231,9 +250,12 @@ const gallery = await Promise.all(
         img.src = link.getAttribute('href');
         img.alt = link.getAttribute('data-alt') || '';
         caption.textContent = img.alt;
+        // Read out with the counter when paging: the photo changes silently.
+        status.textContent = img.alt;
         detail.textContent = link.getAttribute('data-detail') || '';
         detail.hidden = !detail.textContent;
         detail.scrollTop = 0;
+        updateDetailFocus();
         original.href = link.getAttribute('data-original');
         counter.textContent = counterTemplate
           .replace('{n}', current + 1)
@@ -247,6 +269,8 @@ const gallery = await Promise.all(
           ev.preventDefault();
           show(i);
           dlg.showModal();
+          dlg.scrollTop = 0;
+          updateDetailFocus();
         });
       });
 

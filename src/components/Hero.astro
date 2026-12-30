@@ -37,7 +37,8 @@ const {
     loading="eager"
     fetchpriority="high"
   />
-  <div class="absolute inset-0 -z-10 bg-ink-900/55"></div>
+  {/* Dark enough for the subtitle to reach 4.5:1 even over a white area. */}
+  <div class="absolute inset-0 -z-10 bg-ink-900/65"></div>
 
   <div
     class:list={[

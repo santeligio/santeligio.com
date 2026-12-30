@@ -21,7 +21,7 @@ Lifting one flap of the box, however, reveals a clue to what is really inside: a
 
 ## A flag wounded by time
 
-Once unfolded, the flag shows the figure of Sant'Eligio in bishop's robes, with mitre and crozier, on a pale cloth between two red bands. Around the Saint runs the Latin invocation _Sancte Eligii, ora pro nobis_: “Saint Eligius, pray for us”.
+Once unfolded, the flag shows the figure of Sant'Eligio in bishop's robes, with mitre and crozier, on a pale cloth between two red bands. Around the Saint runs the Latin invocation <em lang="la">Sancte Eligii, ora pro nobis</em>: “Saint Eligius, pray for us”.
 
 ![The historic flag laid out before its restoration, with large tears in the lower part](../../../../public/santeligio/wa-2024-06-10-133426-1.jpeg)
 
@@ -40,7 +40,7 @@ Little by little the figure comes back together. The comparison between before, 
 ![The face of Sant'Eligio before the restoration](../../../../public/santeligio/2024-06-10-bandiera-volto-prima.jpg)
 ![The face of Sant'Eligio after the restoration](../../../../public/santeligio/2024-06-13-bandiera-volto-dopo.jpg)
 
-The words _ora pro nobis_, broken up by the tears, can also be read in full again. The stains and the marks of the years are still visible: the flag has not been remade, it has been saved.
+The words <em lang="la">ora pro nobis</em>, broken up by the tears, can also be read in full again. The stains and the marks of the years are still visible: the flag has not been remade, it has been saved.
 
 ![The words “Ora pro nobis” after the restoration](../../../../public/santeligio/2024-06-17-bandiera-scritta-dopo.jpg)
 

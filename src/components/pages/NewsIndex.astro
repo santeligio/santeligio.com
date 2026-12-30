@@ -42,6 +42,7 @@ const posts = await postsFor(lang);
               category={post.data.category}
               cover={post.data.cover}
               coverAlt={post.data.coverAlt}
+              locale={postLocale(post)}
             />
           ))}
         </div>

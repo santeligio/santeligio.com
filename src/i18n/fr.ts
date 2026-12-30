@@ -76,7 +76,7 @@ export const fr: typeof it = {
       "La Compagnia di Sant'Eligio se transmet par tradition au sein des familles de ses membres.",
     ],
     convenzioneCta: 'Lire le texte complet de la Convention de 1858',
-    photoAlt: 'Membres en 2026',
+    photoAlt: 'Photo de groupe des membres de la Compagnia, juillet 2026',
     cappellaTitle: "L'ancienne chapelle",
     cappellaBody: [
       "L'ancienne chapelle de Sant'Eligio se trouvait sur la route de Limone. La Convention de 1858 engageait déjà les membres à contribuer à sa restauration et à son agrandissement.",

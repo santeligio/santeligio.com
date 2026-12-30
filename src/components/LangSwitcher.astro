@@ -31,7 +31,7 @@ const options = LOCALES.map((code) => ({
         ]}
       >
         <span aria-hidden="true">{option.code}</span>
-        <span class="sr-only">{option.label}</span>
+        <span class="sr-only" lang={dictionaries[option.code].htmlLang}>{option.label}</span>
       </a>
     ))
   }
