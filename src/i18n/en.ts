@@ -443,12 +443,12 @@ export const en: typeof it = {
       ', level AA. The site is partially conformant: it meets most of the requirements, with the limits listed below.',
     limitsTitle: 'Known limits',
     limits: [
-      'We have not yet tested the site with a screen reader.',
+      'We have not yet checked every requirement of the guidelines one by one.',
       'The captions of the historic photos are short and do not describe every detail.',
     ],
     checksTitle: 'How we checked it',
     checksBody:
-      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We did this ourselves; no outside body was involved.',
+      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We also tried the site with a screen reader. We did this ourselves; no outside body was involved.',
     contactTitle: 'Tell us about a problem',
     contactBody:
       'If something does not work, or you need some content in another format, write to us and we will reply as soon as we can:',

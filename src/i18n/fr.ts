@@ -449,12 +449,12 @@ export const fr: typeof it = {
       ', niveau AA. Le site est partiellement conforme : il respecte la plupart des exigences, avec les limites indiquées ci-dessous.',
     limitsTitle: 'Limites connues',
     limits: [
-      "Nous n'avons pas encore testé le site avec un lecteur d'écran.",
+      "Nous n'avons pas encore vérifié une à une toutes les exigences du standard.",
       'Les légendes des photos historiques sont courtes et ne décrivent pas chaque détail.',
     ],
     checksTitle: "Comment nous l'avons vérifié",
     checksBody:
-      'En décembre 2026, nous avons contrôlé toutes les pages avec un outil automatique (axe) et par des essais dans le navigateur Chromium : utilisation au clavier, écrans étroits, texte agrandi, espacement du texte et contraste des couleurs. Nous avons fait cette vérification nous-mêmes, sans organisme extérieur.',
+      'En décembre 2026, nous avons contrôlé toutes les pages avec un outil automatique (axe) et par des essais dans le navigateur Chromium : utilisation au clavier, écrans étroits, texte agrandi, espacement du texte et contraste des couleurs. Nous avons aussi essayé le site avec un lecteur d'écran. Nous avons fait cette vérification nous-mêmes, sans organisme extérieur.',
     contactTitle: 'Signaler un problème',
     contactBody:
       "Si quelque chose ne fonctionne pas, ou si vous avez besoin d'un contenu dans un autre format, écrivez-nous : nous répondrons dans les meilleurs délais. Adresse :",

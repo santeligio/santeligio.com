@@ -466,12 +466,12 @@ export const it = {
       ', livello AA. Il sito è parzialmente conforme: ne rispetta la maggior parte dei requisiti, con i limiti indicati qui sotto.',
     limitsTitle: 'Limiti conosciuti',
     limits: [
-      'Non abbiamo ancora provato il sito con un lettore di schermo.',
+      'Non abbiamo ancora verificato uno per uno tutti i requisiti delle linee guida.',
       'Le didascalie delle foto storiche sono brevi e non descrivono ogni dettaglio.',
     ],
     checksTitle: 'Come lo abbiamo verificato',
     checksBody:
-      'Nel dicembre 2026 abbiamo controllato tutte le pagine con uno strumento automatico (axe) e con prove nel browser Chromium: uso da tastiera, schermi stretti, testo ingrandito, spaziatura del testo e contrasto dei colori. È una verifica fatta da noi, non da un ente esterno.',
+      'Nel dicembre 2026 abbiamo controllato tutte le pagine con uno strumento automatico (axe) e con prove nel browser Chromium: uso da tastiera, schermi stretti, testo ingrandito, spaziatura del testo e contrasto dei colori. Abbiamo anche provato il sito con un lettore di schermo. È una verifica fatta da noi, non da un ente esterno.',
     contactTitle: 'Segnalaci un problema',
     contactBody:
       'Se qualcosa non funziona, o se ti serve un contenuto in un altro formato, scrivici: risponderemo il prima possibile. Indirizzo:',
