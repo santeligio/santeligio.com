@@ -4,3 +4,7 @@
 default: true
 MD013: false
 MD041: false
+# <em lang="la"> marks the Latin invocations for screen readers, which plain
+# Markdown cannot do.
+MD033:
+  allowed_elements: [em]

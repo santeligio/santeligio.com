@@ -21,7 +21,7 @@ Mais un rabat soulevé laisse deviner son véritable contenu : une frange dorée
 
 ## Un drapeau blessé par le temps
 
-Une fois déplié, le drapeau montre la figure de Sant'Eligio en habits épiscopaux, avec la mitre et la crosse, sur une étoffe claire entre deux bandes rouges. Autour du Saint court l'invocation latine _Sancte Eligii, ora pro nobis_ : « Saint Éloi, priez pour nous ».
+Une fois déplié, le drapeau montre la figure de Sant'Eligio en habits épiscopaux, avec la mitre et la crosse, sur une étoffe claire entre deux bandes rouges. Autour du Saint court l'invocation latine <em lang="la">Sancte Eligii, ora pro nobis</em> : « Saint Éloi, priez pour nous ».
 
 ![Le drapeau historique étendu avant sa restauration, avec de larges déchirures dans la partie inférieure](../../../../public/santeligio/wa-2024-06-10-133426-1.jpeg)
 
@@ -40,7 +40,7 @@ Peu à peu, la figure se recompose. La comparaison entre l'avant, à gauche, et 
 ![Le visage de Sant'Eligio avant la restauration](../../../../public/santeligio/2024-06-10-bandiera-volto-prima.jpg)
 ![Le visage de Sant'Eligio après la restauration](../../../../public/santeligio/2024-06-13-bandiera-volto-dopo.jpg)
 
-L'inscription _ora pro nobis_, interrompue par les déchirures, est elle aussi de nouveau entièrement lisible. Les taches et les marques des années restent visibles : le drapeau n'a pas été refait, il a été sauvé.
+L'inscription <em lang="la">ora pro nobis</em>, interrompue par les déchirures, est elle aussi de nouveau entièrement lisible. Les taches et les marques des années restent visibles : le drapeau n'a pas été refait, il a été sauvé.
 
 ![L'inscription « Ora pro nobis » après la restauration](../../../../public/santeligio/2024-06-17-bandiera-scritta-dopo.jpg)
 

@@ -73,7 +73,7 @@ export const it = {
       "La Compagnia di Sant'Eligio si tramanda per tradizione nelle famiglie dei Soci.",
     ],
     convenzioneCta: 'Leggi il testo completo della Convenzione del 1858',
-    photoAlt: 'Soci 2026',
+    photoAlt: 'Foto di gruppo dei Soci della Compagnia, luglio 2026',
     cappellaTitle: 'La vecchia cappella',
     cappellaBody: [
       "La vecchia cappella di Sant'Eligio sorgeva sulla via verso Limone. Già la Convenzione del 1858 impegnava i Soci a contribuire al suo restauro e ampliamento.",

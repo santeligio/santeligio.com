@@ -21,7 +21,7 @@ Aprendo un lembo della scatola, però, si rivela un indizio del vero contenuto: 
 
 ## Una Bandiera ferita dal tempo
 
-Una volta distesa, la Bandiera mostra la figura di Sant'Eligio in abiti vescovili, con la mitra e il pastorale, su un drappo chiaro tra due bande rosse. Intorno al Santo corre l'invocazione latina _Sancte Eligii, ora pro nobis_: «Sant'Eligio, prega per noi».
+Una volta distesa, la Bandiera mostra la figura di Sant'Eligio in abiti vescovili, con la mitra e il pastorale, su un drappo chiaro tra due bande rosse. Intorno al Santo corre l'invocazione latina <em lang="la">Sancte Eligii, ora pro nobis</em>: «Sant'Eligio, prega per noi».
 
 ![L'Antica Bandiera distesa prima del restauro, con ampi strappi nella parte inferiore](../../../public/santeligio/wa-2024-06-10-133426-1.jpeg)
 
@@ -40,7 +40,7 @@ Poco alla volta la figura si ricompone. Il confronto tra il prima, a sinistra, e
 ![Il volto di Sant'Eligio prima del restauro](../../../public/santeligio/2024-06-10-bandiera-volto-prima.jpg)
 ![Il volto di Sant'Eligio dopo il restauro](../../../public/santeligio/2024-06-13-bandiera-volto-dopo.jpg)
 
-Anche la scritta _ora pro nobis_, interrotta dagli strappi, è di nuovo leggibile per intero. Le macchie e i segni degli anni restano visibili: la Bandiera non è stata rifatta, è stata salvata.
+Anche la scritta <em lang="la">ora pro nobis</em>, interrotta dagli strappi, è di nuovo leggibile per intero. Le macchie e i segni degli anni restano visibili: la Bandiera non è stata rifatta, è stata salvata.
 
 ![La scritta «Ora pro nobis» dopo il restauro](../../../public/santeligio/2024-06-17-bandiera-scritta-dopo.jpg)
 

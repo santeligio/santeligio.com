@@ -74,7 +74,7 @@ export const en: typeof it = {
       "The Compagnia di Sant'Eligio is handed down by tradition within the families of its members.",
     ],
     convenzioneCta: 'Read the full text of the 1858 Convention',
-    photoAlt: 'Members in 2026',
+    photoAlt: 'Group photograph of the members of the Compagnia, July 2026',
     cappellaTitle: 'The old chapel',
     cappellaBody: [
       "The old chapel of Sant'Eligio stood on the road towards Limone. The 1858 Convention already bound the members to contribute to its restoration and enlargement.",

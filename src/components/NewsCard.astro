@@ -1,7 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import { photo } from '../photos';
-import { localeFromUrl, useTranslations } from '../i18n';
+import {
+  dictionaries,
+  localeFromUrl,
+  useTranslations,
+  type Locale,
+} from '../i18n';
 
 interface Props {
   href: string;
@@ -11,10 +16,20 @@ interface Props {
   category?: string;
   cover?: string;
   coverAlt?: string;
+  /** Language the post is written in. */
+  locale: Locale;
 }
 
-const { href, title, description, date, category, cover, coverAlt } =
-  Astro.props;
+const {
+  href,
+  title,
+  description,
+  date,
+  category,
+  cover,
+  coverAlt,
+  locale,
+} = Astro.props;
 
 // The News index is translated even though the posts themselves are not, so the
 // card's date follows the page's language.
@@ -28,7 +43,8 @@ const dateLabel = new Intl.DateTimeFormat(t.dateLocale, {
 ---
 
 <article
-  class="group overflow-hidden rounded-lg border border-parchment-200 bg-white shadow-sm transition hover:shadow-md"
+  lang={dictionaries[locale].htmlLang}
+  class="focus-card group overflow-hidden rounded-lg border border-parchment-200 bg-white shadow-sm transition hover:shadow-md"
 >
   <a href={href} class="block">
     {
@@ -47,7 +63,7 @@ const dateLabel = new Intl.DateTimeFormat(t.dateLocale, {
     }
     <div class="p-5">
       <p class="text-xs uppercase tracking-wide text-ink-700">
-        {category} · <time datetime={date.toISOString()}>{dateLabel}</time>
+        {category} · <time datetime={date.toISOString()} lang={t.htmlLang}>{dateLabel}</time>
       </p>
       <h2 class="mt-2 font-serif text-xl text-ink-900 group-hover:text-wine-700">
         {title}
