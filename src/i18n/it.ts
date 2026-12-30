@@ -238,7 +238,7 @@ export const it = {
       'baja-storica-rinfresco.jpg':
         "Il rinfresco durante la festa: si riconoscono, da sinistra, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Gianpaolo",
       'baja-storica-corteo.jpg':
-        'Il corteo della festa per le vie di Vernante, con la coccarda rossa sulla giacca',
+        "Il corteo della festa per le vie di Vernante: da sinistra, Macario Antonio (Tonino), Bassignano Sebastiano (Nini del Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
         'Un cavaliere sul cavallo bardato di rosso, condotto a mano per le vie del paese',
       'baja-storica-cavalli-2.jpg':

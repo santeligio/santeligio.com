@@ -226,7 +226,7 @@ export const fr: typeof it = {
       'baja-storica-rinfresco.jpg':
         "Le rafraîchissement pendant la fête : on reconnaît, de gauche à droite, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
       'baja-storica-corteo.jpg':
-        'Le cortège de la fête dans les rues de Vernante, avec la cocarde rouge sur la veste',
+        "Le cortège de la fête dans les rues de Vernante : de gauche à droite, Macario Antonio (Tonino), Bassignano Sebastiano (Nini del Torrente), Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Aldo (Aldo 'd Nota)",
       'baja-storica-cavalli-1.jpg':
         'Un cavalier sur un cheval paré de rouge, conduit à la main dans les rues du village',
       'baja-storica-cavalli-2.jpg':
