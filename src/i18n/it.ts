@@ -222,6 +222,11 @@ export const it = {
       // from 1904 to 1947.
       '1947-07-13-bollettino-festa-vetreria.jpg':
         "La festa di Sant'Eligio del 13 luglio 1947, l'ultima nella vecchia cappella, e la benedizione della vetreria, nel bollettino parrocchiale di Vernante",
+      // Names from a handwritten note under the print, which calls Elio the
+      // Priore. The register has him in office only in 1959, but lists no
+      // payment to a band that year, and the photo shows one.
+      'macario-elio-priore-a-cavallo.jpg':
+        "Il Priore Macario Elio a cavallo con la bandiera alla festa di Sant'Eligio e, dietro, Bassignano Sebastiano (Nini), probabilmente 1959",
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
       'santeligio_2023.jpg': 'Foto di gruppo dei Soci della Compagnia, 2023',
       '20231125-142120.jpg':

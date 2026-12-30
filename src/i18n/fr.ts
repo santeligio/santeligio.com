@@ -215,6 +215,8 @@ export const fr: typeof it = {
         "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
       '1947-07-13-bollettino-festa-vetreria.jpg':
         "La fête de Sant'Eligio du 13 juillet 1947, la dernière dans l'ancienne chapelle, et la bénédiction de la verrerie, dans le bulletin paroissial de Vernante",
+      'macario-elio-priore-a-cavallo.jpg':
+        "Le Priore Macario Elio à cheval avec le drapeau à la fête de Sant'Eligio et, derrière, Bassignano Sebastiano (Nini), probablement en 1959",
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, 2023',
