@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { DEFAULT_LOCALE, isLocale, type Locale } from './i18n';
+import { DEFAULT_LOCALE, isLocale, localePath, type Locale } from './i18n';
 
 export type Post = CollectionEntry<'news'>;
 
@@ -31,4 +31,21 @@ export async function postsFor(lang: Locale): Promise<Post[]> {
   return (await postsIn(DEFAULT_LOCALE))
     .map((post) => translated.get(postSlug(post)) ?? post)
     .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+}
+
+/** Address of each year's members' register (the soci-<year> posts), by year. */
+export async function registerLinks(
+  lang: Locale,
+): Promise<Map<number, string>> {
+  const links = new Map<number, string>();
+  for (const post of await postsFor(lang)) {
+    const year = postSlug(post).match(/^soci-(\d{4})$/)?.[1];
+    if (year) {
+      links.set(
+        Number(year),
+        localePath(`/news/${postSlug(post)}`, postLocale(post)),
+      );
+    }
+  }
+  return links;
 }

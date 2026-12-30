@@ -69,7 +69,7 @@ export const fr: typeof it = {
     heroAlt: 'Page de la Convention de 1858',
     sectionsNav: 'Sections de la page',
     linkStoria: 'Histoire',
-    linkSoci: 'Liste des membres',
+    linkPriori: 'Liste des Priori',
     body: [
       "Le plus ancien témoignage de la Compagnia di Sant'Eligio de Vernante remonte au 5 avril 1858, date de la Convention signée par une vingtaine de membres qui exerçaient le métier de charretier — « Cartunè » dans le dialecte de Vernante.",
       "Le métier de « Cartunè » — que l'on pourrait comparer à celui de routier aujourd'hui — était un métier très lucratif dans la vallée de la Vermenagna, qui a toujours été une voie de liaison entre la province de Cuneo et la mer.",
@@ -77,9 +77,14 @@ export const fr: typeof it = {
     ],
     convenzioneCta: 'Lire le texte complet de la Convention de 1858',
     photoAlt: 'Membres en 2026',
-    sociTitle: 'Les membres de la Compagnia',
-    sociUpdated: '(Dernière mise à jour : 12 juillet 2026)',
-    priore: '(Priore)',
+    prioriTitle: 'Liste des Priori',
+    prioriIntro:
+      'Les Priori de la Compagnia depuis 1913, année où commence le registre conservé.',
+    prioriMissing: 'Priore non documenté',
+    prioriUnnamed: 'Nom non publié',
+    prioriRegister: 'Registre {year}',
+    prioriDeduced:
+      "Nom déduit de l'ordre des membres dans le registre, qui exercent la charge à tour de rôle : le Priore n'est pas expressément indiqué pour cette année.",
   },
 
   convenzione: {
@@ -178,7 +183,7 @@ export const fr: typeof it = {
       "Aussitôt après ce passage, la solennité laissait autrefois place à la pure joie populaire. De la petite place appelée « La Mandoulera » partait le traditionnel défilé des « cavaliers anciens » : une parade joyeuse et colorée qui serpentait dans les rues du village, rejouant cette ancienne « armée populaire » célébrant la victoire et la liberté retrouvée. Vive la Baja, vive la Compagnia di Sant'Eligio, et bon passage de témoin à tous !",
     ],
     closingBefore:
-      "Le texte du passage de témoin est de Loretta Macario, que nous remercions. Pour en savoir plus sur l'histoire de la Compagnia et la liste des membres, voir la page ",
+      "Le texte du passage de témoin est de Loretta Macario, que nous remercions. Pour en savoir plus sur l'histoire de la Compagnia et la liste des Priori, voir la page ",
     closingLink: 'Histoire',
     closingAfter: '.',
   },

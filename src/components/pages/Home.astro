@@ -4,9 +4,14 @@ import { photo } from '../../photos';
 import Base from '../../layouts/Base.astro';
 import Hero from '../Hero.astro';
 import { localeFromUrl, localePath, useTranslations } from '../../i18n';
+import { registerLinks } from '../../news';
 
 const lang = localeFromUrl(Astro.url);
 const t = useTranslations(lang);
+
+// The newest register holds the current list of members.
+const registers = await registerLinks(lang);
+const latestRegister = registers.get(Math.max(...registers.keys()));
 ---
 
 <Base>
@@ -98,7 +103,7 @@ const t = useTranslations(lang);
         {t.home.sociTitle}
       </h2>
       <a
-        href={`${localePath('/storia', lang)}#soci`}
+        href={latestRegister}
         class="mt-6 inline-block rounded bg-gold-500 px-6 py-3 font-medium text-ink-900 transition hover:bg-gold-400"
       >
         {t.home.sociCta}

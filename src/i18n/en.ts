@@ -67,7 +67,7 @@ export const en: typeof it = {
     heroAlt: 'Page from the 1858 Convention',
     sectionsNav: 'Page sections',
     linkStoria: 'History',
-    linkSoci: 'List of members',
+    linkPriori: 'List of Priori',
     body: [
       'The earliest record of the Compagnia di Sant\'Eligio of Vernante dates from 5 April 1858, when some twenty members who worked as carters signed the Convention — "Cartunè" in the dialect of Vernante.',
       'The trade of the "Cartunè" — comparable to that of a lorry driver today — was a very profitable one in the Vermenagna valley, which has always been a route between the province of Cuneo and the sea.',
@@ -75,9 +75,14 @@ export const en: typeof it = {
     ],
     convenzioneCta: 'Read the full text of the 1858 Convention',
     photoAlt: 'Members in 2026',
-    sociTitle: 'The members of the Compagnia',
-    sociUpdated: '(Last updated: 12 July 2026)',
-    priore: '(Priore)',
+    prioriTitle: 'List of Priori',
+    prioriIntro:
+      'The Priori of the Compagnia since 1913, the year in which the surviving register begins.',
+    prioriMissing: 'Priore not documented',
+    prioriUnnamed: 'Name not published',
+    prioriRegister: '{year} register',
+    prioriDeduced:
+      'Name deduced from the order of the members in the register, who take turns in office: the Priore is not expressly indicated for that year.',
   },
 
   convenzione: {
@@ -175,7 +180,7 @@ export const en: typeof it = {
       'Immediately after this handover, solemnity once gave way to sheer popular joy. From the little square known as "La Mandoulera" the traditional parade of the "ancient horsemen" would set off: a cheerful, colourful procession winding through the streets of the village, re-enacting that old "people\'s army" celebrating victory and freedom regained. Long live the Baja, long live the Compagnia di Sant\'Eligio, and a good handover to all!',
     ],
     closingBefore:
-      'The text of the handover is by Loretta Macario, whom we thank. For more on the history of the Compagnia and the list of members, see the ',
+      'The text of the handover is by Loretta Macario, whom we thank. For more on the history of the Compagnia and the list of Priori, see the ',
     closingLink: 'History',
     closingAfter: ' page.',
   },

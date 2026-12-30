@@ -66,7 +66,7 @@ export const it = {
     heroAlt: 'Pagina della Convenzione del 1858',
     sectionsNav: 'Sezioni della pagina',
     linkStoria: 'Storia',
-    linkSoci: 'Elenco Soci',
+    linkPriori: 'Elenco Priori',
     body: [
       'La più antica testimonianza della Compagnia di Sant\'Eligio di Vernante risale al 5 aprile 1858, data della Convenzione sottoscritta da una ventina di Soci che praticavano la professione del Carrettiere (in dialetto Vernantese, "Cartunè").',
       'La professione del "Cartunè" — che potremmo paragonare a quella del camionista dei giorni nostri — rappresentava un mestiere molto redditizio nella Valle Vermenagna, da sempre via di collegamento tra la Provincia di Cuneo e il mare.',
@@ -74,9 +74,14 @@ export const it = {
     ],
     convenzioneCta: 'Leggi il testo completo della Convenzione del 1858',
     photoAlt: 'Soci 2026',
-    sociTitle: 'I Soci della Compagnia',
-    sociUpdated: '(Ultimo aggiornamento: 12 luglio 2026)',
-    priore: '(Priore)',
+    prioriTitle: 'Elenco Priori',
+    prioriIntro:
+      'I Priori della Compagnia dal 1913, anno in cui inizia il registro conservato.',
+    prioriMissing: 'Priore non documentato',
+    prioriUnnamed: 'Nome non pubblicato',
+    prioriRegister: 'Registro {year}',
+    prioriDeduced:
+      "Nome dedotto dall'ordine dei Soci nel registro, che si alternano nella carica: per quell'anno il Priore non è indicato espressamente.",
   },
 
   convenzione: {
@@ -175,7 +180,7 @@ export const it = {
       'Subito dopo questo passaggio, un tempo la solennità lasciava spazio alla pura gioia popolare. Dalla piazzetta "La Mandoulera" prendeva il via la tradizionale sfilata dei "cavalieri antichi". Un\'allegra e colorata parata che si snodava per le vie del paese, simulando quell\'antico "esercito popolare" che festeggiava la vittoria e la libertà ritrovata. Viva la Baja, viva la Compagnia di Sant\'Eligio e buon passaggio delle consegne a tutti!',
     ],
     closingBefore:
-      "Il testo del passaggio delle consegne è di Loretta Macario, che ringraziamo. Per approfondire la storia della Compagnia e l'elenco dei Soci si veda la pagina ",
+      "Il testo del passaggio delle consegne è di Loretta Macario, che ringraziamo. Per approfondire la storia della Compagnia e l'elenco dei Priori si veda la pagina ",
     closingLink: 'Storia',
     closingAfter: '.',
   },

@@ -3,11 +3,18 @@ import { Image } from 'astro:assets';
 import { photo } from '../../photos';
 import Base from '../../layouts/Base.astro';
 import Hero from '../Hero.astro';
-import { SOCI } from '../../consts';
-import { localeFromUrl, localePath, useTranslations } from '../../i18n';
+import {
+  fill,
+  localeFromUrl,
+  localePath,
+  useTranslations,
+} from '../../i18n';
+import { registerLinks } from '../../news';
+import { PRIORI } from '../../priori';
 
 const lang = localeFromUrl(Astro.url);
 const t = useTranslations(lang);
+const registers = await registerLinks(lang);
 ---
 
 <Base title={t.storia.metaTitle} description={t.storia.metaDescription}>
@@ -26,8 +33,8 @@ const t = useTranslations(lang);
       <a class="text-wine-700 hover:underline" href="#storia">
         {t.storia.linkStoria}
       </a>
-      <a class="text-wine-700 hover:underline" href="#soci">
-        {t.storia.linkSoci}
+      <a class="text-wine-700 hover:underline" href="#priori">
+        {t.storia.linkPriori}
       </a>
     </div>
   </nav>
@@ -51,19 +58,65 @@ const t = useTranslations(lang);
       alt={t.storia.photoAlt}
     />
 
-    <div id="soci">
-      <h2>{t.storia.sociTitle}</h2>
-      <p>{t.storia.sociUpdated}</p>
-      <ol>
+    <div id="priori">
+      <h2>{t.storia.prioriTitle}</h2>
+      <p>{t.storia.prioriIntro}</p>
+      <ul class="priori">
         {
-          SOCI.map((name, i) => (
-            <li>
-              {name}
-              {i === 0 && <> <b>{t.storia.priore}</b></>}
-            </li>
-          ))
+          PRIORI.map((row) =>
+            row.kind === 'gap' ? (
+              <li class="missing">
+                <span class="year">
+                  {row.from === row.to ? row.from : `${row.from}–${row.to}`}
+                </span>
+                <span>{t.storia.prioriMissing}</span>
+              </li>
+            ) : (
+              <li class:list={{ missing: !row.name }}>
+                <span class="year">{row.year}</span>
+                <span>
+                  {row.name ?? t.storia.prioriUnnamed}
+                  {row.deduced && '*'}
+                  {registers.has(row.year) && (
+                    <>
+                      {' · '}
+                      <a href={registers.get(row.year)}>
+                        {fill(t.storia.prioriRegister, { year: row.year })}
+                      </a>
+                    </>
+                  )}
+                </span>
+              </li>
+            ),
+          )
         }
-      </ol>
+      </ul>
+      <p class="text-sm">* {t.storia.prioriDeduced}</p>
     </div>
   </article>
 </Base>
+
+<style>
+  .priori {
+    columns: 20rem 2;
+    column-gap: 2rem;
+    list-style: none;
+    padding-left: 0;
+  }
+  .priori li {
+    break-inside: avoid;
+    display: flex;
+    gap: 0.75rem;
+  }
+  .priori .year {
+    flex: 0 0 6rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+  }
+  .priori a {
+    white-space: nowrap;
+  }
+  .priori .missing {
+    font-style: italic;
+  }
+</style>
