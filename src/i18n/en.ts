@@ -448,7 +448,7 @@ export const en: typeof it = {
     ],
     checksTitle: 'How we checked it',
     checksBody:
-      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We also tried the site with a screen reader. We did this ourselves; no outside body was involved.',
+      'In December 2026 we checked every page with an automated tool (axe) and with tests in the Chromium browser: keyboard use, narrow screens, enlarged text, text spacing and colour contrast. We also tried the site with the NVDA screen reader on Windows 11 and have found no problems so far. We did this ourselves; no outside body was involved.',
     contactTitle: 'Tell us about a problem',
     contactBody:
       'If something does not work, or you need some content in another format, write to us and we will reply as soon as we can:',
