@@ -217,7 +217,7 @@ export const en: typeof it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria “Nazionale”, late 1930s',
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo d'Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio del Martinet); on the right, Macario Antonio (Tonino d'Carlin)",
+        "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo 'd Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio del Martinet); on the right, Macario Antonio (Tonino 'd Carlin)",
       '1977-baja-cavalieri.jpg':
         'Riders in costume among the crowd at the Baja, 1977',
       'baja-storica-rinfresco.jpg':
@@ -231,27 +231,27 @@ export const en: typeof it = {
       'baja-storica-cavalli-3.jpg':
         "The riders with the flag of Sant'Eligio and the horses in their festive trappings",
       'consegne-storiche-01.jpg':
-        'The members beside the church, with the flag and the halberds, on the day of the handover',
+        'The members beside the church, with the flag and the halberds, on the day of the handover, probably 1983',
       'consegne-storiche-02.jpg':
-        'Open-air Mass on the church forecourt, with the flag and the halberds',
+        'Open-air Mass on the church forecourt, with the flag and the halberds, probably 1983',
       'consegne-storiche-03.jpg':
-        'The members standing beside the church, with the flag and the halberds',
+        'The members standing beside the church, with the flag and the halberds, probably 1983',
       'consegne-storiche-04.jpg':
-        'The handover: the flag, the halberds, the plumed hat and the register of the Compagnia',
+        "Pettavino Sebastiano (Bastianin 'd Pietru) at the handover, with the flag, the halberds, the plumed hat and the register of the Compagnia, probably 1983",
       'consegne-storiche-05.jpg':
-        'The handover on the church forecourt: the flag and the hat in front of the priest',
+        'The handover on the church forecourt: the flag and the hat in front of the priest, probably 1983',
       'consegne-storiche-06.jpg':
-        'The handover on the church forecourt: the hat changes hands beside the flag',
+        'The handover on the church forecourt: the hat changes hands beside the flag, probably 1983',
       'consegne-storiche-07.jpg':
-        'The handover on the church forecourt: the hat, with the flag in the background',
+        'The handover on the church forecourt: the hat, with the flag in the background, probably 1983',
       'consegne-storiche-08.jpg':
-        'The handover on the church forecourt: hat on and flag in hand',
+        'The handover on the church forecourt: hat on and flag in hand, probably 1983',
       'consegne-storiche-09.jpg':
-        'The handover on the church forecourt: the members around the flag',
+        'The handover on the church forecourt: the members around the flag, probably 1983',
       'consegne-storiche-10.jpg':
-        'The handover on the church forecourt: the halberds and the flag in front of the church',
+        'The handover on the church forecourt: the halberds and the flag in front of the church, probably 1983',
       'consegne-storiche-11.jpg':
-        "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats",
+        "The handover on the church forecourt: the flag of Sant'Eligio and the plumed hats, probably 1983",
       'foto-gruppo-storica-cavalli.jpg':
         'Group photo of the Compagnia with the horses in their trappings, the halberds and the flag',
       '20190818-convenzione-1858-pag1.jpg': 'Page from the 1858 Convention',

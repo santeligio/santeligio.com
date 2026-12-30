@@ -230,9 +230,10 @@ export const it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria «Nazionale», fine anni Trenta",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo d'Nota), a cavallo con la bandiera, precede Macario Emilio (Milio del Martinet); a destra Macario Antonio (Tonino d'Carlin)",
+        "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio del Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
       // From Adriana Pettavino's scans. Only the first print carries a date
-      // ("Abaya 1977"); the others are undated.
+      // ("Abaya 1977"); the year
+      // of the handover, all one day, is the Compagnia's estimate. The others are undated.
       '1977-baja-cavalieri.jpg':
         'Cavalieri in costume tra la folla alla Baja del 1977',
       'baja-storica-rinfresco.jpg':
@@ -246,27 +247,27 @@ export const it = {
       'baja-storica-cavalli-3.jpg':
         "I cavalieri con la bandiera di Sant'Eligio e i cavalli bardati a festa",
       'consegne-storiche-01.jpg':
-        'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne',
+        'I Soci accanto alla chiesa, con la bandiera e le alabarde, il giorno del passaggio delle consegne, probabilmente 1983',
       'consegne-storiche-02.jpg':
-        "La Messa all'aperto sul sagrato, con la bandiera e le alabarde",
+        "La Messa all'aperto sul sagrato, con la bandiera e le alabarde, probabilmente 1983",
       'consegne-storiche-03.jpg':
-        'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde',
+        'I Soci in piedi accanto alla chiesa, con la bandiera e le alabarde, probabilmente 1983',
       'consegne-storiche-04.jpg':
-        'Passaggio delle consegne: la bandiera, le alabarde, il cappello piumato e il registro della Compagnia',
+        "Pettavino Sebastiano (Bastianin 'd Pietru) al passaggio delle consegne, con la bandiera, le alabarde, il cappello piumato e il registro della Compagnia, probabilmente 1983",
       'consegne-storiche-05.jpg':
-        'Passaggio delle consegne sul sagrato: la bandiera e il cappello davanti al celebrante',
+        'Passaggio delle consegne sul sagrato: la bandiera e il cappello davanti al celebrante, probabilmente 1983',
       'consegne-storiche-06.jpg':
-        'Passaggio delle consegne sul sagrato: il cappello passa di mano accanto alla bandiera',
+        'Passaggio delle consegne sul sagrato: il cappello passa di mano accanto alla bandiera, probabilmente 1983',
       'consegne-storiche-07.jpg':
-        'Passaggio delle consegne sul sagrato: il cappello, con la bandiera sullo sfondo',
+        'Passaggio delle consegne sul sagrato: il cappello, con la bandiera sullo sfondo, probabilmente 1983',
       'consegne-storiche-08.jpg':
-        'Passaggio delle consegne sul sagrato: con il cappello in testa e la bandiera in mano',
+        'Passaggio delle consegne sul sagrato: con il cappello in testa e la bandiera in mano, probabilmente 1983',
       'consegne-storiche-09.jpg':
-        'Passaggio delle consegne sul sagrato: i Soci intorno alla bandiera',
+        'Passaggio delle consegne sul sagrato: i Soci intorno alla bandiera, probabilmente 1983',
       'consegne-storiche-10.jpg':
-        'Passaggio delle consegne sul sagrato: le alabarde e la bandiera davanti alla chiesa',
+        'Passaggio delle consegne sul sagrato: le alabarde e la bandiera davanti alla chiesa, probabilmente 1983',
       'consegne-storiche-11.jpg':
-        "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati",
+        "Passaggio delle consegne sul sagrato: la bandiera di Sant'Eligio e i cappelli piumati, probabilmente 1983",
       'foto-gruppo-storica-cavalli.jpg':
         'Foto di gruppo della Compagnia con i cavalli bardati, le alabarde e la bandiera',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',

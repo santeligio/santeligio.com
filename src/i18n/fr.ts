@@ -220,7 +220,7 @@ export const fr: typeof it = {
       'macario-giovanni-trattoria-anni-30.jpg':
         "Macario Giovanni (Giuanin Gros) avec un cheval paré pour la fête, devant l'entrée de la trattoria « Nazionale », fin des années 1930",
       '1949-macario-aldo-priore-a-cavallo.jpg':
-        "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo d'Nota), à cheval avec le drapeau, précède Macario Emilio (Milio del Martinet) ; à droite, Macario Antonio (Tonino d'Carlin)",
+        "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio del Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
       '1977-baja-cavalieri.jpg':
         'Cavaliers en costume au milieu de la foule à la Baja de 1977',
       'baja-storica-rinfresco.jpg':
@@ -234,27 +234,27 @@ export const fr: typeof it = {
       'baja-storica-cavalli-3.jpg':
         "Les cavaliers avec le drapeau de Sant'Eligio et les chevaux parés pour la fête",
       'consegne-storiche-01.jpg':
-        "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin",
+        "Les membres à côté de l'église, avec le drapeau et les hallebardes, le jour du passage de témoin, probablement en 1983",
       'consegne-storiche-02.jpg':
-        'La messe en plein air sur le parvis, avec le drapeau et les hallebardes',
+        'La messe en plein air sur le parvis, avec le drapeau et les hallebardes, probablement en 1983',
       'consegne-storiche-03.jpg':
-        "Les membres debout à côté de l'église, avec le drapeau et les hallebardes",
+        "Les membres debout à côté de l'église, avec le drapeau et les hallebardes, probablement en 1983",
       'consegne-storiche-04.jpg':
-        'Le passage de témoin : le drapeau, les hallebardes, le chapeau à plumes et le registre de la Compagnia',
+        "Pettavino Sebastiano (Bastianin 'd Pietru) lors du passage de témoin, avec le drapeau, les hallebardes, le chapeau à plumes et le registre de la Compagnia, probablement en 1983",
       'consegne-storiche-05.jpg':
-        'Le passage de témoin sur le parvis : le drapeau et le chapeau devant le prêtre',
+        'Le passage de témoin sur le parvis : le drapeau et le chapeau devant le prêtre, probablement en 1983',
       'consegne-storiche-06.jpg':
-        'Le passage de témoin sur le parvis : le chapeau change de mains à côté du drapeau',
+        'Le passage de témoin sur le parvis : le chapeau change de mains à côté du drapeau, probablement en 1983',
       'consegne-storiche-07.jpg':
-        "Le passage de témoin sur le parvis : le chapeau, avec le drapeau à l'arrière-plan",
+        "Le passage de témoin sur le parvis : le chapeau, avec le drapeau à l'arrière-plan, probablement en 1983",
       'consegne-storiche-08.jpg':
-        'Le passage de témoin sur le parvis : chapeau sur la tête et drapeau à la main',
+        'Le passage de témoin sur le parvis : chapeau sur la tête et drapeau à la main, probablement en 1983',
       'consegne-storiche-09.jpg':
-        'Le passage de témoin sur le parvis : les membres autour du drapeau',
+        'Le passage de témoin sur le parvis : les membres autour du drapeau, probablement en 1983',
       'consegne-storiche-10.jpg':
-        "Le passage de témoin sur le parvis : les hallebardes et le drapeau devant l'église",
+        "Le passage de témoin sur le parvis : les hallebardes et le drapeau devant l'église, probablement en 1983",
       'consegne-storiche-11.jpg':
-        "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes",
+        "Le passage de témoin sur le parvis : le drapeau de Sant'Eligio et les chapeaux à plumes, probablement en 1983",
       'foto-gruppo-storica-cavalli.jpg':
         'Photo de groupe de la Compagnia avec les chevaux parés, les hallebardes et le drapeau',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
