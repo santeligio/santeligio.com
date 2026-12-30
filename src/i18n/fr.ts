@@ -197,7 +197,7 @@ export const fr: typeof it = {
     counter: '{n} sur {total}',
     genericAlt: "Photographie des archives de la Compagnia di Sant'Eligio",
     captions: {
-      'santeligio_1900.jpg':
+      'santeligio_1922.jpg':
         "La Compagnia à la fête de Sant'Eligio, Vernante, 9 juillet 1922",
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
       'santeligio_2023.jpg':
