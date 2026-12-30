@@ -231,7 +231,9 @@ export const fr: typeof it = {
       '1949-macario-aldo-priore-a-cavallo.jpg':
         "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio dal Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
       '1977-baja-cavalieri.jpg':
-        'Cavaliers en costume au milieu de la foule à la Baja de 1977',
+        'Cavaliers en costume dans la foule à la Baja de 1977 : en selle, au premier plan, Macario Gianpaolo et, à droite, Bodino Giorgio',
+      'macario-giovanni-porta-bandiera.jpg':
+        "Macario Giovanni (Gianni 'd Carin) porte le drapeau en procession en tant que Priore, juillet 1980",
       'baja-storica-rinfresco.jpg':
         "Le rafraîchissement pendant la fête : on reconnaît, de gauche à droite, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) et Macario Gianpaolo",
       'baja-storica-corteo.jpg':
@@ -267,6 +269,8 @@ export const fr: typeof it = {
       'foto-gruppo-storica-cavalli.jpg':
         'Photo de groupe de la Compagnia devant la maison du Priore Macario Franco (Franco dal Martinet), juillet 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Page de la Convention de 1858',
+      'macario-livio-priore-con-mitto.jpg':
+        'Macario Livio, Priore, porte le drapeau et Macario Maurizio (Mitto) la hallebarde, juillet 1989',
       'santeligio_2023.jpg':
         'Photo de groupe des membres de la Compagnia, juillet 2023',
       '20231125-142120.jpg':

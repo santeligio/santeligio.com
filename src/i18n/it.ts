@@ -247,7 +247,10 @@ export const it = {
       // Priore, in 1982 and Pettavino Sebastiano in 1983. The Compagnia dated the
       // group photo to 1988; the others are undated.
       '1977-baja-cavalieri.jpg':
-        'Cavalieri in costume tra la folla alla Baja del 1977',
+        'Cavalieri in costume tra la folla alla Baja del 1977: in sella, in primo piano, Macario Gianpaolo e, a destra, Bodino Giorgio',
+      // Dated by the Compagnia from the year he was Priore.
+      'macario-giovanni-porta-bandiera.jpg':
+        "Macario Giovanni (Gianni 'd Carin) porta la bandiera in processione come Priore, luglio 1980",
       'baja-storica-rinfresco.jpg':
         "Il rinfresco durante la festa: si riconoscono, da sinistra, Bodino Giorgio, Pettavino Sebastiano (Bastianin 'd Pietru) e Macario Gianpaolo",
       'baja-storica-corteo.jpg':
@@ -283,6 +286,10 @@ export const it = {
       'foto-gruppo-storica-cavalli.jpg':
         'Foto di gruppo della Compagnia davanti alla casa del Priore Macario Franco (Franco dal Martinet), luglio 1988',
       '20190818-convenzione-1858-pag1.jpg': 'Pagina della Convenzione del 1858',
+      // Year confirmed by the Compagnia: Livio was Priore in 1978, 1989, 1999 and later, and in the
+      // album this print is on the same page as the 1988 group photo.
+      'macario-livio-priore-con-mitto.jpg':
+        "Macario Livio, Priore, porta la bandiera e Macario Maurizio (Mitto) l'alabarda, luglio 1989",
       'santeligio_2023.jpg':
         'Foto di gruppo dei Soci della Compagnia, luglio 2023',
       '20231125-142120.jpg':
