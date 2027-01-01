@@ -296,6 +296,8 @@ export const it = {
         "Macario Giovanni (Giuanin Gros) con un cavallo bardato a festa davanti all'ingresso della trattoria «Nazionale», fine anni Trenta",
       '1949-macario-aldo-priore-a-cavallo.jpg':
         "Festa di Sant'Eligio del 1949: il Priore Macario Aldo (Aldo 'd Nota), a cavallo con la bandiera, precede Macario Emilio (Milio dal Martinet); a destra Macario Antonio (Tonino 'd Carlin)",
+      'macario-aldo-via-umberto-1950.jpg':
+        "Macario Aldo (Aldo 'd Nota) in sella a una cavalcatura bardata a festa, davanti al vecchio portico di via Umberto I a Vernante, 1950 circa",
       // From Adriana Pettavino's scans. Only the first print carries a date
       // ("Abaya 1977"). The handover and the third horse photo are from one
       // feast, in July 1983: the register has Risso Giovanni, the outgoing
