@@ -286,7 +286,7 @@ export const fr: typeof it = {
       '1949-macario-aldo-priore-a-cavallo.jpg':
         "Fête de Sant'Eligio de 1949 : le Priore Macario Aldo (Aldo 'd Nota), à cheval avec le drapeau, précède Macario Emilio (Milio dal Martinet) ; à droite, Macario Antonio (Tonino 'd Carlin)",
       'macario-aldo-via-umberto-1950.jpg':
-        "Macario Aldo (Aldo 'd Nota) sur une monture parée pour la fête, devant l'ancien portique de la via Umberto I, à Vernante, vers 1950",
+        "Macario Aldo (Aldo 'd Nota) sur une monture parée pour la fête, devant l'ancien portique de la maison familiale, via Umberto I, à Vernante, vers 1950",
       '1977-baja-cavalieri.jpg':
         'Cavaliers en costume dans la foule à la Baja de 1977 : en selle, au premier plan, Macario Gianpaolo et, à droite, Bodino Giorgio',
       'macario-giovanni-porta-bandiera.jpg':
