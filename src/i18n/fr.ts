@@ -394,6 +394,7 @@ export const fr: typeof it = {
       'Certaines des photographies publiées sur ce site sont dues à :',
     restorationPhotos: 'photographies de la restauration du drapeau historique',
     adrianaPhotos: 'dont la Baja de 1977 et le passage de témoin',
+    gianpaoloPhotos: 'dont la photo de Macario Aldo, vers 1950',
     bulletinPhoto:
       'dont la page du bulletin paroissial de 1947 et les photos historiques de Macario Giovanni, Macario Aldo et Macario Elio',
     restorationTitle: 'Restauration du drapeau historique',

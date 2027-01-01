@@ -389,6 +389,7 @@ export const en: typeof it = {
     photosBody: 'Some of the photographs on this site are thanks to:',
     restorationPhotos: 'photographs of the restoration of the historic flag',
     adrianaPhotos: 'including the 1977 Baja and the handover ceremony',
+    gianpaoloPhotos: 'including the photo of Macario Aldo from about 1950',
     bulletinPhoto:
       'including the page from the 1947 parish bulletin and the historic photos of Macario Giovanni, Macario Aldo and Macario Elio',
     restorationTitle: 'Restoration of the historic flag',

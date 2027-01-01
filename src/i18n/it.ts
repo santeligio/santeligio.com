@@ -412,6 +412,7 @@ export const it = {
       'Alcune delle fotografie pubblicate su questo sito si devono a:',
     restorationPhotos: "fotografie del restauro dell'Antica Bandiera",
     adrianaPhotos: 'tra cui la Baja del 1977 e il passaggio delle consegne',
+    gianpaoloPhotos: 'tra cui la foto di Macario Aldo del 1950 circa',
     bulletinPhoto:
       'tra cui la pagina del bollettino parrocchiale del 1947 e le foto storiche di Macario Giovanni, Macario Aldo e Macario Elio',
     restorationTitle: "Restauro dell'Antica Bandiera",
