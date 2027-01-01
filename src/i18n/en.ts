@@ -282,6 +282,8 @@ export const en: typeof it = {
         'Macario Giovanni (Giuanin Gros) with a horse decked out for the feast, outside the entrance to the trattoria “Nazionale”, late 1930s',
       '1949-macario-aldo-priore-a-cavallo.jpg':
         "Feast of Sant'Eligio, 1949: the Priore Macario Aldo (Aldo 'd Nota), on horseback with the flag, rides ahead of Macario Emilio (Milio dal Martinet); on the right, Macario Antonio (Tonino 'd Carlin)",
+      'macario-aldo-via-umberto-1950.jpg':
+        "Macario Aldo (Aldo 'd Nota) riding a mount decked out for the feast, in front of the old portico of the family home in via Umberto I, Vernante, about 1950",
       '1977-baja-cavalieri.jpg':
         'Riders in costume among the crowd at the 1977 Baja: in the saddle, Macario Gianpaolo in the foreground and Bodino Giorgio on the right',
       'macario-giovanni-porta-bandiera.jpg':
@@ -387,6 +389,7 @@ export const en: typeof it = {
     photosBody: 'Some of the photographs on this site are thanks to:',
     restorationPhotos: 'photographs of the restoration of the historic flag',
     adrianaPhotos: 'including the 1977 Baja and the handover ceremony',
+    gianpaoloPhotos: 'including the photo of Macario Aldo from about 1950',
     bulletinPhoto:
       'including the page from the 1947 parish bulletin and the historic photos of Macario Giovanni, Macario Aldo and Macario Elio',
     restorationTitle: 'Restoration of the historic flag',
